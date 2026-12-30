@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "places",
+  "order": 21,
+  "title": { "vi": "Tìm địa điểm", "en": "Finding places" },
+  "summary": "Ask for a pharmacy, ATM or toilet nearby and understand where it is.",
+  "icon": "mappin.and.ellipse",
+  "accent": "gold",
+  "requires": ["grab"],
+  "glossary": {
+    "gần": "near", "đây": "here", "đầy": "full", "có": "to have; there is", "cò": "stork", "nhà": "house",
+    "nhá": "OK? (casual)", "thuốc": "medicine", "nhà thuốc": "pharmacy", "không": "question particle",
+    "em": "I, me (to someone older)", "bị": "to suffer (something bad)", "bí": "squash; stuck", "lạc": "lost; peanut",
+    "lác": "cross-eyed", "đường": "road, way", "lạc đường": "to be lost", "siêu thị": "supermarket",
+    "thì": "then", "ngân hàng": "bank", "hạng": "rank, class", "bên cạnh": "next to", "đối diện": "opposite",
+    "bên kia đường": "across the street", "ngã tư": "crossroads", "địa chỉ": "address", "chỉ đường": "to give directions",
+    "nhà vệ sinh": "toilet", "chợ": "market", "chờ": "to wait", "gần nhất": "nearest", "chừng": "about, around"
+  },
+  "activities": [
+    {
+      "type": "phrasebook",
+      "id": "places-phrases",
+      "phrases": [
+        { "vi": "Gần đây có nhà thuốc không?", "en": "Is there a pharmacy near here?", "words": [{ "vi": "gần đây", "en": "near here" }, { "vi": "có … không", "en": "is there…?" }, { "vi": "nhà thuốc", "en": "pharmacy" }] },
+        { "vi": "Cây ATM gần nhất ở đâu?", "en": "Where's the nearest ATM?", "words": [{ "vi": "cây ATM", "en": "ATM (lit. ATM tree)" }, { "vi": "gần nhất", "en": "nearest" }, { "vi": "ở đâu", "en": "where" }] },
+        { "vi": "Nhà vệ sinh ở đâu ạ?", "en": "Where's the toilet, please?", "words": [{ "vi": "nhà vệ sinh", "en": "toilet" }, { "vi": "ở đâu", "en": "where" }, { "vi": "ạ", "en": "polite particle" }] },
+        { "vi": "Anh chỉ đường giúp em được không?", "south": "Anh chỉ đường giùm em được không?", "en": "Could you show me the way?",
+          "words": [{ "vi": "anh", "en": "you" }, { "vi": "chỉ đường", "en": "show the way" }, { "vi": "giúp", "en": "as a favour" }, { "vi": "em", "en": "me" }, { "vi": "được không", "en": "could you?" }],
+          "southWords": [{ "vi": "anh", "en": "you" }, { "vi": "chỉ đường", "en": "show the way" }, { "vi": "giùm", "en": "as a favour" }, { "vi": "em", "en": "me" }, { "vi": "được không", "en": "could you?" }] },
+        { "vi": "Địa chỉ này ở đâu ạ?", "en": "Where is this address? (showing your phone)", "words": [{ "vi": "địa chỉ", "en": "address" }, { "vi": "này", "en": "this" }, { "vi": "ở đâu", "en": "where" }, { "vi": "ạ", "en": "polite particle" }] },
+        { "vi": "Em bị lạc đường.", "en": "I'm lost.", "words": [{ "vi": "em", "en": "I" }, { "vi": "bị", "en": "(something bad happened)" }, { "vi": "lạc đường", "en": "lost the way" }] },
+        { "vi": "Siêu thị ở bên kia đường.", "en": "The supermarket is across the street.", "words": [{ "vi": "siêu thị", "en": "supermarket" }, { "vi": "ở", "en": "is at" }, { "vi": "bên kia đường", "en": "across the street" }] },
+        { "vi": "Ở ngay bên cạnh.", "en": "It's right next door.", "words": [{ "vi": "ở", "en": "is at" }, { "vi": "ngay", "en": "right" }, { "vi": "bên cạnh", "en": "next to" }] },
+        { "vi": "Đối diện ngân hàng.", "en": "Opposite the bank.", "words": [{ "vi": "đối diện", "en": "opposite" }, { "vi": "ngân hàng", "en": "bank" }] },
+        { "vi": "Đến ngã tư thì rẽ phải.", "south": "Tới ngã tư thì quẹo phải.", "en": "At the crossroads, turn right.",
+          "words": [{ "vi": "đến", "en": "reach" }, { "vi": "ngã tư", "en": "crossroads" }, { "vi": "thì", "en": "then" }, { "vi": "rẽ", "en": "turn" }, { "vi": "phải", "en": "right" }],
+          "southWords": [{ "vi": "tới", "en": "reach" }, { "vi": "ngã tư", "en": "crossroads" }, { "vi": "thì", "en": "then" }, { "vi": "quẹo", "en": "turn" }, { "vi": "phải", "en": "right" }] }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "places-vocab",
+      "title": { "vi": "Bộ thẻ: Địa điểm", "en": "Deck: Places" },
+      "cards": [
+        { "vi": "nhà thuốc", "en": "pharmacy", "example": "Nhà thuốc mở cửa đến mười giờ.", "exampleEn": "The pharmacy is open until ten." },
+        { "vi": "siêu thị", "en": "supermarket", "example": "Mình đi siêu thị mua nước.", "exampleEn": "I'm going to the supermarket to buy water." },
+        { "vi": "ngân hàng", "en": "bank", "example": "Ngân hàng ở gần chợ.", "exampleEn": "The bank is near the market." },
+        { "vi": "nhà vệ sinh", "en": "toilet", "example": "Nhà vệ sinh ở tầng hai.", "exampleEn": "The toilet is on the second floor." },
+        { "vi": "bên cạnh", "en": "next to", "example": "Quán phở ở bên cạnh khách sạn.", "exampleEn": "The phở place is next to the hotel." },
+        { "vi": "đối diện", "en": "opposite", "example": "Nhà tôi đối diện trường học.", "exampleEn": "My house is opposite the school." },
+        { "vi": "ngã tư", "en": "crossroads", "example": "Đến ngã tư thì đi thẳng.", "exampleEn": "At the crossroads, go straight." },
+        { "vi": "địa chỉ", "en": "address", "example": "Cho em xin địa chỉ.", "exampleEn": "Could I have the address?" }
+      ]
+    },
+    {
+      "type": "quiz",
+      "id": "places-quiz",
+      "questions": [
+        { "ask": { "vi": "Chọn nghĩa đúng", "en": "Pick the meaning" }, "prompt": "Gần đây có nhà thuốc không?", "audio": "Gần đây có nhà thuốc không?", "options": ["Is there a pharmacy near here?", "Is the pharmacy open?", "Is the pharmacy far?", "Where can I buy food?"], "answer": 0, "note": "Gần đây có … không? = Is there a … near here? Swap in any place: gần đây có ATM không?" },
+        { "ask": { "vi": "Chọn nghĩa đúng", "en": "Pick the meaning" }, "prompt": "Em bị lạc đường.", "audio": "Em bị lạc đường.", "options": ["I'm lost.", "I'm late.", "I'm sick.", "I'm on my way."], "answer": 0, "note": "lạc đường = to lose the way. bị marks something unpleasant happening to you." },
+        { "ask": { "vi": "Dịch sang tiếng Việt", "en": "Translate" }, "prompt": "opposite", "options": ["đối diện", "bên cạnh", "ngã tư", "bên trong"], "answer": 0, "note": "đối diện = opposite. bên cạnh = next to, ngã tư = crossroads, bên trong = inside." },
+        { "ask": { "vi": "Điền vào chỗ trống", "en": "Fill the gap" }, "prompt": "Siêu thị ở ___ cạnh ngân hàng.", "audio": "Siêu thị ở bên cạnh ngân hàng.", "options": ["bên", "bến", "bền", "bện"], "answer": 0, "note": "bên cạnh = next to (lit. side edge). bến = pier, bền = durable, bện = to braid." },
+        { "ask": { "vi": "Chọn đáp án đúng", "en": "Pick the answer" }, "prompt": "What do you call an ATM in Vietnamese?", "options": ["cây ATM", "nhà ATM", "con ATM", "quả ATM"], "answer": 0, "note": "An ATM is a cây ATM, with the classifier for tall standing things like trees and poles." }
+      ]
+    },
+    {
+      "type": "conversation",
+      "id": "places-talk",
+      "title": { "vi": "Tìm nhà thuốc", "en": "Looking for a pharmacy" },
+      "partner": { "name": "Anh Phong", "place": "ngã tư", "initial": "P" },
+      "dialect": "south",
+      "turns": [
+        { "partner": { "vi": "Em cần gì hả?", "en": "Do you need something?" }, "user": { "vi": "Dạ, gần đây có nhà thuốc không anh?", "en": "Is there a pharmacy near here?" } },
+        { "partner": { "vi": "Có, em đi thẳng tới ngã tư rồi quẹo trái.", "en": "Yes, go straight to the crossroads, then turn left." }, "user": { "vi": "Nhà thuốc ở bên trái hay bên phải ạ?", "en": "Is the pharmacy on the left or the right?" }, "hint": "hay = or, in questions." },
+        { "partner": { "vi": "Bên phải, đối diện ngân hàng.", "en": "On the right, opposite the bank." }, "user": { "vi": "Dạ, đi bộ có xa không anh?", "en": "Is it far on foot?" } },
+        { "partner": { "vi": "Gần lắm, chừng năm phút thôi.", "en": "Very close, only about five minutes." }, "user": { "vi": "Dạ, em cảm ơn anh nhiều.", "en": "Thank you so much." } }
+      ],
+      "roleplay": {
+        "persona": "Anh Phong, a young man in Saigon waiting at a street corner, helpful and quick, speaking Southern Vietnamese (quẹo, tới, chừng).",
+        "setting": "A busy street corner in District 1, Saigon.",
+        "goals": ["Ask if there is a pharmacy, ATM or toilet nearby", "Ask which side of the street it is on", "Ask how far it is", "Thank him"],
+        "opening": "Em cần gì hả?"
+      }
+    },
+    {
+      "type": "spotError",
+      "id": "places-spot",
+      "items": [
+        { "words": ["Em", "bị", "lác", "đường"], "punct": ".", "index": 2, "correct": "lạc", "wrongMeaning": "cross-eyed", "literal": "“I'm cross-eyed road”", "en": "I'm lost." },
+        { "words": ["Đối", "diện", "ngân", "hạng"], "punct": ".", "index": 3, "correct": "hàng", "wrongMeaning": "rank, class", "literal": "“Opposite the money rank”", "en": "Opposite the bank." },
+        { "words": ["Siêu", "thì", "ở", "bên", "kia", "đường"], "punct": ".", "index": 1, "correct": "thị", "wrongMeaning": "then", "literal": "“Super-then is across the street”", "en": "The supermarket is across the street." }
+      ]
+    },
+    {
+      "type": "buildSentence",
+      "id": "places-build",
+      "items": [
+        { "en": "Is there a pharmacy near here?", "vi": "Gần đây có nhà thuốc không?", "answer": ["Gần", "đây", "có", "nhà", "thuốc", "không"], "distractors": ["đầy", "cò", "nhá"] },
+        { "en": "I'm lost.", "vi": "Em bị lạc đường.", "answer": ["Em", "bị", "lạc", "đường"], "distractors": ["lác", "bí"] }
+      ]
+    }
+  ]
+}

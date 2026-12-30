@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "id": "words-people",
+  "order": 4,
+  "title": {"vi": "Từ vựng: Con người", "en": "Words: People"},
+  "summary": "Pronouns, family and the people around you.",
+  "icon": "person.2",
+  "accent": "green",
+  "requires": ["pho-stall"],
+  "glossary": {
+    "tôi": "I, me (neutral, a bit formal)", "bạn": "you; friend (to people your age)", "chị": "you (to a slightly older woman); older sister", "anh ấy": "he, him",
+    "con trai": "boy; son", "người Đức": "German (person); người + country = nationality", "mọi người": "everyone", "ai": "who",
+    "con": "child (your own); classifier for animals", "thằng": "guy (rude, or between close friends)", "anh này": "this guy", "mày": "you (rude, or between close friends)",
+    "phụ nữ": "woman", "anh họ": "cousin (male)", "người đàn ông": "man", "chị gái": "older sister",
+    "em trai": "younger brother", "em gái": "younger sister", "cô gái": "young woman", "ai đó": "someone",
+    "nữ": "female", "khách hàng": "customer, client", "trẻ em": "children", "chúng tôi": "we (not including you)",
+    "tất cả mọi người": "everyone, all of you", "hàng xóm": "neighbour", "bạn bè": "friends, comrades", "bản thân": "oneself",
+    "con cái": "children (one's own)", "người đó": "that person", "người": "person, people", "học sinh": "pupil, student",
+    "bố mẹ": "parents (literally \"father mother\")", "chúng ta": "we (including you)"
+  },
+  "activities": [
+    {
+      "type": "vocab",
+      "id": "words-people-deck-1",
+      "title": {"vi": "Bộ thẻ 1", "en": "Deck 1 of 3"},
+      "cards": [
+        {"vi": "tôi", "en": "I, me (neutral, a bit formal)", "example": "Tôi là Ronaldo.", "exampleEn": "I am Ronaldo."},
+        {"vi": "bạn", "en": "you; friend (to people your age)", "example": "Bạn là ai?", "exampleEn": "Who are you?"},
+        {"vi": "chị", "en": "you (to a slightly older woman); older sister", "example": "Em thích áo khoác của chị.", "exampleEn": "I like your jacket."},
+        {"vi": "anh ấy", "en": "he, him", "example": "Anh ấy là Tom.", "exampleEn": "He is Tom."},
+        {"vi": "con trai", "en": "boy; son", "example": "Anh ấy là con trai của cô Lan.", "exampleEn": "He is Cô Lan's son."},
+        {"vi": "người Đức", "en": "German (person); người + country = nationality", "example": "Tôi là người Đức.", "exampleEn": "I'm German."},
+        {"vi": "mọi người", "en": "everyone", "example": "Mọi người đều khỏe.", "exampleEn": "Everyone is well."},
+        {"vi": "ai", "en": "who", "example": "Bạn muốn gặp ai?", "exampleEn": "Who do you want to meet?"},
+        {"vi": "con", "en": "child (your own); classifier for animals", "example": "Chị có mấy con?", "exampleEn": "How many children do you have?"},
+        {"vi": "thằng", "en": "guy (rude, or between close friends)", "example": "Thằng đó không nghe lời người khác.", "exampleEn": "This guy doesn't listen to the advice of other people."},
+        {"vi": "anh này", "en": "this guy", "example": "Anh này đẹp trai.", "exampleEn": "This guy is handsome."},
+        {"vi": "mày", "en": "you (rude, or between close friends)", "example": "Mày muốn gì?", "exampleEn": "What do you want, dude?"}
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "words-people-deck-2",
+      "title": {"vi": "Bộ thẻ 2", "en": "Deck 2 of 3"},
+      "cards": [
+        {"vi": "phụ nữ", "en": "woman", "example": "Tôi là phụ nữ.", "exampleEn": "I am a woman."},
+        {"vi": "anh họ", "en": "cousin (male)", "example": "Andy là anh họ của tôi.", "exampleEn": "Andy is my cousin."},
+        {"vi": "người đàn ông", "en": "man", "example": "Một người đàn ông đã nói chuyện với chúng tôi.", "exampleEn": "A man talked to us."},
+        {"vi": "chị gái", "en": "older sister", "example": "Chị gái tôi là sinh viên đại học.", "exampleEn": "My older sister is a university student."},
+        {"vi": "em trai", "en": "younger brother", "example": "Tôi đã tặng quà cho em trai.", "exampleEn": "I gifted my younger brother a present."},
+        {"vi": "em gái", "en": "younger sister", "example": "Em gái tôi là học sinh.", "exampleEn": "My younger sister is a student (in school)."},
+        {"vi": "cô gái", "en": "young woman", "example": "Nhân viên bán hàng là một cô gái trẻ.", "exampleEn": "The seller is a young woman."},
+        {"vi": "ai đó", "en": "someone", "example": "Hãy hỏi ai đó xem.", "exampleEn": "Ask someone."},
+        {"vi": "nữ", "en": "female", "example": "Bác sĩ của tôi là nữ.", "exampleEn": "My doctor is a woman."},
+        {"vi": "khách hàng", "en": "customer, client", "example": "Khách hàng đã tặng tôi bánh.", "exampleEn": "A customer gave me a cake."},
+        {"vi": "trẻ em", "en": "children", "example": "Trẻ em thích ăn kem.", "exampleEn": "Children love ice cream."},
+        {"vi": "chúng tôi", "en": "we (not including you)", "example": "Chúng tôi sẽ kết hôn vào tháng tới.", "exampleEn": "We will marry next month."}
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "words-people-deck-3",
+      "title": {"vi": "Bộ thẻ 3", "en": "Deck 3 of 3"},
+      "cards": [
+        {"vi": "tất cả mọi người", "en": "everyone, all of you", "example": "Cảm ơn tất cả mọi người!", "exampleEn": "Thank you, everyone!"},
+        {"vi": "hàng xóm", "en": "neighbour", "example": "Nhà hàng xóm có một con chó.", "exampleEn": "The neighbours have a dog."},
+        {"vi": "bạn bè", "en": "friends, comrades", "example": "Anh ấy có nhiều bạn bè.", "exampleEn": "He has many friends."},
+        {"vi": "bản thân", "en": "oneself", "example": "Đừng nghi ngờ bản thân mình.", "exampleEn": "Don't doubt yourself."},
+        {"vi": "con cái", "en": "children (one's own)", "example": "Đừng quá quan tâm đến con cái.", "exampleEn": "Don't worry too much about the kids."},
+        {"vi": "người đó", "en": "that person", "example": "Người đó thật sự rất thú vị.", "exampleEn": "That person is really interesting."},
+        {"vi": "người", "en": "person, people", "example": "Tôi cảm thấy có người ở phía sau.", "exampleEn": "I sensed someone behind me."},
+        {"vi": "học sinh", "en": "pupil, student", "example": "Lớp này có 30 học sinh.", "exampleEn": "There are 30 students in this class."},
+        {"vi": "bố mẹ", "en": "parents (literally \"father mother\")", "example": "Tình yêu của bố mẹ thật đáng quý.", "exampleEn": "Our parents' love is precious."},
+        {"vi": "chúng ta", "en": "we (including you)", "example": "Hôm nay, chúng ta sẽ nói về robot.", "exampleEn": "Today we'll talk about robots."}
+      ]
+    },
+    {
+      "type": "quiz",
+      "id": "words-people-quiz",
+      "title": {"vi": "Kiểm tra nhanh", "en": "Quick check"},
+      "questions": [
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "thằng", "audio": "thằng", "options": ["man", "guy (rude, or between close friends)", "friends, comrades", "neighbour"], "answer": 1, "note": "thằng = guy (rude, or between close friends). Thằng đó không nghe lời người khác. = This guy doesn't listen to the advice of other people."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "con cái", "audio": "con cái", "options": ["pupil, student", "children (one's own)", "you (to a slightly older woman); older sister", "neighbour"], "answer": 1, "note": "con cái = children (one's own). Đừng quá quan tâm đến con cái. = Don't worry too much about the kids."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "con trai", "audio": "con trai", "options": ["we (including you)", "parents (literally \"father mother\")", "friends, comrades", "boy; son"], "answer": 3, "note": "con trai = boy; son. Anh ấy là con trai của cô Lan. = He is Cô Lan's son."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "người Đức", "audio": "người Đức", "options": ["person, people", "you (to a slightly older woman); older sister", "German (person); người + country = nationality", "he, him"], "answer": 2, "note": "người Đức = German (person); người + country = nationality. Tôi là người Đức. = I'm German."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "anh ấy", "audio": "anh ấy", "options": ["he, him", "older sister", "boy; son", "someone"], "answer": 0, "note": "anh ấy = he, him. Anh ấy là Tom. = He is Tom."},
+        {"ask": {"vi": "Dịch sang tiếng Việt", "en": "Translate"}, "prompt": "younger brother", "options": ["người", "anh họ", "em trai", "người đàn ông"], "answer": 2, "note": "em trai = younger brother. Tôi đã tặng quà cho em trai. = I gifted my younger brother a present."},
+        {"ask": {"vi": "Dịch sang tiếng Việt", "en": "Translate"}, "prompt": "older sister", "options": ["con cái", "chị gái", "ai đó", "bản thân"], "answer": 1, "note": "chị gái = older sister. Chị gái tôi là sinh viên đại học. = My older sister is a university student."},
+        {"ask": {"vi": "Dịch sang tiếng Việt", "en": "Translate"}, "prompt": "pupil, student", "options": ["tất cả mọi người", "học sinh", "ai", "bố mẹ"], "answer": 1, "note": "học sinh = pupil, student. Lớp này có 30 học sinh. = There are 30 students in this class."}
+      ]
+    }
+  ]
+}

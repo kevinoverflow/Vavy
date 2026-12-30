@@ -1,0 +1,2 @@
+466e3e6bd6076d64adf00d57378593782148cb8c200a09866f9a3e64f43d9636  experiments/vietmdd/rich/ToneFit-Isolated.mlmodel
+4f112f727470de11e876ba1ee0b93091bb0628a0c521dbd6637c8e4b9ec8feb6  experiments/vietmdd/detection/HeardTone.mlmodel

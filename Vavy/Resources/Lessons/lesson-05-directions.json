@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "id": "directions",
+  "order": 8,
+  "title": { "vi": "Hỏi đường", "en": "Asking the way" },
+  "summary": "Ask where things are and follow directions.",
+  "icon": "map",
+  "accent": "green",
+  "requires": ["numbers"],
+  "glossary": {
+    "xin lỗi": "excuse me", "hỏi": "to ask", "hồ": "lake", "Hồ": "lake", "ở": "at, in", "đâu": "where",
+    "đầu": "head", "đây": "here", "đi": "to go", "thẳng": "straight", "rẽ": "to turn (North)", "Rẽ": "to turn (North)",
+    "quẹo": "to turn (South)", "trái": "left; fruit", "trai": "boy, male", "phải": "right; must", "xa": "far",
+    "gần": "near", "lắm": "very", "chú": "you (to a man of your father's age)", "cháu": "me (to an elder)",
+    "đi bộ": "to walk", "phút": "minute", "rồi": "then; already", "Hoàn": "returned", "Kiếm": "sword"
+  },
+  "activities": [
+    {
+      "type": "phrasebook",
+      "id": "directions-phrases",
+      "phrases": [
+        { "vi": "Xin lỗi, cho tôi hỏi.", "en": "Excuse me, may I ask something?", "words": [{ "vi": "xin lỗi", "en": "excuse me" }, { "vi": "cho tôi", "en": "let me" }, { "vi": "hỏi", "en": "ask" }] },
+        { "vi": "Hồ Hoàn Kiếm ở đâu?", "en": "Where is Hoàn Kiếm Lake?", "words": [{ "vi": "hồ", "en": "lake" }, { "vi": "Hoàn Kiếm", "en": "Returned Sword" }, { "vi": "ở", "en": "at" }, { "vi": "đâu", "en": "where" }] },
+        { "vi": "Đi thẳng.", "en": "Go straight.", "words": [{ "vi": "đi", "en": "go" }, { "vi": "thẳng", "en": "straight" }] },
+        { "vi": "Rẽ trái.", "south": "Quẹo trái.", "en": "Turn left.",
+          "words": [{ "vi": "rẽ", "en": "turn" }, { "vi": "trái", "en": "left" }],
+          "southWords": [{ "vi": "quẹo", "en": "turn" }, { "vi": "trái", "en": "left" }] },
+        { "vi": "Rẽ phải.", "south": "Quẹo phải.", "en": "Turn right.",
+          "words": [{ "vi": "rẽ", "en": "turn" }, { "vi": "phải", "en": "right" }],
+          "southWords": [{ "vi": "quẹo", "en": "turn" }, { "vi": "phải", "en": "right" }] },
+        { "vi": "Có xa không?", "en": "Is it far?", "words": [{ "vi": "có", "en": "(question frame)" }, { "vi": "xa", "en": "far" }, { "vi": "không", "en": "question particle" }] },
+        { "vi": "Gần lắm.", "en": "It's very close.", "words": [{ "vi": "gần", "en": "near" }, { "vi": "lắm", "en": "very" }] }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "directions-vocab",
+      "cards": [
+        { "vi": "đi", "en": "to go", "example": "Đi thẳng rồi rẽ phải.", "exampleEn": "Go straight, then turn right." },
+        { "vi": "thẳng", "en": "straight", "example": "Đi thẳng khoảng một trăm mét.", "exampleEn": "Go straight for about a hundred metres." },
+        { "vi": "trái", "en": "left", "example": "Ngân hàng ở bên trái.", "exampleEn": "The bank is on the left." },
+        { "vi": "phải", "en": "right", "example": "Rẽ phải ở ngã tư.", "exampleEn": "Turn right at the crossroads." },
+        { "vi": "xa", "en": "far", "example": "Sân bay có xa không?", "exampleEn": "Is the airport far?" },
+        { "vi": "gần", "en": "near", "example": "Khách sạn ở gần hồ.", "exampleEn": "The hotel is near the lake." },
+        { "vi": "đâu", "en": "where", "example": "Nhà vệ sinh ở đâu?", "exampleEn": "Where is the toilet?" }
+      ]
+    },
+    {
+      "type": "quiz",
+      "id": "directions-quiz",
+      "questions": [
+        { "ask": { "vi": "Chọn nghĩa đúng", "en": "Pick the meaning" }, "prompt": "Rẽ trái.", "audio": "Rẽ trái.", "options": ["Turn left.", "Turn right.", "Go straight.", "Stop here."], "answer": 0, "note": "rẽ = turn (North; Southerners say quẹo), trái = left." },
+        { "ask": { "vi": "Dịch sang tiếng Việt", "en": "Translate" }, "prompt": "where", "options": ["đâu", "đây", "đầu", "đậu"], "answer": 0, "note": "đâu = where. Careful: đây = here, đầu = head, đậu = bean." },
+        { "ask": { "vi": "Chọn nghĩa đúng", "en": "Pick the meaning" }, "prompt": "Có xa không?", "audio": "Có xa không?", "options": ["Is it far?", "Is it near?", "Is it open?", "Is it expensive?"], "answer": 0, "note": "Có … không? wraps a yes/no question. xa = far, gần = near." },
+        { "ask": { "vi": "Điền vào chỗ trống", "en": "Fill the gap" }, "prompt": "Đi ___ rồi rẽ phải.", "audio": "Đi thẳng rồi rẽ phải.", "options": ["thẳng", "thắng", "thằng", "thang"], "answer": 0, "note": "thẳng = straight. thắng = to win, thằng = guy (rude), thang = ladder." }
+      ]
+    },
+    {
+      "type": "conversation",
+      "id": "directions-talk",
+      "title": { "vi": "Đường ra hồ", "en": "The way to the lake" },
+      "partner": { "name": "Chú Bình", "place": "phố cổ", "initial": "B" },
+      "dialect": "north",
+      "turns": [
+        { "partner": { "vi": "Cháu cần gì?", "en": "What do you need?" }, "user": { "vi": "Chú ơi, Hồ Hoàn Kiếm ở đâu ạ?", "en": "Excuse me, where is Hoàn Kiếm Lake?" } },
+        { "partner": { "vi": "Đi thẳng, rồi rẽ trái.", "en": "Go straight, then turn left." }, "user": { "vi": "Có xa không chú?", "en": "Is it far?" } },
+        { "partner": { "vi": "Không xa, gần lắm. Đi bộ năm phút.", "en": "Not far, very close. Five minutes on foot." }, "user": { "vi": "Cháu cảm ơn chú ạ!", "en": "Thank you!" } }
+      ],
+      "roleplay": {
+        "persona": "Chú Bình, a retired man drinking tea on a plastic stool in Hà Nội's Old Quarter, patient and chatty, who calls the learner “cháu”.",
+        "setting": "A street corner in the Old Quarter.",
+        "goals": ["Get his attention politely", "Ask where a place is", "Ask if it is far", "Thank him"],
+        "opening": "Cháu ơi, cháu tìm gì thế?"
+      }
+    },
+    {
+      "type": "spotError",
+      "id": "directions-spot",
+      "items": [
+        { "words": ["Rẽ", "trai"], "punct": ".", "index": 1, "correct": "trái", "wrongMeaning": "boy, male", "literal": "“Turn boy”", "en": "Turn left." },
+        { "words": ["Hồ", "Hoàn", "Kiếm", "ở", "đầu"], "punct": "?", "index": 4, "correct": "đâu", "wrongMeaning": "head", "literal": "“Hoàn Kiếm Lake is at the head?”", "en": "Where is Hoàn Kiếm Lake?" }
+      ]
+    }
+  ]
+}

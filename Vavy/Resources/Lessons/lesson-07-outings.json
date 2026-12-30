@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "outings",
+  "order": 14,
+  "title": { "vi": "Đi chơi", "en": "Going out" },
+  "summary": "Make plans, say what you like doing, ask for a photo.",
+  "icon": "beach.umbrella",
+  "accent": "gold",
+  "requires": ["family"],
+  "glossary": {
+    "mình": "I, me; we (casual)", "bạn": "you, friend", "đi": "to go", "biển": "sea, beach", "biến": "to vanish; get lost!",
+    "nhé": "OK? let's (suggestion, North)", "nha": "OK? let's (suggestion, South)", "nhẹ": "light, gentle",
+    "thích": "to like", "bơi": "to swim", "bởi": "because", "bới": "to dig", "chụp": "to take (a photo)",
+    "ảnh": "photo (North)", "anh": "older brother; you (to a young man)", "hình": "photo (South)", "tấm": "classifier for photos",
+    "chơi": "to play, to hang out", "cuối tuần": "weekend", "rảnh": "free (not busy)", "vui": "fun, happy",
+    "mệt": "tired", "nóng": "hot", "trời": "sky; weather", "về": "to go home, to return", "thôi": "let's (wrap up); only",
+    "hải sản": "seafood", "hay": "interesting, great; or", "karaoke": "karaoke"
+  },
+  "activities": [
+    {
+      "type": "phrasebook",
+      "id": "outings-phrases",
+      "phrases": [
+        { "vi": "Cuối tuần này bạn làm gì?", "en": "What are you doing this weekend?", "words": [{ "vi": "cuối tuần", "en": "weekend" }, { "vi": "này", "en": "this" }, { "vi": "bạn", "en": "you" }, { "vi": "làm", "en": "do" }, { "vi": "gì", "en": "what" }] },
+        { "vi": "Mình đi biển nhé!", "south": "Mình đi biển nha!", "en": "Let's go to the beach!",
+          "words": [{ "vi": "mình", "en": "we" }, { "vi": "đi", "en": "go" }, { "vi": "biển", "en": "beach" }, { "vi": "nhé", "en": "let's (suggestion)" }],
+          "southWords": [{ "vi": "mình", "en": "we" }, { "vi": "đi", "en": "go" }, { "vi": "biển", "en": "beach" }, { "vi": "nha", "en": "let's (suggestion)" }] },
+        { "vi": "Bạn thích làm gì?", "en": "What do you like doing?", "words": [{ "vi": "bạn", "en": "you" }, { "vi": "thích", "en": "like" }, { "vi": "làm", "en": "do" }, { "vi": "gì", "en": "what" }] },
+        { "vi": "Mình thích đi bơi và chụp ảnh.", "south": "Mình thích đi bơi và chụp hình.", "en": "I like swimming and taking photos.",
+          "words": [{ "vi": "mình", "en": "I" }, { "vi": "thích", "en": "like" }, { "vi": "đi bơi", "en": "go swimming" }, { "vi": "và", "en": "and" }, { "vi": "chụp ảnh", "en": "take photos" }],
+          "southWords": [{ "vi": "mình", "en": "I" }, { "vi": "thích", "en": "like" }, { "vi": "đi bơi", "en": "go swimming" }, { "vi": "và", "en": "and" }, { "vi": "chụp hình", "en": "take photos" }] },
+        { "vi": "Đi hát karaoke không?", "en": "Want to go to karaoke?", "words": [{ "vi": "đi", "en": "go" }, { "vi": "hát", "en": "sing" }, { "vi": "karaoke", "en": "karaoke" }, { "vi": "không", "en": "question particle" }] },
+        { "vi": "Chụp giúp mình một tấm ảnh được không?", "south": "Chụp giùm mình một tấm hình được không?", "en": "Could you take a photo of me?",
+          "words": [{ "vi": "chụp", "en": "take (a photo)" }, { "vi": "giúp", "en": "for (as a favour)" }, { "vi": "mình", "en": "me" }, { "vi": "một tấm ảnh", "en": "a photo" }, { "vi": "được không", "en": "could you?" }],
+          "southWords": [{ "vi": "chụp", "en": "take (a photo)" }, { "vi": "giùm", "en": "for (as a favour)" }, { "vi": "mình", "en": "me" }, { "vi": "một tấm hình", "en": "a photo" }, { "vi": "được không", "en": "could you?" }] },
+        { "vi": "Vui quá!", "en": "So much fun!", "words": [{ "vi": "vui", "en": "fun" }, { "vi": "quá", "en": "so" }] },
+        { "vi": "Trời nóng quá!", "en": "It's so hot!", "words": [{ "vi": "trời", "en": "weather (lit. sky)" }, { "vi": "nóng", "en": "hot" }, { "vi": "quá", "en": "so" }] },
+        { "vi": "Mình mệt rồi, về thôi.", "en": "I'm tired, let's head home.", "words": [{ "vi": "mình", "en": "I" }, { "vi": "mệt", "en": "tired" }, { "vi": "rồi", "en": "already" }, { "vi": "về", "en": "go home" }, { "vi": "thôi", "en": "let's (wrap up)" }] }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "outings-vocab",
+      "title": { "vi": "Bộ thẻ: Đi chơi", "en": "Deck: Going out" },
+      "cards": [
+        { "vi": "biển", "en": "sea, beach", "example": "Đà Nẵng có biển rất đẹp.", "exampleEn": "Đà Nẵng has a beautiful beach." },
+        { "vi": "bơi", "en": "to swim", "example": "Bạn có biết bơi không?", "exampleEn": "Can you swim?" },
+        { "vi": "chơi", "en": "to play, to hang out", "example": "Cuối tuần mình đi chơi nhé.", "exampleEn": "Let's go out this weekend." },
+        { "vi": "thích", "en": "to like", "example": "Mình thích ăn hải sản.", "exampleEn": "I like eating seafood." },
+        { "vi": "cuối tuần", "en": "weekend", "example": "Cuối tuần này bạn rảnh không?", "exampleEn": "Are you free this weekend?" },
+        { "vi": "rảnh", "en": "free (not busy)", "example": "Tối nay mình rảnh.", "exampleEn": "I'm free tonight." },
+        { "vi": "mệt", "en": "tired", "example": "Hôm nay mình mệt quá.", "exampleEn": "I'm so tired today." },
+        { "vi": "nóng", "en": "hot", "example": "Sài Gòn lúc nào cũng nóng.", "exampleEn": "Saigon is always hot." }
+      ]
+    },
+    {
+      "type": "quiz",
+      "id": "outings-quiz",
+      "questions": [
+        { "ask": { "vi": "Chọn nghĩa đúng", "en": "Pick the meaning" }, "prompt": "Mình đi biển nhé!", "audio": "Mình đi biển nhé!", "options": ["Let's go to the beach!", "I went to the beach.", "Is the beach far?", "I don't like the beach."], "answer": 0, "note": "nhé at the end turns a statement into a friendly suggestion. Southerners say nha." },
+        { "ask": { "vi": "Dịch sang tiếng Việt", "en": "Translate" }, "prompt": "beach", "options": ["biển", "biến", "bến", "bên"], "answer": 0, "note": "biển = sea, beach. biến = to vanish (and a rude “get lost!”), bến = pier, bên = side." },
+        { "ask": { "vi": "Chọn nghĩa đúng", "en": "Pick the meaning" }, "prompt": "Mình mệt rồi.", "audio": "Mình mệt rồi.", "options": ["I'm tired.", "I'm hungry.", "I'm ready.", "I'm late."], "answer": 0, "note": "mệt = tired. rồi (already) marks a state that has set in." },
+        { "ask": { "vi": "Điền vào chỗ trống", "en": "Fill the gap" }, "prompt": "Mình ___ đi bơi.", "audio": "Mình thích đi bơi.", "options": ["thích", "thịt", "thì", "thư"], "answer": 0, "note": "thích = to like. Mình thích đi bơi = I like going swimming." },
+        { "ask": { "vi": "Chọn nghĩa đúng", "en": "Pick the meaning" }, "prompt": "Chụp giúp mình một tấm ảnh được không?", "audio": "Chụp giúp mình một tấm ảnh được không?", "options": ["Could you take a photo of me?", "Can I take your photo?", "Where can I buy a camera?", "Is photography allowed?"], "answer": 0, "note": "giúp = as a favour. … được không? = could you…? The South says chụp giùm … tấm hình." }
+      ]
+    },
+    {
+      "type": "conversation",
+      "id": "outings-talk",
+      "title": { "vi": "Rủ đi biển", "en": "A trip to the beach" },
+      "partner": { "name": "Vy", "place": "quán cà phê", "initial": "V" },
+      "dialect": "north",
+      "turns": [
+        { "partner": { "vi": "Cuối tuần này bạn rảnh không?", "en": "Are you free this weekend?" }, "user": { "vi": "Mình rảnh. Mình đi biển nhé!", "en": "I'm free. Let's go to the beach!" } },
+        { "partner": { "vi": "Được đấy! Bạn biết bơi không?", "en": "Sounds good! Can you swim?" }, "user": { "vi": "Mình biết bơi, nhưng bơi chậm lắm.", "en": "I can, but I swim really slowly." }, "hint": "biết + verb = know how to: biết bơi = can swim." },
+        { "partner": { "vi": "Sau đó mình đi ăn hải sản nhé.", "en": "Afterwards let's go eat seafood." }, "user": { "vi": "Hay quá! Mình thích hải sản lắm.", "en": "Great! I love seafood." } }
+      ],
+      "roleplay": {
+        "persona": "Vy, a friendly local in her twenties who loves weekend trips, karaoke and night markets. She talks casually with “mình” and “bạn”.",
+        "setting": "Chatting at a café, planning something fun for the weekend.",
+        "goals": ["Ask what she is doing this weekend", "Suggest an activity", "Say what you like and don't like doing", "Agree on a plan"],
+        "opening": "Cuối tuần này bạn rảnh không?"
+      }
+    },
+    {
+      "type": "spotError",
+      "id": "outings-spot",
+      "items": [
+        { "words": ["Mình", "đi", "biến", "nhé"], "punct": "!", "index": 2, "correct": "biển", "wrongMeaning": "to vanish; get lost!", "literal": "“Let's go and vanish!”", "en": "Let's go to the beach!" },
+        { "words": ["Chụp", "giúp", "mình", "một", "tấm", "anh"], "punct": ".", "index": 5, "correct": "ảnh", "wrongMeaning": "older brother", "literal": "“Take a big brother of me”", "en": "Take a photo of me, please." },
+        { "words": ["Mình", "thích", "đi", "bởi"], "punct": ".", "index": 3, "correct": "bơi", "wrongMeaning": "because", "literal": "“I like going because”", "en": "I like swimming." }
+      ]
+    },
+    {
+      "type": "buildSentence",
+      "id": "outings-build",
+      "items": [
+        { "en": "Let's go to the beach!", "vi": "Mình đi biển nhé!", "answer": ["Mình", "đi", "biển", "nhé"], "distractors": ["biến", "nhẹ"] },
+        { "en": "I like swimming.", "vi": "Mình thích đi bơi.", "answer": ["Mình", "thích", "đi", "bơi"], "distractors": ["bởi", "bới"] }
+      ]
+    }
+  ]
+}

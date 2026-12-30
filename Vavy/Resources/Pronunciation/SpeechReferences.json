@@ -1,0 +1,72 @@
+[
+  {
+    "word": "mà",
+    "dialect": "south",
+    "resource": "ref-1",
+    "source": "https://commons.wikimedia.org/wiki/File:LL-Q9199_%28vie%29-Jessica_Nguyen_%28Pamputt%29-m%C3%A0.wav",
+    "speaker": "Jessica Nguyen (Pamputt)"
+  },
+  {
+    "word": "má",
+    "dialect": "south",
+    "resource": "ref-2",
+    "source": "https://commons.wikimedia.org/wiki/File:LL-Q9199_%28vie%29-Jessica_Nguyen_%28Pamputt%29-m%C3%A1.wav",
+    "speaker": "Jessica Nguyen (Pamputt)"
+  },
+  {
+    "word": "mã",
+    "dialect": "north",
+    "resource": "ref-4",
+    "source": "https://commons.wikimedia.org/wiki/File:LL-Q9199_%28vie%29-Penn_Zero_MSSJ-m%C3%A3.wav",
+    "speaker": "Penn Zero MSSJ"
+  },
+  {
+    "word": "mạ",
+    "dialect": "south",
+    "resource": "ref-5",
+    "source": "https://commons.wikimedia.org/wiki/File:LL-Q9199_%28vie%29-Jessica_Nguyen_%28Pamputt%29-m%E1%BA%A1.wav",
+    "speaker": "Jessica Nguyen (Pamputt)"
+  },
+  {
+    "word": "ba",
+    "dialect": "north",
+    "resource": "ref-6",
+    "source": "https://commons.wikimedia.org/wiki/File:LL-Q9199_%28vie%29-Penn_Zero_MSSJ-ba.wav",
+    "speaker": "Penn Zero MSSJ"
+  },
+  {
+    "word": "ba",
+    "dialect": "south",
+    "resource": "ref-6-2",
+    "source": "https://commons.wikimedia.org/wiki/File:LL-Q9199_%28vie%29-Jessica_Nguyen_%28Pamputt%29-ba.wav",
+    "speaker": "Jessica Nguyen (Pamputt)"
+  },
+  {
+    "word": "bà",
+    "dialect": "north",
+    "resource": "ref-7",
+    "source": "https://commons.wikimedia.org/wiki/File:LL-Q9199_%28vie%29-Penn_Zero_MSSJ-b%C3%A0.wav",
+    "speaker": "Penn Zero MSSJ"
+  },
+  {
+    "word": "bá",
+    "dialect": "north",
+    "resource": "ref-8",
+    "source": "https://commons.wikimedia.org/wiki/File:LL-Q9199_%28vie%29-Penn_Zero_MSSJ-b%C3%A1.wav",
+    "speaker": "Penn Zero MSSJ"
+  },
+  {
+    "word": "bả",
+    "dialect": "north",
+    "resource": "ref-9",
+    "source": "https://commons.wikimedia.org/wiki/File:LL-Q9199_%28vie%29-Penn_Zero_MSSJ-b%E1%BA%A3.wav",
+    "speaker": "Penn Zero MSSJ"
+  },
+  {
+    "word": "cà",
+    "dialect": "south",
+    "resource": "ref-13",
+    "source": "https://commons.wikimedia.org/wiki/File:LL-Q9199_%28vie%29-Jessica_Nguyen_%28Pamputt%29-c%C3%A0.wav",
+    "speaker": "Jessica Nguyen (Pamputt)"
+  }
+]

@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "tones",
+  "order": 2,
+  "title": { "vi": "Thanh điệu", "en": "The six tones" },
+  "summary": "Hear, see and say the six tones.",
+  "icon": "waveform.path",
+  "accent": "green",
+  "requires": ["greetings"],
+  "glossary": {
+    "Mẹ": "mother", "Me": "tamarind", "tôi": "I, my", "Tôi": "I, my", "rất": "very", "khỏe": "healthy",
+    "khoe": "to show off", "đi": "to go", "ngủ": "to sleep", "ngu": "stupid", "ngụ": "to reside",
+    "con": "classifier for animals", "cá": "fish", "cà": "eggplant", "bơi": "to swim",
+    "bị": "to suffer, to have (something bad)", "đau": "pain, to hurt", "đầu": "head", "đậu": "bean", "đâu": "where"
+  },
+  "activities": [
+    {
+      "type": "toneExplorer",
+      "id": "tones-ma",
+      "syllable": "ma",
+      "practiceGoal": 5,
+      "tip": "In Saigon speech, hỏi and ngã sound almost the same. The app teaches Hà Nội pitch by default.",
+      "words": [
+        { "word": "ma", "meaning": "ghost" },
+        { "word": "mà", "meaning": "but; which" },
+        { "word": "má", "meaning": "mother (South); cheek" },
+        { "word": "mả", "meaning": "grave, tomb" },
+        { "word": "mã", "meaning": "horse (Sino-Vietnamese); code" },
+        { "word": "mạ", "meaning": "rice seedling" }
+      ]
+    },
+    {
+      "type": "quiz",
+      "id": "tones-quiz",
+      "questions": [
+        { "ask": { "vi": "Từ nào có nghĩa…", "en": "Which word means…" }, "prompt": "horse", "options": ["má", "mà", "mã", "mạ"], "answer": 2, "note": "mã (ngã tone) = horse, a Sino-Vietnamese word; everyday Vietnamese says ngựa. má = mother/cheek, mà = but, mạ = rice seedling." },
+        { "ask": { "vi": "Thanh điệu nào?", "en": "Which tone?" }, "prompt": "mẹ", "audio": "mẹ", "options": ["sắc", "nặng", "hỏi", "huyền"], "answer": 1, "note": "mẹ (mother) carries the dot below: nặng, low and cut short." },
+        { "ask": { "vi": "Thanh điệu nào?", "en": "Which tone?" }, "prompt": "cá", "audio": "cá", "options": ["huyền", "ngang", "sắc", "ngã"], "answer": 2, "note": "cá = fish. The acute mark is sắc: rise sharply." },
+        { "ask": { "vi": "Thanh điệu nào?", "en": "Which tone?" }, "prompt": "bò", "audio": "bò", "options": ["huyền", "sắc", "hỏi", "nặng"], "answer": 0, "note": "bò = cow, beef. The grave mark is huyền: low and falling." },
+        { "ask": { "vi": "Từ nào có nghĩa…", "en": "Which word means…" }, "prompt": "rice seedling", "options": ["ma", "mạ", "mả", "má"], "answer": 1, "note": "mạ = rice seedling. mả = tomb, má = mother (South) or cheek." },
+        { "ask": { "vi": "Thanh điệu nào?", "en": "Which tone?" }, "prompt": "phở", "audio": "phở", "options": ["ngã", "hỏi", "sắc", "ngang"], "answer": 1, "note": "phở has the hook above: hỏi, dip down then come back up." }
+      ]
+    },
+    {
+      "type": "spotError",
+      "id": "tones-spot",
+      "items": [
+        { "words": ["Me", "tôi", "rất", "khỏe"], "punct": ".", "index": 0, "correct": "Mẹ", "wrongMeaning": "tamarind", "literal": "“My tamarind is very healthy”", "en": "My mother is very healthy." },
+        { "words": ["Tôi", "đi", "ngu"], "punct": ".", "index": 2, "correct": "ngủ", "wrongMeaning": "stupid", "literal": "“I go stupid”", "en": "I am going to sleep." },
+        { "words": ["Con", "cà", "bơi"], "punct": ".", "index": 1, "correct": "cá", "wrongMeaning": "eggplant", "literal": "“The eggplant is swimming”", "en": "The fish is swimming." },
+        { "words": ["Tôi", "bị", "đau", "đậu"], "punct": ".", "index": 3, "correct": "đầu", "wrongMeaning": "bean", "literal": "“I have a bean ache”", "en": "I have a headache." }
+      ]
+    },
+    {
+      "type": "buildSentence",
+      "id": "tones-build",
+      "items": [
+        { "en": "My mother is very healthy.", "vi": "Mẹ tôi rất khỏe.", "answer": ["Mẹ", "tôi", "rất", "khỏe"], "distractors": ["Me", "khoe"] },
+        { "en": "I am going to sleep.", "vi": "Tôi đi ngủ.", "answer": ["Tôi", "đi", "ngủ"], "distractors": ["ngu", "ngụ"] },
+        { "en": "I have a headache.", "vi": "Tôi bị đau đầu.", "answer": ["Tôi", "bị", "đau", "đầu"], "distractors": ["đậu", "đâu"] }
+      ]
+    }
+  ]
+}

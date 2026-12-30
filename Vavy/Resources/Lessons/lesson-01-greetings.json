@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "greetings",
+  "order": 1,
+  "title": { "vi": "Chào hỏi", "en": "Greetings" },
+  "summary": "Say hello, introduce yourself, say goodbye.",
+  "icon": "hand.wave",
+  "accent": "green",
+  "glossary": {
+    "xin": "to ask (polite)", "chào": "hello, to greet", "anh": "you (to a slightly older man)",
+    "chị": "you (to a slightly older woman)", "bạn": "you, friend", "khỏe": "well, healthy",
+    "không": "no; question particle", "tôi": "I, me, my", "cảm ơn": "thank you", "tên": "name",
+    "là": "to be", "rất": "very", "vui": "glad, happy", "được": "to get to, can", "gặp": "to meet",
+    "lỗi": "fault, mistake", "tạm biệt": "goodbye", "nhiều": "much, many", "vâng": "yes (polite, North)",
+    "dạ": "yes (polite, South)", "ạ": "polite particle", "hẹn": "to arrange to meet", "lại": "again"
+  },
+  "activities": [
+    {
+      "type": "phrasebook",
+      "id": "greetings-phrases",
+      "phrases": [
+        { "vi": "Xin chào!", "en": "Hello!", "words": [{ "vi": "xin", "en": "to ask (polite)" }, { "vi": "chào", "en": "greet" }] },
+        { "vi": "Chào anh!", "en": "Hi! (to a slightly older man)", "words": [{ "vi": "chào", "en": "greet" }, { "vi": "anh", "en": "older brother; you" }] },
+        { "vi": "Chào chị!", "en": "Hi! (to a slightly older woman)", "words": [{ "vi": "chào", "en": "greet" }, { "vi": "chị", "en": "older sister; you" }] },
+        { "vi": "Bạn khỏe không?", "en": "How are you?", "words": [{ "vi": "bạn", "en": "you, friend" }, { "vi": "khỏe", "en": "well, healthy" }, { "vi": "không", "en": "question particle" }] },
+        { "vi": "Tôi khỏe, cảm ơn.", "en": "I'm fine, thank you.", "words": [{ "vi": "tôi", "en": "I" }, { "vi": "khỏe", "en": "well" }, { "vi": "cảm ơn", "en": "thank you" }] },
+        { "vi": "Tên tôi là Nam.", "en": "My name is Nam.", "words": [{ "vi": "tên", "en": "name" }, { "vi": "tôi", "en": "my" }, { "vi": "là", "en": "is" }, { "vi": "Nam", "en": "Nam (a name)" }] },
+        { "vi": "Rất vui được gặp bạn.", "en": "Nice to meet you.", "words": [{ "vi": "rất", "en": "very" }, { "vi": "vui", "en": "glad" }, { "vi": "được", "en": "to get to" }, { "vi": "gặp", "en": "meet" }, { "vi": "bạn", "en": "you" }] },
+        { "vi": "Vâng ạ.", "south": "Dạ.", "en": "Yes. (polite)", "words": [{ "vi": "vâng", "en": "yes (polite, North)" }, { "vi": "ạ", "en": "polite particle" }], "southWords": [{ "vi": "dạ", "en": "yes (polite, South)" }] },
+        { "vi": "Xin lỗi.", "en": "Sorry; excuse me.", "words": [{ "vi": "xin", "en": "to ask" }, { "vi": "lỗi", "en": "fault" }] },
+        { "vi": "Tạm biệt! Hẹn gặp lại.", "en": "Goodbye! See you again.", "words": [{ "vi": "tạm biệt", "en": "goodbye" }, { "vi": "hẹn", "en": "arrange to meet" }, { "vi": "gặp", "en": "meet" }, { "vi": "lại", "en": "again" }] }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "greetings-vocab",
+      "cards": [
+        { "vi": "chào", "en": "hello, to greet", "example": "Chào chị!", "exampleEn": "Hi! (to an older woman)" },
+        { "vi": "cảm ơn", "en": "thank you", "example": "Cảm ơn chị nhiều.", "exampleEn": "Thank you very much." },
+        { "vi": "xin lỗi", "en": "sorry, excuse me", "example": "Xin lỗi, tôi đến muộn.", "exampleEn": "Sorry, I'm late." },
+        { "vi": "tạm biệt", "en": "goodbye", "example": "Tạm biệt, hẹn gặp lại!", "exampleEn": "Goodbye, see you again!" },
+        { "vi": "khỏe", "en": "well, healthy", "example": "Mẹ tôi rất khỏe.", "exampleEn": "My mother is very healthy." },
+        { "vi": "tên", "en": "name", "example": "Tên bạn là gì?", "exampleEn": "What is your name?" },
+        { "vi": "vui", "en": "glad, happy", "example": "Tôi rất vui.", "exampleEn": "I am very happy." }
+      ]
+    },
+    {
+      "type": "quiz",
+      "id": "greetings-quiz",
+      "questions": [
+        { "ask": { "vi": "Chọn nghĩa đúng", "en": "Pick the meaning" }, "prompt": "Cảm ơn", "audio": "Cảm ơn", "options": ["Thank you", "Sorry", "Goodbye", "Hello"], "answer": 0, "note": "Cảm ơn = thank you. Add “nhiều” for “thanks a lot”: Cảm ơn nhiều." },
+        { "ask": { "vi": "Dịch sang tiếng Việt", "en": "Translate" }, "prompt": "Goodbye", "options": ["Xin lỗi", "Tạm biệt", "Xin chào", "Không"], "answer": 1, "note": "Tạm biệt = goodbye. Xin lỗi means “sorry” or “excuse me”." },
+        { "ask": { "vi": "Chọn nghĩa đúng", "en": "Pick the meaning" }, "prompt": "Bạn khỏe không?", "audio": "Bạn khỏe không?", "options": ["How are you?", "Where are you?", "Who are you?", "What is this?"], "answer": 0, "note": "khỏe = well, healthy. “không” at the end turns a statement into a yes/no question." },
+        { "ask": { "vi": "Điền vào chỗ trống", "en": "Fill the gap" }, "prompt": "Tên tôi ___ Lan.", "audio": "Tên tôi là Lan.", "options": ["là", "có", "ở", "đi"], "answer": 0, "note": "là = to be, linking a name or noun: Tên tôi là Lan = My name is Lan." },
+        { "ask": { "vi": "Chọn nghĩa đúng", "en": "Pick the meaning" }, "prompt": "Xin lỗi", "audio": "Xin lỗi", "options": ["Sorry / excuse me", "Thank you", "Please", "Hello"], "answer": 0, "note": "Xin lỗi works both as an apology and to get someone's attention." }
+      ]
+    },
+    {
+      "type": "conversation",
+      "id": "greetings-talk",
+      "title": { "vi": "Làm quen", "en": "Meeting someone new" },
+      "partner": { "name": "Anh Minh", "place": "lớp học", "initial": "M" },
+      "dialect": "north",
+      "turns": [
+        { "partner": { "vi": "Xin chào! Tôi là Minh.", "en": "Hello! I'm Minh." }, "user": { "vi": "Chào anh! Tên tôi là Nam.", "en": "Hi! My name is Nam." } },
+        { "partner": { "vi": "Rất vui được gặp bạn. Bạn khỏe không?", "en": "Nice to meet you. How are you?" }, "user": { "vi": "Tôi khỏe, cảm ơn anh.", "en": "I'm fine, thank you." } },
+        { "partner": { "vi": "Hẹn gặp lại nhé!", "en": "See you again!" }, "user": { "vi": "Tạm biệt anh!", "en": "Goodbye!" } }
+      ],
+      "roleplay": {
+        "persona": "Minh, a friendly 30-year-old office worker from Hà Nội who just joined the same evening class as the learner.",
+        "setting": "The first evening of a language class, before the lesson starts.",
+        "goals": ["Greet Minh", "Say your name", "Ask how he is", "Say goodbye"],
+        "opening": "Xin chào! Tôi là Minh. Bạn tên là gì?"
+      }
+    }
+  ]
+}

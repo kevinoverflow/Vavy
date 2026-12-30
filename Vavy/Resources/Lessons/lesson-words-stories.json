@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "id": "words-stories",
+  "order": 31,
+  "title": {"vi": "Từ vựng: Phim & truyện", "en": "Words: Films & stories"},
+  "summary": "Dramatic words from films, games and stories.",
+  "icon": "film",
+  "accent": "clay",
+  "requires": ["genz"],
+  "glossary": {
+    "đối thủ": "opponent, rival", "chết": "to die", "giết": "to kill", "trốn": "to hide; to escape",
+    "chiến đấu": "to fight", "kẻ thù": "enemy", "giấu": "to hide (something)", "tấn công": "to attack",
+    "thua": "to lose", "vãi": "damn, as hell (vulgar slang)", "vua": "king", "cứu": "to save",
+    "bắn": "to shoot", "vũ khí": "weapon, arms", "quân đội": "army", "hủy diệt": "to destroy"
+  },
+  "activities": [
+    {
+      "type": "vocab",
+      "id": "words-stories-deck-1",
+      "title": {"vi": "Bộ thẻ 1", "en": "Deck 1 of 2"},
+      "cards": [
+        {"vi": "đối thủ", "en": "opponent, rival", "example": "Đối thủ của trận đấu là ai?", "exampleEn": "Who's the opponent in this match?"},
+        {"vi": "chết", "en": "to die", "example": "Con chó đã chết vì bệnh.", "exampleEn": "My dog died because of illness."},
+        {"vi": "giết", "en": "to kill", "example": "Tôi giết con ruồi.", "exampleEn": "I killed a fly."},
+        {"vi": "trốn", "en": "to hide; to escape", "example": "Con mèo trốn dưới gầm giường.", "exampleEn": "The cat is hiding under the bed."},
+        {"vi": "chiến đấu", "en": "to fight", "example": "Anh ấy đã chiến đấu đến cùng.", "exampleEn": "He fought to the very end."},
+        {"vi": "kẻ thù", "en": "enemy", "example": "Kẻ thù đang ẩn nấp ở đó.", "exampleEn": "The enemy is hiding there."},
+        {"vi": "giấu", "en": "to hide (something)", "example": "Bạn có giấu tôi điều gì không?", "exampleEn": "Do you hide something from me?"},
+        {"vi": "tấn công", "en": "to attack", "example": "Con chó tấn công người lạ.", "exampleEn": "The dog attacked a stranger."}
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "words-stories-deck-2",
+      "title": {"vi": "Bộ thẻ 2", "en": "Deck 2 of 2"},
+      "cards": [
+        {"vi": "thua", "en": "to lose", "example": "Yamada đã thua Hoàng.", "exampleEn": "Yamada lost to Hoàng."},
+        {"vi": "vãi", "en": "damn, as hell (vulgar slang)", "example": "Hôm nay trời nóng vãi.", "exampleEn": "Today the weather is hot as hell."},
+        {"vi": "vua", "en": "king", "example": "Tôi đã tham quan lăng mộ của nhà vua.", "exampleEn": "I visited the king's tomb."},
+        {"vi": "cứu", "en": "to save", "example": "Cô ấy đã được một người lạ cứu.", "exampleEn": "She was saved by a stranger."},
+        {"vi": "bắn", "en": "to shoot", "example": "Tôi đã bắn pháo hoa.", "exampleEn": "I set off fireworks."},
+        {"vi": "vũ khí", "en": "weapon, arms", "example": "Hãy mang theo vũ khí của bạn.", "exampleEn": "Bring your weapons."},
+        {"vi": "quân đội", "en": "army", "example": "Người bị thương đã được đưa đến bệnh viện quân đội.", "exampleEn": "The injured were taken to the army hospital."},
+        {"vi": "hủy diệt", "en": "to destroy", "example": "Tôi sẽ hủy diệt bạn.", "exampleEn": "I will destroy you."}
+      ]
+    },
+    {
+      "type": "quiz",
+      "id": "words-stories-quiz",
+      "title": {"vi": "Kiểm tra nhanh", "en": "Quick check"},
+      "questions": [
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "chiến đấu", "audio": "chiến đấu", "options": ["opponent, rival", "to fight", "to save", "to die"], "answer": 1, "note": "chiến đấu = to fight. Anh ấy đã chiến đấu đến cùng. = He fought to the very end."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "kẻ thù", "audio": "kẻ thù", "options": ["enemy", "to attack", "to hide; to escape", "to shoot"], "answer": 0, "note": "kẻ thù = enemy. Kẻ thù đang ẩn nấp ở đó. = The enemy is hiding there."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "giết", "audio": "giết", "options": ["king", "enemy", "to kill", "opponent, rival"], "answer": 2, "note": "giết = to kill. Tôi giết con ruồi. = I killed a fly."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "cứu", "audio": "cứu", "options": ["army", "weapon, arms", "to save", "king"], "answer": 2, "note": "cứu = to save. Cô ấy đã được một người lạ cứu. = She was saved by a stranger."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "vua", "audio": "vua", "options": ["to lose", "king", "to fight", "to attack"], "answer": 1, "note": "vua = king. Tôi đã tham quan lăng mộ của nhà vua. = I visited the king's tomb."},
+        {"ask": {"vi": "Dịch sang tiếng Việt", "en": "Translate"}, "prompt": "to lose", "options": ["tấn công", "kẻ thù", "thua", "bắn"], "answer": 2, "note": "thua = to lose. Yamada đã thua Hoàng. = Yamada lost to Hoàng."},
+        {"ask": {"vi": "Dịch sang tiếng Việt", "en": "Translate"}, "prompt": "opponent, rival", "options": ["trốn", "vũ khí", "chiến đấu", "đối thủ"], "answer": 3, "note": "đối thủ = opponent, rival. Đối thủ của trận đấu là ai? = Who's the opponent in this match?"},
+        {"ask": {"vi": "Dịch sang tiếng Việt", "en": "Translate"}, "prompt": "to hide (something)", "options": ["giết", "giấu", "chết", "bắn"], "answer": 1, "note": "giấu = to hide (something). Bạn có giấu tôi điều gì không? = Do you hide something from me?"}
+      ]
+    }
+  ]
+}

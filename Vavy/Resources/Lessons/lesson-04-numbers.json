@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "numbers",
+  "order": 5,
+  "title": { "vi": "Số đếm", "en": "Numbers" },
+  "summary": "Count, ask prices, bargain at the market.",
+  "icon": "number",
+  "accent": "gold",
+  "requires": ["pho-stall"],
+  "glossary": {
+    "một": "one", "hai": "two", "ba": "three", "bốn": "four", "năm": "five; year", "sáu": "six", "bảy": "seven",
+    "tám": "eight", "chín": "nine", "mười": "ten", "Mười": "ten", "mươi": "tens (in 20, 30…)", "lăm": "five (in 15, 25…)",
+    "mốt": "one (in 21, 31…)", "nghìn": "thousand (North)", "ngàn": "thousand (South)", "đồng": "đồng (currency)",
+    "đông": "winter; crowded", "lắm": "very", "Đắt": "expensive", "đắt": "expensive (North)", "mắc": "expensive (South)",
+    "Đất": "earth, soil", "quá": "too, so", "qua": "to pass by", "Cho": "give", "cháu": "me (to an elder); grandchild",
+    "cân": "kilogram; scale", "hái": "to pick (fruit)", "cạn": "dry, shallow", "cam": "orange", "bớt": "to reduce",
+    "chục": "ten (South, counting tens)", "bao nhiêu": "how much, how many", "tiền": "money"
+  },
+  "activities": [
+    {
+      "type": "phrasebook",
+      "id": "numbers-phrases",
+      "phrases": [
+        { "vi": "Một, hai, ba.", "en": "One, two, three.", "words": [{ "vi": "một", "en": "one" }, { "vi": "hai", "en": "two" }, { "vi": "ba", "en": "three" }] },
+        { "vi": "Bốn, năm, sáu.", "en": "Four, five, six.", "words": [{ "vi": "bốn", "en": "four" }, { "vi": "năm", "en": "five" }, { "vi": "sáu", "en": "six" }] },
+        { "vi": "Bảy, tám, chín, mười.", "en": "Seven, eight, nine, ten.", "words": [{ "vi": "bảy", "en": "seven" }, { "vi": "tám", "en": "eight" }, { "vi": "chín", "en": "nine" }, { "vi": "mười", "en": "ten" }] },
+        { "vi": "Mười lăm.", "en": "Fifteen.", "words": [{ "vi": "mười", "en": "ten" }, { "vi": "lăm", "en": "five (after mười)" }] },
+        { "vi": "Hai mươi mốt.", "en": "Twenty-one.", "words": [{ "vi": "hai", "en": "two" }, { "vi": "mươi", "en": "tens" }, { "vi": "mốt", "en": "one (after mươi)" }] },
+        { "vi": "Bao nhiêu tiền?", "en": "How much is it?", "words": [{ "vi": "bao nhiêu", "en": "how much" }, { "vi": "tiền", "en": "money" }] },
+        { "vi": "Năm mươi nghìn đồng.", "south": "Năm chục ngàn đồng.", "en": "Fifty thousand đồng.",
+          "words": [{ "vi": "năm", "en": "five" }, { "vi": "mươi", "en": "tens" }, { "vi": "nghìn", "en": "thousand" }, { "vi": "đồng", "en": "đồng" }],
+          "southWords": [{ "vi": "năm", "en": "five" }, { "vi": "chục", "en": "tens" }, { "vi": "ngàn", "en": "thousand" }, { "vi": "đồng", "en": "đồng" }] },
+        { "vi": "Đắt quá!", "south": "Mắc quá!", "en": "Too expensive!",
+          "words": [{ "vi": "đắt", "en": "expensive" }, { "vi": "quá", "en": "too" }],
+          "southWords": [{ "vi": "mắc", "en": "expensive" }, { "vi": "quá", "en": "too" }] },
+        { "vi": "Bớt cho em đi!", "en": "Give me a discount!", "words": [{ "vi": "bớt", "en": "reduce" }, { "vi": "cho", "en": "for" }, { "vi": "em", "en": "me" }, { "vi": "đi", "en": "go on (softener)" }] }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "numbers-vocab",
+      "cards": [
+        { "vi": "một", "en": "one", "example": "Một cốc cà phê.", "exampleEn": "A cup of coffee." },
+        { "vi": "hai", "en": "two", "example": "Hai bát phở bò.", "exampleEn": "Two bowls of beef phở." },
+        { "vi": "ba", "en": "three", "example": "Tôi có ba con mèo.", "exampleEn": "I have three cats." },
+        { "vi": "bốn", "en": "four", "example": "Bốn người.", "exampleEn": "Four people." },
+        { "vi": "năm", "en": "five", "example": "Năm nghìn đồng.", "exampleEn": "Five thousand đồng." },
+        { "vi": "sáu", "en": "six", "example": "Sáu giờ sáng.", "exampleEn": "Six in the morning." },
+        { "vi": "bảy", "en": "seven", "example": "Một tuần có bảy ngày.", "exampleEn": "A week has seven days." },
+        { "vi": "tám", "en": "eight", "example": "Tám giờ tối.", "exampleEn": "Eight in the evening." },
+        { "vi": "chín", "en": "nine", "example": "Chín quả cam.", "exampleEn": "Nine oranges." },
+        { "vi": "mười", "en": "ten", "example": "Mười nghìn đồng.", "exampleEn": "Ten thousand đồng." }
+      ]
+    },
+    {
+      "type": "quiz",
+      "id": "numbers-quiz",
+      "questions": [
+        { "ask": { "vi": "Số mấy?", "en": "Which number?" }, "prompt": "bảy", "audio": "bảy", "options": ["7", "8", "6", "9"], "answer": 0, "note": "bảy = 7, with the hỏi tone. Don't confuse it with bày (to display)." },
+        { "ask": { "vi": "Dịch sang tiếng Việt", "en": "Translate" }, "prompt": "fifteen", "options": ["mười năm", "mười lăm", "năm mươi", "lăm mười"], "answer": 1, "note": "After mười, năm (five) becomes lăm: mười lăm = 15. Năm mươi = 50." },
+        { "ask": { "vi": "Dịch sang tiếng Việt", "en": "Translate" }, "prompt": "twenty-one", "options": ["hai mười một", "hai mươi mốt", "hai một", "mười hai"], "answer": 1, "note": "Tens use mươi (no tone), and after mươi, một becomes mốt: hai mươi mốt = 21." },
+        { "ask": { "vi": "Chọn nghĩa đúng", "en": "Pick the meaning" }, "prompt": "Đắt quá!", "audio": "Đắt quá!", "options": ["Too expensive!", "Very cheap!", "How much?", "Delicious!"], "answer": 0, "note": "đắt = expensive (North). In the South you will hear mắc: Mắc quá!" },
+        { "ask": { "vi": "Điền vào chỗ trống", "en": "Fill the gap" }, "prompt": "Năm mươi ___ đồng.", "audio": "Năm mươi nghìn đồng.", "options": ["nghìn", "người", "ngày", "ngon"], "answer": 0, "note": "nghìn = thousand. In the South: ngàn." }
+      ]
+    },
+    {
+      "type": "conversation",
+      "id": "numbers-talk",
+      "title": { "vi": "Mặc cả ở chợ", "en": "Bargaining at the market" },
+      "partner": { "name": "Cô Hoa", "place": "chợ", "initial": "H" },
+      "dialect": "north",
+      "turns": [
+        { "partner": { "vi": "Cháu mua gì?", "en": "What would you like to buy?" }, "user": { "vi": "Cô ơi, cam bao nhiêu tiền một cân?", "en": "How much is a kilo of oranges?" } },
+        { "partner": { "vi": "Năm mươi nghìn một cân.", "en": "Fifty thousand a kilo." }, "user": { "vi": "Đắt quá! Bốn mươi nghìn được không cô?", "en": "Too expensive! Is forty thousand OK?" } },
+        { "partner": { "vi": "Thôi được, bốn mươi lăm nghìn nhé.", "en": "Alright, forty-five thousand then." }, "user": { "vi": "Vâng, cho cháu hai cân.", "en": "OK, two kilos for me, please." } }
+      ],
+      "roleplay": {
+        "persona": "Cô Hoa, a friendly but shrewd fruit seller at a Hà Nội market who enjoys bargaining and calls the learner “cháu”.",
+        "setting": "A fruit stall at Chợ Đồng Xuân in the morning.",
+        "goals": ["Ask the price of a fruit", "Say it is too expensive", "Bargain to a lower price", "Buy an amount using a number"],
+        "opening": "Cam ngon lắm cháu ơi! Cháu mua gì?"
+      }
+    },
+    {
+      "type": "spotError",
+      "id": "numbers-spot",
+      "items": [
+        { "words": ["Mười", "lắm", "nghìn", "đồng"], "punct": ".", "index": 1, "correct": "lăm", "wrongMeaning": "very, really", "literal": "“Ten very thousand đồng”", "en": "Fifteen thousand đồng." },
+        { "words": ["Bảy", "giơ", "sáng"], "punct": ".", "index": 1, "correct": "giờ", "wrongMeaning": "to raise (a hand)", "literal": "“Seven raise morning”", "en": "Seven in the morning." },
+        { "words": ["Năm", "mươi", "nghìn", "đông"], "punct": ".", "index": 3, "correct": "đồng", "wrongMeaning": "winter; crowded", "literal": "“Fifty thousand winters”", "en": "Fifty thousand đồng." }
+      ]
+    },
+    {
+      "type": "buildSentence",
+      "id": "numbers-build",
+      "items": [
+        { "en": "Fifteen thousand đồng.", "vi": "Mười lăm nghìn đồng.", "answer": ["Mười", "lăm", "nghìn", "đồng"], "distractors": ["năm", "đông", "lắm"] },
+        { "en": "Too expensive!", "vi": "Đắt quá!", "answer": ["Đắt", "quá"], "distractors": ["Đất", "qua"] },
+        { "en": "Two kilos for me, please.", "vi": "Cho cháu hai cân.", "answer": ["Cho", "cháu", "hai", "cân"], "distractors": ["hái", "cạn"] }
+      ]
+    }
+  ]
+}

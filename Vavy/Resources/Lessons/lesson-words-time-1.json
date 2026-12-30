@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "words-time-1",
+  "order": 6,
+  "title": {"vi": "Từ vựng: Thời gian 1", "en": "Words: Time 1"},
+  "summary": "When, how often, how long.",
+  "icon": "clock",
+  "accent": "clay",
+  "requires": ["numbers"],
+  "glossary": {
+    "sau": "after; behind", "luôn luôn": "always", "trước": "before; in front of", "lần sau": "next time",
+    "từ bây giờ": "from now on", "lần này": "this time", "cho đến bây giờ": "until now", "thời gian": "time",
+    "bắt đầu": "to start", "sáng nay": "this morning", "vẫn": "still", "sau đó": "afterwards",
+    "hàng tháng": "every month, monthly", "mỗi năm": "each year", "sớm": "early", "liên tục": "constantly, continuously",
+    "kết thúc": "to finish", "thời gian trôi qua": "time passes", "năm nay": "this year", "năm ngoái": "last year",
+    "năm sau": "next year", "không bao giờ": "never", "sau này": "later on, in the future", "mùa xuân": "spring",
+    "mùa hè": "summer", "mùa thu": "autumn", "mùa đông": "winter", "ngày": "day; date",
+    "khoảng thời gian": "period of time"
+  },
+  "activities": [
+    {
+      "type": "vocab",
+      "id": "words-time-1-deck-1",
+      "title": {"vi": "Bộ thẻ 1", "en": "Deck 1 of 3"},
+      "cards": [
+        {"vi": "sau", "en": "after; behind", "example": "Hoàng đang đứng sau nhà.", "exampleEn": "Hoàng stands behind the house."},
+        {"vi": "luôn luôn", "en": "always", "example": "Anh luôn luôn nhớ em.", "exampleEn": "I always miss you."},
+        {"vi": "trước", "en": "before; in front of", "example": "Chúng ta gặp nhau trước nhà hàng.", "exampleEn": "We meet in front of the restaurant."},
+        {"vi": "lần sau", "en": "next time", "example": "Lần sau chúng ta gặp nhau ở đâu?", "exampleEn": "Where do we meet next time?"},
+        {"vi": "từ bây giờ", "en": "from now on", "example": "Từ bây giờ em sẽ tập gym nhiều hơn.", "exampleEn": "From now on I will go to the gym more."},
+        {"vi": "lần này", "en": "this time", "example": "Lần này tôi tha thứ cho bạn.", "exampleEn": "This time I forgive you."},
+        {"vi": "cho đến bây giờ", "en": "until now", "example": "Em là cô gái xinh đẹp nhất cho đến bây giờ.", "exampleEn": "You are the prettiest girl until now."},
+        {"vi": "thời gian", "en": "time", "example": "Thời gian trôi nhanh.", "exampleEn": "Time flies."},
+        {"vi": "bắt đầu", "en": "to start", "example": "Tôi mới bắt đầu học tiếng Việt.", "exampleEn": "I just started learning Vietnamese."},
+        {"vi": "sáng nay", "en": "this morning", "example": "Tôi dọn dẹp bếp sáng nay.", "exampleEn": "I cleaned the kitchen this morning."}
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "words-time-1-deck-2",
+      "title": {"vi": "Bộ thẻ 2", "en": "Deck 2 of 3"},
+      "cards": [
+        {"vi": "vẫn", "en": "still", "example": "Bạn vẫn còn yêu người yêu cũ không?", "exampleEn": "Do you still love your ex?"},
+        {"vi": "sau đó", "en": "afterwards", "example": "Đầu tiên đi thẳng, sau đó rẽ trái.", "exampleEn": "First go straight, then turn left."},
+        {"vi": "hàng tháng", "en": "every month, monthly", "example": "Tôi tiết kiệm tiền hàng tháng.", "exampleEn": "I save money each month."},
+        {"vi": "mỗi năm", "en": "each year", "example": "Mỗi năm, tôi đều về nhà vào dịp Giáng sinh.", "exampleEn": "Each year, I return home for Christmas."},
+        {"vi": "sớm", "en": "early", "example": "Sáng nay tôi dậy lúc năm giờ. – Sớm quá nhỉ!", "exampleEn": "I got up at five this morning. – That's so early!"},
+        {"vi": "liên tục", "en": "constantly, continuously", "example": "Anh liên tục nghĩ về em.", "exampleEn": "I think about you constantly."},
+        {"vi": "kết thúc", "en": "to finish", "example": "Cuộc họp sẽ kết thúc vào lúc 4 giờ.", "exampleEn": "The meeting ends at 4."},
+        {"vi": "thời gian trôi qua", "en": "time passes", "example": "Thời gian trôi qua nhanh.", "exampleEn": "Time flies fast."},
+        {"vi": "năm nay", "en": "this year", "example": "Năm nay tôi sẽ đi Hàn Quốc.", "exampleEn": "This year I'm going to Korea."},
+        {"vi": "năm ngoái", "en": "last year", "example": "Tôi đã đi Pháp năm ngoái.", "exampleEn": "I went to France last year."}
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "words-time-1-deck-3",
+      "title": {"vi": "Bộ thẻ 3", "en": "Deck 3 of 3"},
+      "cards": [
+        {"vi": "năm sau", "en": "next year", "example": "Năm sau chúng ta cùng đi du lịch nhé.", "exampleEn": "Let's travel together next year."},
+        {"vi": "không bao giờ", "en": "never", "example": "Anh không bao giờ hút thuốc.", "exampleEn": "I never smoke."},
+        {"vi": "sau này", "en": "later on, in the future", "example": "Sau này bạn muốn làm gì?", "exampleEn": "What do you want to do in the future?"},
+        {"vi": "mùa xuân", "en": "spring", "example": "Mùa xuân năm nay thật ấm áp.", "exampleEn": "The spring this year is warm."},
+        {"vi": "mùa hè", "en": "summer", "example": "Tôi rất thích mùa hè.", "exampleEn": "I really like summer."},
+        {"vi": "mùa thu", "en": "autumn", "example": "Cô ấy sẽ kết hôn vào mùa thu.", "exampleEn": "She will marry in autumn."},
+        {"vi": "mùa đông", "en": "winter", "example": "Mùa đông ở Canada rất lạnh.", "exampleEn": "Winter in Canada is very cold."},
+        {"vi": "ngày", "en": "day; date", "example": "Tôi đọc sách vào ngày nghỉ.", "exampleEn": "I read books on free days."},
+        {"vi": "khoảng thời gian", "en": "period of time", "example": "Anh ấy trả lời sau một khoảng thời gian ngắn.", "exampleEn": "He answered after a short period."}
+      ]
+    },
+    {
+      "type": "quiz",
+      "id": "words-time-1-quiz",
+      "title": {"vi": "Kiểm tra nhanh", "en": "Quick check"},
+      "questions": [
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "thời gian trôi qua", "audio": "thời gian trôi qua", "options": ["before; in front of", "after; behind", "time passes", "to start"], "answer": 2, "note": "thời gian trôi qua = time passes. Thời gian trôi qua nhanh. = Time flies fast."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "năm sau", "audio": "năm sau", "options": ["next year", "later on, in the future", "every month, monthly", "this year"], "answer": 0, "note": "năm sau = next year. Năm sau chúng ta cùng đi du lịch nhé. = Let's travel together next year."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "vẫn", "audio": "vẫn", "options": ["this morning", "each year", "still", "afterwards"], "answer": 2, "note": "vẫn = still. Bạn vẫn còn yêu người yêu cũ không? = Do you still love your ex?"},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "thời gian", "audio": "thời gian", "options": ["last year", "summer", "time", "to finish"], "answer": 2, "note": "thời gian = time. Thời gian trôi nhanh. = Time flies."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "ngày", "audio": "ngày", "options": ["after; behind", "day; date", "summer", "time"], "answer": 1, "note": "ngày = day; date. Tôi đọc sách vào ngày nghỉ. = I read books on free days."},
+        {"ask": {"vi": "Dịch sang tiếng Việt", "en": "Translate"}, "prompt": "after; behind", "options": ["ngày", "kết thúc", "lần này", "sau"], "answer": 3, "note": "sau = after; behind. Hoàng đang đứng sau nhà. = Hoàng stands behind the house."},
+        {"ask": {"vi": "Dịch sang tiếng Việt", "en": "Translate"}, "prompt": "winter", "options": ["sớm", "lần này", "mùa đông", "lần sau"], "answer": 2, "note": "mùa đông = winter. Mùa đông ở Canada rất lạnh. = Winter in Canada is very cold."},
+        {"ask": {"vi": "Dịch sang tiếng Việt", "en": "Translate"}, "prompt": "autumn", "options": ["năm sau", "bắt đầu", "mùa thu", "ngày"], "answer": 2, "note": "mùa thu = autumn. Cô ấy sẽ kết hôn vào mùa thu. = She will marry in autumn."}
+      ]
+    }
+  ]
+}

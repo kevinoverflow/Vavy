@@ -1,0 +1,11 @@
+Train usable 1583/1830, errors 32/39, speaker groups 50
+Test usable 496/554, errors 41/42, speaker groups 24
+Train CV depth 4, iterations 20, error weight 4 — false pass 3/32, false reject 546/1551, balanced accuracy 77.71%, AUC 0.862
+Train CV depth 3, iterations 50, error weight 8 — false pass 2/32, false reject 533/1551, balanced accuracy 79.69%, AUC 0.868
+Train CV depth 5, iterations 50, error weight 4 — false pass 0/32, false reject 523/1551, balanced accuracy 83.14%, AUC 0.912
+Training used 8 recorded references, 66 synthetic anchors, 1583 rated clips, depth 5, iterations 50, error weight 4
+Errors from 8 groups, largest contributes 23
+Bundled holdout — false pass 3/41, false reject 297/455, balanced accuracy 63.70%, AUC 0.565
+Bundled without the group contributing most errors — false pass 0/18, false reject 277/418, balanced accuracy 66.87%, AUC 0.581
+Candidate holdout — false pass 21/41, false reject 128/455, balanced accuracy 60.32%, AUC 0.664
+Candidate without the group contributing most errors — false pass 7/18, false reject 124/418, balanced accuracy 65.72%, AUC 0.757

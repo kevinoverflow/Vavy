@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "id": "words-little",
+  "order": 20,
+  "title": {"vi": "Từ vựng: Từ nhỏ, câu quen", "en": "Words: Little words & set phrases"},
+  "summary": "The glue words and replies you hear everywhere.",
+  "icon": "text.bubble",
+  "accent": "green",
+  "requires": ["grab"],
+  "glossary": {
+    "không": "no; not", "được thôi": "OK then, fine", "loại gì": "what kind of", "tự": "by yourself, oneself",
+    "cũng": "also, too", "tất nhiên": "of course", "rất": "very", "xin phép": "with your permission (to excuse yourself politely)",
+    "thế à": "oh really?", "không có gì": "you're welcome; it's nothing", "rất nhiều": "a lot", "nếu như": "if",
+    "hoàn toàn": "completely, (not) at all", "bởi vì": "because", "và": "and", "ở đâu": "where",
+    "hơi": "a bit", "khoảng": "approximately", "tại sao": "why", "như tôi nghĩ": "as I thought",
+    "trên đường": "on the way", "chắc chắn": "surely, definitely", "không thể được": "impossible, no way", "nên": "so, therefore; should",
+    "về": "about, regarding", "tất cả": "everything", "trừ": "except", "phần còn lại": "the rest",
+    "thêm": "more, extra", "hơn": "more, -er (than)", "khá": "quite, fairly", "có lẽ": "maybe, probably",
+    "dù sao thì": "anyway, in any case", "một chút": "a bit", "tôi không biết": "I don't know", "thực ra": "actually",
+    "vậy thì": "then, in that case", "trước hết": "first of all", "việc gì": "anything (wrong), what's the matter", "hầu như": "almost",
+    "nhiều thứ": "many things", "thật sự": "really, truly", "trực tiếp": "directly", "thực sự": "exactly, surely, truly",
+    "quá": "so, too (very)"
+  },
+  "activities": [
+    {
+      "type": "vocab",
+      "id": "words-little-deck-1",
+      "title": {"vi": "Bộ thẻ 1", "en": "Deck 1 of 4"},
+      "cards": [
+        {"vi": "không", "en": "no; not", "example": "Em độc thân không? – Không!", "exampleEn": "Are you single? – No!"},
+        {"vi": "được thôi", "en": "OK then, fine", "example": "Được thôi, vậy là đủ rồi.", "exampleEn": "Well, that is enough."},
+        {"vi": "loại gì", "en": "what kind of", "example": "Đây là loại thịt gì vậy?", "exampleEn": "What kind of meat is this?"},
+        {"vi": "tự", "en": "by yourself, oneself", "example": "Nếu có từ nào không hiểu, hãy tự tra.", "exampleEn": "If you don't understand a word, look it up yourself."},
+        {"vi": "cũng", "en": "also, too", "example": "Tôi cũng nghĩ như vậy.", "exampleEn": "I think so too."},
+        {"vi": "tất nhiên", "en": "of course", "example": "Tất nhiên là tôi nhớ bạn.", "exampleEn": "Of course I remember you."},
+        {"vi": "rất", "en": "very", "example": "Cuốn sách này rất thú vị.", "exampleEn": "This book is very interesting."},
+        {"vi": "xin phép", "en": "with your permission (to excuse yourself politely)", "example": "Cháu xin phép về ạ.", "exampleEn": "May I excuse myself and head home?"},
+        {"vi": "thế à", "en": "oh really?", "example": "Thế à? Tôi không biết.", "exampleEn": "Really? I didn't know."},
+        {"vi": "không có gì", "en": "you're welcome; it's nothing", "example": "Cảm ơn bạn! – Không có gì.", "exampleEn": "Thank you! – You're welcome."},
+        {"vi": "rất nhiều", "en": "a lot", "example": "Tôi tập luyện rất nhiều.", "exampleEn": "I work out a lot."},
+        {"vi": "nếu như", "en": "if", "example": "Nếu bạn có thời gian, chúng ta uống cà phê nhé.", "exampleEn": "If you have time, let's get a coffee."}
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "words-little-deck-2",
+      "title": {"vi": "Bộ thẻ 2", "en": "Deck 2 of 4"},
+      "cards": [
+        {"vi": "hoàn toàn", "en": "completely, (not) at all", "example": "Tôi hoàn toàn không hiểu.", "exampleEn": "I dont understand at all."},
+        {"vi": "bởi vì", "en": "because", "example": "Em thích anh bởi vì anh đẹp trai.", "exampleEn": "I like you because you are handsome."},
+        {"vi": "và", "en": "and", "example": "Tôi thích phở và bánh mì.", "exampleEn": "I like pho and banh mi."},
+        {"vi": "ở đâu", "en": "where", "example": "Chúng ta sẽ gặp nhau ở đâu?", "exampleEn": "Where will we meet?"},
+        {"vi": "hơi", "en": "a bit", "example": "Tôi hơi mệt.", "exampleEn": "I am a bit tired."},
+        {"vi": "khoảng", "en": "approximately", "example": "Tôi ngủ khoảng 3 tiếng mỗi ngày.", "exampleEn": "I sleep approximately 3 hours a day."},
+        {"vi": "tại sao", "en": "why", "example": "Tại sao bạn khóc?", "exampleEn": "Why are you crying?"},
+        {"vi": "như tôi nghĩ", "en": "as I thought", "example": "Đúng như tôi nghĩ!", "exampleEn": "Just as I thought!"},
+        {"vi": "trên đường", "en": "on the way", "example": "Bây giờ tôi đang trên đường đến công ty.", "exampleEn": "I'm on my way to the office."},
+        {"vi": "chắc chắn", "en": "surely, definitely", "example": "Ngày mai chắc chắn sẽ mưa.", "exampleEn": "Tomorrow it will surely rain."},
+        {"vi": "không thể được", "en": "impossible, no way", "example": "Điều đó là không thể được.", "exampleEn": "This can not be possible."},
+        {"vi": "nên", "en": "so, therefore; should", "example": "Anh bị cảm nên anh ở nhà.", "exampleEn": "I caught a cold, so I stayed home."}
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "words-little-deck-3",
+      "title": {"vi": "Bộ thẻ 3", "en": "Deck 3 of 4"},
+      "cards": [
+        {"vi": "về", "en": "about, regarding", "example": "Tôi muốn nói chuyện với bạn về vấn đề này.", "exampleEn": "I'd like to talk to you about this problem."},
+        {"vi": "tất cả", "en": "everything", "example": "Tôi đã nói với anh ấy tất cả mọi chuyện.", "exampleEn": "I told him everything."},
+        {"vi": "trừ", "en": "except", "example": "Tôi đi xe đạp đến trường, trừ những ngày mưa.", "exampleEn": "I cycle to school, except on rainy days."},
+        {"vi": "phần còn lại", "en": "the rest", "example": "Phần còn lại để mai làm.", "exampleEn": "Let's do the rest tomorrow."},
+        {"vi": "thêm", "en": "more, extra", "example": "Anh có thể thêm đường không?", "exampleEn": "Can you add more sugar?"},
+        {"vi": "hơn", "en": "more, -er (than)", "example": "Em xinh hơn Lisa.", "exampleEn": "You're prettier than Lisa."},
+        {"vi": "khá", "en": "quite, fairly", "example": "Anh nói tiếng Việt khá giỏi.", "exampleEn": "You speak Vietnamese quite well."},
+        {"vi": "có lẽ", "en": "maybe, probably", "example": "Có lẽ ngày mai sẽ mưa.", "exampleEn": "It'll probably rain tomorrow."},
+        {"vi": "dù sao thì", "en": "anyway, in any case", "example": "Dù sao thì em cũng sẽ nhắn tin cho anh.", "exampleEn": "In any case i will text you."},
+        {"vi": "một chút", "en": "a bit", "example": "Chờ một chút.", "exampleEn": "Wait a bit."},
+        {"vi": "tôi không biết", "en": "I don't know", "example": "Ai xinh hơn? – Tôi không biết.", "exampleEn": "Who's prettier? – I don't know."},
+        {"vi": "thực ra", "en": "actually", "example": "Thực ra, tháng tới tôi sẽ về nước.", "exampleEn": "Actually, I'm going back home next month."}
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "words-little-deck-4",
+      "title": {"vi": "Bộ thẻ 4", "en": "Deck 4 of 4"},
+      "cards": [
+        {"vi": "vậy thì", "en": "then, in that case", "example": "Vậy thì bạn muốn gì?", "exampleEn": "So what do you want?"},
+        {"vi": "trước hết", "en": "first of all", "example": "Trước hết tôi sẽ đi Hà Nội.", "exampleEn": "First of all I will go to Hanoi."},
+        {"vi": "việc gì", "en": "anything (wrong), what's the matter", "example": "Có việc gì với tôi vậy?", "exampleEn": "Is something the matter with me?"},
+        {"vi": "hầu như", "en": "almost", "example": "Tôi hầu như không có tiền.", "exampleEn": "I have almost no money."},
+        {"vi": "nhiều thứ", "en": "many things", "example": "Anh ấy biết nhiều thứ.", "exampleEn": "He knows about a lot of things."},
+        {"vi": "thật sự", "en": "really, truly", "example": "Tôi thật sự thích bạn.", "exampleEn": "I really like you."},
+        {"vi": "trực tiếp", "en": "directly", "example": "Hãy trực tiếp hỏi anh ấy.", "exampleEn": "Ask him directly."},
+        {"vi": "thực sự", "en": "exactly, surely, truly", "example": "Anh ấy thực sự là một anh hùng.", "exampleEn": "He's truly a hero."},
+        {"vi": "quá", "en": "so, too (very)", "example": "Kết thúc sớm quá nhỉ.", "exampleEn": "You finished really early, didn't you?"}
+      ]
+    },
+    {
+      "type": "quiz",
+      "id": "words-little-quiz",
+      "title": {"vi": "Kiểm tra nhanh", "en": "Quick check"},
+      "questions": [
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "khá", "audio": "khá", "options": ["almost", "quite, fairly", "anything (wrong), what's the matter", "more, extra"], "answer": 1, "note": "khá = quite, fairly. Anh nói tiếng Việt khá giỏi. = You speak Vietnamese quite well."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "quá", "audio": "quá", "options": ["of course", "exactly, surely, truly", "where", "so, too (very)"], "answer": 3, "note": "quá = so, too (very). Kết thúc sớm quá nhỉ. = You finished really early, didn't you?"},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "thêm", "audio": "thêm", "options": ["impossible, no way", "more, extra", "except", "a lot"], "answer": 1, "note": "thêm = more, extra. Anh có thể thêm đường không? = Can you add more sugar?"},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "trừ", "audio": "trừ", "options": ["many things", "oh really?", "except", "almost"], "answer": 2, "note": "trừ = except. Tôi đi xe đạp đến trường, trừ những ngày mưa. = I cycle to school, except on rainy days."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "trước hết", "audio": "trước hết", "options": ["on the way", "first of all", "very", "more, extra"], "answer": 1, "note": "trước hết = first of all. Trước hết tôi sẽ đi Hà Nội. = First of all I will go to Hanoi."},
+        {"ask": {"vi": "Dịch sang tiếng Việt", "en": "Translate"}, "prompt": "a lot", "options": ["hơn", "vậy thì", "thực sự", "rất nhiều"], "answer": 3, "note": "rất nhiều = a lot. Tôi tập luyện rất nhiều. = I work out a lot."},
+        {"ask": {"vi": "Dịch sang tiếng Việt", "en": "Translate"}, "prompt": "because", "options": ["quá", "bởi vì", "hầu như", "trừ"], "answer": 1, "note": "bởi vì = because. Em thích anh bởi vì anh đẹp trai. = I like you because you are handsome."},
+        {"ask": {"vi": "Dịch sang tiếng Việt", "en": "Translate"}, "prompt": "by yourself, oneself", "options": ["việc gì", "không thể được", "tự", "có lẽ"], "answer": 2, "note": "tự = by yourself, oneself. Nếu có từ nào không hiểu, hãy tự tra. = If you don't understand a word, look it up yourself."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "words-describe-2",
+  "order": 18,
+  "title": {"vi": "Từ vựng: Miêu tả 2", "en": "Words: Describing things 2"},
+  "summary": "Size, quality, position and direction.",
+  "icon": "ruler",
+  "accent": "gold",
+  "requires": ["words-describe-1"],
+  "glossary": {
+    "rõ": "clear, clearly", "sâu": "deep", "khác": "other, different", "hình": "shape; picture",
+    "sẵn sàng": "ready", "tuyệt vời": "wonderful, perfect", "ít": "little, few", "quan trọng": "important",
+    "mới": "new", "đẹp": "beautiful", "vướng": "in the way; to get caught on", "tệ": "bad, terrible",
+    "ngược lại": "opposite, the other way", "hiếm": "rare, uncommon", "mạnh": "strong, heavy, intense", "đủ": "enough",
+    "trẻ": "young", "chiều dài": "length", "đường dài": "long distance", "đúng": "correct, right",
+    "tốt nhất": "best", "vị trí": "position, location", "ngắn": "short, brief", "rõ ràng": "clear, obvious",
+    "thật": "real, genuine; really", "hướng": "direction", "hợp": "to suit, to match", "tương đương": "equivalent to",
+    "sắc": "sharp", "phần": "portion, part", "xung quanh": "around"
+  },
+  "activities": [
+    {
+      "type": "vocab",
+      "id": "words-describe-2-deck-1",
+      "title": {"vi": "Bộ thẻ 1", "en": "Deck 1 of 3"},
+      "cards": [
+        {"vi": "rõ", "en": "clear, clearly", "example": "Tôi nhớ rất rõ những việc xảy ra vào thời điểm đó.", "exampleEn": "I remember clearly the things that happened during that time."},
+        {"vi": "sâu", "en": "deep", "example": "Hồ đó rất sâu.", "exampleEn": "This lake is deep."},
+        {"vi": "khác", "en": "other, different", "example": "Tôi thích người khác.", "exampleEn": "I like someone else."},
+        {"vi": "hình", "en": "shape; picture", "example": "Bánh quy này có hình ngôi sao.", "exampleEn": "This cookie has the form of a star."},
+        {"vi": "sẵn sàng", "en": "ready", "example": "Bữa ăn đã sẵn sàng.", "exampleEn": "The meal is ready."},
+        {"vi": "tuyệt vời", "en": "wonderful, perfect", "example": "Cuốn sách này thật tuyệt vời.", "exampleEn": "This book is wonderful."},
+        {"vi": "ít", "en": "little, few", "example": "Năm nay mưa ít.", "exampleEn": "This year it rains little."},
+        {"vi": "quan trọng", "en": "important", "example": "Cô ấy là người quan trọng đối với tôi.", "exampleEn": "She's an important person to me."},
+        {"vi": "mới", "en": "new", "example": "Xe của anh ấy là xe mới.", "exampleEn": "His car is new."},
+        {"vi": "đẹp", "en": "beautiful", "example": "Bức tranh này đẹp.", "exampleEn": "This picture is beautiful."},
+        {"vi": "vướng", "en": "in the way; to get caught on", "example": "Cái hành lý lớn này rất vướng.", "exampleEn": "This big suitcase is really in the way."}
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "words-describe-2-deck-2",
+      "title": {"vi": "Bộ thẻ 2", "en": "Deck 2 of 3"},
+      "cards": [
+        {"vi": "tệ", "en": "bad, terrible", "example": "Bài kiểm tra hôm qua điểm rất tệ.", "exampleEn": "I got a terrible score on yesterday's test."},
+        {"vi": "ngược lại", "en": "opposite, the other way", "example": "Ga tàu ở hướng ngược lại.", "exampleEn": "The station is in the opposite direction."},
+        {"vi": "hiếm", "en": "rare, uncommon", "example": "Một viên kim cương lớn như thế này rất hiếm.", "exampleEn": "A diamond big like this is rare."},
+        {"vi": "mạnh", "en": "strong, heavy, intense", "example": "Mưa đang rơi rất mạnh.", "exampleEn": "A very heavy rain is falling."},
+        {"vi": "đủ", "en": "enough", "example": "Tôi không đủ tiền.", "exampleEn": "I don't have enough money."},
+        {"vi": "trẻ", "en": "young", "example": "Anh ấy còn trẻ.", "exampleEn": "He's still young."},
+        {"vi": "chiều dài", "en": "length", "example": "Chiều dài của cái bàn là hai mét.", "exampleEn": "The table is two metres long."},
+        {"vi": "đường dài", "en": "long distance", "example": "Họ đã đi bộ một đường dài.", "exampleEn": "They kept walking a long distance."},
+        {"vi": "đúng", "en": "correct, right", "example": "Tôi không biết câu trả lời này có đúng hay không.", "exampleEn": "I don't know if this answer is correct or not."},
+        {"vi": "tốt nhất", "en": "best", "example": "Đây là kết quả tốt nhất từ trước đến nay.", "exampleEn": "I got my best results so far."},
+        {"vi": "vị trí", "en": "position, location", "example": "Cô ấy không hiểu vị trí của mình.", "exampleEn": "She doesn't understand her position."}
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "words-describe-2-deck-3",
+      "title": {"vi": "Bộ thẻ 3", "en": "Deck 3 of 3"},
+      "cards": [
+        {"vi": "ngắn", "en": "short, brief", "example": "Lala có tóc ngắn.", "exampleEn": "Lala's hair is short."},
+        {"vi": "rõ ràng", "en": "clear, obvious", "example": "Rõ ràng là anh sai.", "exampleEn": "It's clearly your fault."},
+        {"vi": "thật", "en": "real, genuine; really", "example": "Đây là kim cương thật.", "exampleEn": "This is a real diamond."},
+        {"vi": "hướng", "en": "direction", "example": "Tất cả những người đó đều nhìn về một hướng.", "exampleEn": "Those people are all looking in the same direction."},
+        {"vi": "hợp", "en": "to suit, to match", "example": "Màu này hợp với bạn.", "exampleEn": "This colour suits you."},
+        {"vi": "tương đương", "en": "equivalent to", "example": "1 pound tương đương với 454 gram.", "exampleEn": "One pound is equivalent to 454 grams."},
+        {"vi": "sắc", "en": "sharp", "example": "Tôi bị thương ngón tay vì dao sắc.", "exampleEn": "I injured my finger with a sharp knife."},
+        {"vi": "phần", "en": "portion, part", "example": "Mì spaghetti ở quán này có phần to.", "exampleEn": "This restaurant's spaghetti portions are big."},
+        {"vi": "xung quanh", "en": "around", "example": "Tôi nhìn xung quanh.", "exampleEn": "We looked around the area."}
+      ]
+    },
+    {
+      "type": "quiz",
+      "id": "words-describe-2-quiz",
+      "title": {"vi": "Kiểm tra nhanh", "en": "Quick check"},
+      "questions": [
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "ngắn", "audio": "ngắn", "options": ["short, brief", "position, location", "length", "long distance"], "answer": 0, "note": "ngắn = short, brief. Lala có tóc ngắn. = Lala's hair is short."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "hiếm", "audio": "hiếm", "options": ["enough", "direction", "deep", "rare, uncommon"], "answer": 3, "note": "hiếm = rare, uncommon. Một viên kim cương lớn như thế này rất hiếm. = A diamond big like this is rare."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "hình", "audio": "hình", "options": ["young", "short, brief", "position, location", "shape; picture"], "answer": 3, "note": "hình = shape; picture. Bánh quy này có hình ngôi sao. = This cookie has the form of a star."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "đường dài", "audio": "đường dài", "options": ["long distance", "other, different", "portion, part", "little, few"], "answer": 0, "note": "đường dài = long distance. Họ đã đi bộ một đường dài. = They kept walking a long distance."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "tuyệt vời", "audio": "tuyệt vời", "options": ["wonderful, perfect", "rare, uncommon", "position, location", "opposite, the other way"], "answer": 0, "note": "tuyệt vời = wonderful, perfect. Cuốn sách này thật tuyệt vời. = This book is wonderful."},
+        {"ask": {"vi": "Dịch sang tiếng Việt", "en": "Translate"}, "prompt": "position, location", "options": ["mạnh", "khác", "vị trí", "thật"], "answer": 2, "note": "vị trí = position, location. Cô ấy không hiểu vị trí của mình. = She doesn't understand her position."},
+        {"ask": {"vi": "Dịch sang tiếng Việt", "en": "Translate"}, "prompt": "sharp", "options": ["sắc", "đẹp", "hình", "khác"], "answer": 0, "note": "sắc = sharp. Tôi bị thương ngón tay vì dao sắc. = I injured my finger with a sharp knife."},
+        {"ask": {"vi": "Dịch sang tiếng Việt", "en": "Translate"}, "prompt": "bad, terrible", "options": ["mới", "vướng", "tuyệt vời", "tệ"], "answer": 3, "note": "tệ = bad, terrible. Bài kiểm tra hôm qua điểm rất tệ. = I got a terrible score on yesterday's test."}
+      ]
+    }
+  ]
+}

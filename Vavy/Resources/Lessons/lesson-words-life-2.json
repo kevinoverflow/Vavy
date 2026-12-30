@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "words-life-2",
+  "order": 28,
+  "title": {"vi": "Từ vựng: Cuộc sống & công việc 2", "en": "Words: Life & work 2"},
+  "summary": "Work, study, plans and big life events.",
+  "icon": "briefcase",
+  "accent": "green",
+  "requires": ["words-life-1"],
+  "glossary": {
+    "cuộc sống": "life", "năng lực": "ability, capability", "kỳ vọng": "expectation", "gây ra": "to cause",
+    "sinh": "to give birth; to be born", "từ bỏ": "to give up, to abandon", "nhắm": "to aim (for)", "kết hôn": "to get married",
+    "hội trường": "hall, auditorium", "theo đuổi": "to pursue (a goal, a person)", "thực tế": "reality, actuality", "tốn tiền": "to cost money",
+    "tự do": "free; freedom", "thu thập": "to gather, to collect", "mời": "to invite", "điểm": "score, mark",
+    "vẽ": "to draw", "tập": "to practise", "lãng phí": "wasteful; to waste", "sống": "to live, to make a living",
+    "trải nghiệm": "to experience", "cơ hội": "chance, opportunity", "trở thành": "to become", "tập trung": "to concentrate, to focus",
+    "công ty": "company, office", "lớp": "class, classroom", "thăm": "to visit", "đề phòng": "to watch out for, to take precautions",
+    "duyên phận": "fate, fortune", "tham quan": "to visit, to tour (a place)"
+  },
+  "activities": [
+    {
+      "type": "vocab",
+      "id": "words-life-2-deck-1",
+      "title": {"vi": "Bộ thẻ 1", "en": "Deck 1 of 3"},
+      "cards": [
+        {"vi": "cuộc sống", "en": "life", "example": "Cuộc sống thật đẹp.", "exampleEn": "Life is beautiful."},
+        {"vi": "năng lực", "en": "ability, capability", "example": "Anh ấy là một nhân viên có năng lực.", "exampleEn": "He's a capable employee."},
+        {"vi": "kỳ vọng", "en": "expectation", "example": "Mọi người đang đặt kỳ vọng vào chúng tôi.", "exampleEn": "Everyone has expectations of us."},
+        {"vi": "gây ra", "en": "to cause", "example": "Mưa lớn gây ra lũ lụt.", "exampleEn": "Heavy rain causes flooding."},
+        {"vi": "sinh", "en": "to give birth; to be born", "example": "Bạn tôi vừa sinh con.", "exampleEn": "My friend had a baby."},
+        {"vi": "từ bỏ", "en": "to give up, to abandon", "example": "Đừng dễ dàng từ bỏ bất cứ điều gì.", "exampleEn": "Don't give up on anything so easily."},
+        {"vi": "nhắm", "en": "to aim (for)", "example": "Năm tới, chúng tôi sẽ nhắm đến chức vô địch.", "exampleEn": "We will aim for a victory next year."},
+        {"vi": "kết hôn", "en": "to get married", "example": "Tháng tới, chị gái tôi sẽ kết hôn.", "exampleEn": "My older sister is getting married next month."},
+        {"vi": "hội trường", "en": "hall, auditorium", "example": "Hội trường này có âm thanh vang rất tốt.", "exampleEn": "Sounds carry well in that hall."},
+        {"vi": "theo đuổi", "en": "to pursue (a goal, a person)", "example": "Anh ấy theo đuổi cô ấy hai năm.", "exampleEn": "He pursued her for two years."}
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "words-life-2-deck-2",
+      "title": {"vi": "Bộ thẻ 2", "en": "Deck 2 of 3"},
+      "cards": [
+        {"vi": "thực tế", "en": "reality, actuality", "example": "Thực tế là khó khăn.", "exampleEn": "Reality is hard."},
+        {"vi": "tốn tiền", "en": "to cost money", "example": "Điều này tốn khá nhiều tiền.", "exampleEn": "This cost quite a bit of money."},
+        {"vi": "tự do", "en": "free; freedom", "example": "Tôi thích cuộc sống tự do.", "exampleEn": "I like a free life."},
+        {"vi": "thu thập", "en": "to gather, to collect", "example": "Tôi thu thập bưu thiếp cho vui.", "exampleEn": "I collect postcards for fun."},
+        {"vi": "mời", "en": "to invite", "example": "Tôi đã mời cô ấy đi hẹn hò.", "exampleEn": "I asked her out on a date."},
+        {"vi": "điểm", "en": "score, mark", "example": "Điểm thi hôm qua không tốt.", "exampleEn": "My score on yesterday's test wasn't good."},
+        {"vi": "vẽ", "en": "to draw", "example": "Anh ấy vẽ người rất giỏi.", "exampleEn": "He is good at drawing people."},
+        {"vi": "tập", "en": "to practise", "example": "Con gái tôi tập violin.", "exampleEn": "My daughter practises the violin."},
+        {"vi": "lãng phí", "en": "wasteful; to waste", "example": "Tôi không mua sắm lãng phí.", "exampleEn": "I don't do wasteful shopping."},
+        {"vi": "sống", "en": "to live, to make a living", "example": "Tôi muốn sống ở Việt Nam.", "exampleEn": "I want to live in Vietnam."}
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "words-life-2-deck-3",
+      "title": {"vi": "Bộ thẻ 3", "en": "Deck 3 of 3"},
+      "cards": [
+        {"vi": "trải nghiệm", "en": "to experience", "example": "Khi còn trẻ, hãy trải nghiệm nhiều điều khác nhau.", "exampleEn": "When you're young, try lots of different things."},
+        {"vi": "cơ hội", "en": "chance, opportunity", "example": "Gần đây, tôi có nhiều cơ hội uống rượu hơn.", "exampleEn": "Lately I've had more chances to drink."},
+        {"vi": "trở thành", "en": "to become", "example": "Tôi đang muốn trở thành một đầu bếp.", "exampleEn": "I intend on becoming a cook."},
+        {"vi": "tập trung", "en": "to concentrate, to focus", "example": "Hãy tập trung vào việc học.", "exampleEn": "Concentrate on studying."},
+        {"vi": "công ty", "en": "company, office", "example": "Tôi sẽ đến công ty lúc 10 giờ.", "exampleEn": "I arrive at the office at 10 A.M."},
+        {"vi": "lớp", "en": "class, classroom", "example": "Giáo viên đang ở trong lớp.", "exampleEn": "The teacher is in the classroom."},
+        {"vi": "thăm", "en": "to visit", "example": "Mùa hè tôi về thăm bà.", "exampleEn": "In the summer I go back to visit grandma."},
+        {"vi": "đề phòng", "en": "to watch out for, to take precautions", "example": "Sau động đất, hãy đề phòng sóng thần.", "exampleEn": "Beware of tsunamis after an earthquake."},
+        {"vi": "duyên phận", "en": "fate, fortune", "example": "Không thể chống lại duyên phận.", "exampleEn": "You can't go against fate."},
+        {"vi": "tham quan", "en": "to visit, to tour (a place)", "example": "Tôi sẽ đưa bạn đi tham quan Hà Nội.", "exampleEn": "I'll show you around Hà Nội."}
+      ]
+    },
+    {
+      "type": "quiz",
+      "id": "words-life-2-quiz",
+      "title": {"vi": "Kiểm tra nhanh", "en": "Quick check"},
+      "questions": [
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "gây ra", "audio": "gây ra", "options": ["to visit, to tour (a place)", "to cause", "class, classroom", "to give birth; to be born"], "answer": 1, "note": "gây ra = to cause. Mưa lớn gây ra lũ lụt. = Heavy rain causes flooding."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "công ty", "audio": "công ty", "options": ["to cause", "to gather, to collect", "class, classroom", "company, office"], "answer": 3, "note": "công ty = company, office. Tôi sẽ đến công ty lúc 10 giờ. = I arrive at the office at 10 A.M."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "thu thập", "audio": "thu thập", "options": ["to gather, to collect", "to aim (for)", "class, classroom", "to cause"], "answer": 0, "note": "thu thập = to gather, to collect. Tôi thu thập bưu thiếp cho vui. = I collect postcards for fun."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "tự do", "audio": "tự do", "options": ["to get married", "score, mark", "free; freedom", "ability, capability"], "answer": 2, "note": "tự do = free; freedom. Tôi thích cuộc sống tự do. = I like a free life."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "thăm", "audio": "thăm", "options": ["to visit", "to visit, to tour (a place)", "to pursue (a goal, a person)", "to give birth; to be born"], "answer": 0, "note": "thăm = to visit. Mùa hè tôi về thăm bà. = In the summer I go back to visit grandma."},
+        {"ask": {"vi": "Dịch sang tiếng Việt", "en": "Translate"}, "prompt": "to aim (for)", "options": ["tập", "cuộc sống", "hội trường", "nhắm"], "answer": 3, "note": "nhắm = to aim (for). Năm tới, chúng tôi sẽ nhắm đến chức vô địch. = We will aim for a victory next year."},
+        {"ask": {"vi": "Dịch sang tiếng Việt", "en": "Translate"}, "prompt": "reality, actuality", "options": ["vẽ", "thực tế", "nhắm", "gây ra"], "answer": 1, "note": "thực tế = reality, actuality. Thực tế là khó khăn. = Reality is hard."},
+        {"ask": {"vi": "Dịch sang tiếng Việt", "en": "Translate"}, "prompt": "to become", "options": ["trở thành", "thu thập", "cơ hội", "đề phòng"], "answer": 0, "note": "trở thành = to become. Tôi đang muốn trở thành một đầu bếp. = I intend on becoming a cook."}
+      ]
+    }
+  ]
+}

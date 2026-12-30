@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "grab",
+  "order": 19,
+  "title": { "vi": "Đi Grab", "en": "Riding a Grab" },
+  "summary": "Find your driver, tell them where to stop, pay and say goodbye.",
+  "icon": "scooter",
+  "accent": "clay",
+  "requires": ["cafe"],
+  "glossary": {
+    "anh": "you (to a young man)", "em": "I, me (to someone older)", "cho": "let, give", "xuống": "to get off, down",
+    "xuồng": "canoe", "ở": "at", "đây": "here", "đầy": "full", "đi": "to go; to ride", "chậm": "slow",
+    "chấm": "dot; to dip", "thôi": "just, only", "thối": "smelly, rotten", "nhé": "OK? (softener)", "nhẹ": "light, gentle",
+    "tài xế": "driver", "đón": "to pick up", "dừng": "to stop", "đứng": "to stand", "trước": "in front of",
+    "cổng": "gate", "công": "labour; public", "khách sạn": "hotel", "mũ bảo hiểm": "helmet (North)",
+    "nón bảo hiểm": "helmet (South)", "trả": "to pay", "tiền mặt": "cash", "mặt": "face", "mắt": "eye",
+    "xa": "far", "nữa": "more, further", "đến nơi": "to arrive", "chuyển khoản": "bank transfer",
+    "chúc": "to wish", "tốt lành": "good, pleasant"
+  },
+  "activities": [
+    {
+      "type": "phrasebook",
+      "id": "grab-phrases",
+      "phrases": [
+        { "vi": "Anh là tài xế Grab phải không ạ?", "en": "Are you the Grab driver?", "words": [{ "vi": "anh", "en": "you" }, { "vi": "là", "en": "are" }, { "vi": "tài xế", "en": "driver" }, { "vi": "phải không", "en": "right? (tag question)" }, { "vi": "ạ", "en": "polite particle" }] },
+        { "vi": "Em đứng ở trước cổng khách sạn.", "en": "I'm standing in front of the hotel gate.", "words": [{ "vi": "em", "en": "I" }, { "vi": "đứng", "en": "stand" }, { "vi": "ở trước", "en": "in front of" }, { "vi": "cổng", "en": "gate" }, { "vi": "khách sạn", "en": "hotel" }] },
+        { "vi": "Anh ơi, cho em xin mũ bảo hiểm.", "south": "Anh ơi, cho em xin nón bảo hiểm.", "en": "Could I have a helmet, please?",
+          "words": [{ "vi": "anh ơi", "en": "hey (to the driver)" }, { "vi": "cho em xin", "en": "could I have" }, { "vi": "mũ bảo hiểm", "en": "helmet" }],
+          "southWords": [{ "vi": "anh ơi", "en": "hey (to the driver)" }, { "vi": "cho em xin", "en": "could I have" }, { "vi": "nón bảo hiểm", "en": "helmet" }] },
+        { "vi": "Anh đi chậm thôi nhé.", "south": "Anh chạy chậm thôi nha.", "en": "Please go slowly.",
+          "words": [{ "vi": "anh", "en": "you" }, { "vi": "đi", "en": "go, ride" }, { "vi": "chậm", "en": "slow" }, { "vi": "thôi", "en": "just" }, { "vi": "nhé", "en": "OK?" }],
+          "southWords": [{ "vi": "anh", "en": "you" }, { "vi": "chạy", "en": "ride (lit. run)" }, { "vi": "chậm", "en": "slow" }, { "vi": "thôi", "en": "just" }, { "vi": "nha", "en": "OK?" }] },
+        { "vi": "Còn xa không anh?", "en": "Is it still far?", "words": [{ "vi": "còn", "en": "still" }, { "vi": "xa", "en": "far" }, { "vi": "không", "en": "question particle" }, { "vi": "anh", "en": "you" }] },
+        { "vi": "Dừng ở đây ạ.", "en": "Stop here, please.", "words": [{ "vi": "dừng", "en": "stop" }, { "vi": "ở đây", "en": "here" }, { "vi": "ạ", "en": "polite particle" }] },
+        { "vi": "Cho em xuống ở đây.", "south": "Cho em xuống đây nha.", "en": "Let me off here.",
+          "words": [{ "vi": "cho em", "en": "let me" }, { "vi": "xuống", "en": "get off" }, { "vi": "ở đây", "en": "here" }],
+          "southWords": [{ "vi": "cho em", "en": "let me" }, { "vi": "xuống", "en": "get off" }, { "vi": "đây", "en": "here" }, { "vi": "nha", "en": "OK?" }] },
+        { "vi": "Em trả tiền mặt nhé.", "south": "Em trả tiền mặt nha.", "en": "I'll pay in cash.",
+          "words": [{ "vi": "em", "en": "I" }, { "vi": "trả", "en": "pay" }, { "vi": "tiền mặt", "en": "cash" }, { "vi": "nhé", "en": "OK?" }],
+          "southWords": [{ "vi": "em", "en": "I" }, { "vi": "trả", "en": "pay" }, { "vi": "tiền mặt", "en": "cash" }, { "vi": "nha", "en": "OK?" }] },
+        { "vi": "Cảm ơn anh, chúc anh một ngày tốt lành!", "en": "Thank you, have a nice day!", "words": [{ "vi": "cảm ơn", "en": "thank" }, { "vi": "anh", "en": "you" }, { "vi": "chúc", "en": "wish" }, { "vi": "một ngày", "en": "a day" }, { "vi": "tốt lành", "en": "good, pleasant" }] }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "grab-vocab",
+      "title": { "vi": "Bộ thẻ: Đi xe", "en": "Deck: Getting a ride" },
+      "cards": [
+        { "vi": "tài xế", "en": "driver", "example": "Tài xế đang đến.", "exampleEn": "The driver is on the way." },
+        { "vi": "xe máy", "en": "motorbike", "example": "Ở Việt Nam có rất nhiều xe máy.", "exampleEn": "There are so many motorbikes in Vietnam." },
+        { "vi": "đón", "en": "to pick up", "example": "Anh đón em ở khách sạn nhé.", "exampleEn": "Please pick me up at the hotel." },
+        { "vi": "dừng", "en": "to stop", "example": "Anh dừng ở đây nhé.", "exampleEn": "Please stop here." },
+        { "vi": "xuống", "en": "to get off", "example": "Em xuống ở đầu ngõ.", "exampleEn": "I'll get off at the start of the alley." },
+        { "vi": "chậm", "en": "slow", "example": "Anh đi chậm thôi.", "exampleEn": "Please go slowly." },
+        { "vi": "mũ bảo hiểm", "en": "helmet (North; South: nón bảo hiểm)", "example": "Em đội mũ bảo hiểm vào nhé.", "exampleEn": "Put your helmet on." },
+        { "vi": "tiền mặt", "en": "cash", "example": "Em không có tiền mặt.", "exampleEn": "I don't have any cash." }
+      ]
+    },
+    {
+      "type": "quiz",
+      "id": "grab-quiz",
+      "questions": [
+        { "ask": { "vi": "Chọn nghĩa đúng", "en": "Pick the meaning" }, "prompt": "Cho em xuống ở đây.", "audio": "Cho em xuống ở đây.", "options": ["Let me off here.", "Pick me up here.", "Wait for me here.", "Turn around here."], "answer": 0, "note": "xuống = to get off (lit. go down). On a motorbike you get off; in a car too." },
+        { "ask": { "vi": "Dịch sang tiếng Việt", "en": "Translate" }, "prompt": "cash", "options": ["tiền mặt", "tiền mắt", "chuyển khoản", "tài xế"], "answer": 0, "note": "tiền mặt (lit. face money) = cash. mắt = eye, so watch the tone." },
+        { "ask": { "vi": "Điền vào chỗ trống", "en": "Fill the gap" }, "prompt": "Anh đi ___ thôi nhé.", "audio": "Anh đi chậm thôi nhé.", "options": ["chậm", "chạm", "chăm", "chấm"], "answer": 0, "note": "chậm = slow. chạm = to touch, chăm = hard-working, chấm = to dip." },
+        { "ask": { "vi": "Chọn đáp án đúng", "en": "Pick the answer" }, "prompt": "In Saigon, what is a helmet called?", "options": ["nón bảo hiểm", "mũ bảo hiểm", "áo mưa", "kính râm"], "answer": 0, "note": "The South says nón, the North says mũ. áo mưa = raincoat, kính râm = sunglasses." },
+        { "ask": { "vi": "Chọn nghĩa đúng", "en": "Pick the meaning" }, "prompt": "Còn xa không anh?", "audio": "Còn xa không anh?", "options": ["Is it still far?", "Are you still here?", "Is it close?", "How much is it?"], "answer": 0, "note": "còn = still. Còn xa không? = Is it still far? The reply might be: Gần đến rồi (almost there)." }
+      ]
+    },
+    {
+      "type": "conversation",
+      "id": "grab-talk",
+      "title": { "vi": "Lên xe Grab", "en": "Your GrabBike ride" },
+      "partner": { "name": "Anh Tuấn", "place": "GrabBike", "initial": "T" },
+      "dialect": "north",
+      "turns": [
+        { "partner": { "vi": "Alo, anh là tài xế Grab. Em đang ở đâu?", "en": "Hello, I'm your Grab driver. Where are you?" }, "user": { "vi": "Em đứng ở trước cổng khách sạn ạ.", "en": "I'm in front of the hotel gate." }, "hint": "Drivers often call or message before they arrive. Alo = hello (on the phone)." },
+        { "partner": { "vi": "Anh thấy em rồi. Mũ của em đây.", "en": "I see you. Here's your helmet." }, "user": { "vi": "Cảm ơn anh. Anh đi chậm thôi nhé.", "en": "Thanks. Please go slowly." } },
+        { "partner": { "vi": "Đến nơi rồi. Dừng ở đây được không em?", "en": "We're here. Is here OK to stop?" }, "user": { "vi": "Dạ được, cho em xuống ở đây.", "en": "Yes, let me off here." } },
+        { "partner": { "vi": "Em trả tiền mặt hay chuyển khoản?", "en": "Cash or bank transfer?" }, "user": { "vi": "Em trả tiền mặt ạ. Cảm ơn anh!", "en": "Cash. Thank you!" } }
+      ],
+      "roleplay": {
+        "persona": "Anh Tuấn, a GrabBike driver in Hà Nội in his thirties, friendly and a little chatty, who calls the passenger “em”. He may ask where the passenger is from or point out sights on the way.",
+        "setting": "Being picked up outside a hotel and riding through Hà Nội traffic.",
+        "goals": ["Tell the driver where you are", "Ask for a helmet", "Ask him to go slowly", "Tell him where to stop", "Pay and say goodbye"],
+        "opening": "Alo, anh là tài xế Grab. Em đang ở đâu?"
+      }
+    },
+    {
+      "type": "spotError",
+      "id": "grab-spot",
+      "items": [
+        { "words": ["Anh", "đi", "chấm", "thôi", "nhé"], "punct": ".", "index": 2, "correct": "chậm", "wrongMeaning": "to dip", "literal": "“Just go and dip, OK?”", "en": "Please go slowly." },
+        { "words": ["Em", "trả", "tiền", "mắt", "nhé"], "punct": ".", "index": 3, "correct": "mặt", "wrongMeaning": "eye", "literal": "“I'll pay with eye money”", "en": "I'll pay in cash." },
+        { "words": ["Em", "đứng", "ở", "trước", "công", "khách", "sạn"], "punct": ".", "index": 4, "correct": "cổng", "wrongMeaning": "labour", "literal": "“I'm standing in front of the hotel's labour”", "en": "I'm in front of the hotel gate." }
+      ]
+    },
+    {
+      "type": "buildSentence",
+      "id": "grab-build",
+      "items": [
+        { "en": "Let me off here.", "vi": "Cho em xuống ở đây.", "answer": ["Cho", "em", "xuống", "ở", "đây"], "distractors": ["xuồng", "đầy"] },
+        { "en": "Please go slowly.", "vi": "Anh đi chậm thôi nhé.", "answer": ["Anh", "đi", "chậm", "thôi", "nhé"], "distractors": ["chấm", "thối", "nhẹ"] }
+      ]
+    }
+  ]
+}

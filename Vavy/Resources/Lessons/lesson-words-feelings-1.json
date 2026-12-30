@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "id": "words-feelings-1",
+  "order": 12,
+  "title": {"vi": "Từ vựng: Cảm xúc & tính cách 1", "en": "Words: Feelings & personality 1"},
+  "summary": "Say how you feel and what people are like.",
+  "icon": "face.smiling",
+  "accent": "green",
+  "requires": ["family"],
+  "glossary": {
+    "năng động": "energetic", "ổn": "OK, fine", "cảm xúc": "feeling", "lo lắng": "to worry; worried",
+    "vui vẻ": "cheerful", "tha thứ": "to forgive", "hiền": "gentle, kind", "ghét": "to hate",
+    "cảm thấy": "to feel", "cười": "to laugh, to smile", "cảm giác": "feeling", "biểu cảm": "expressive; expression",
+    "sợ": "to be afraid of", "ngạc nhiên": "surprised", "giận": "angry", "nụ cười": "smile",
+    "thông minh": "smart", "khóc": "to cry", "bình tĩnh": "calm; to calm down", "xấu hổ": "embarrassed, ashamed",
+    "trưởng thành": "mature", "hạnh phúc": "happy; happiness", "phản ứng": "to react; reaction", "ích kỷ": "selfish",
+    "an tâm": "reassured, at ease", "tin tưởng": "to trust"
+  },
+  "activities": [
+    {
+      "type": "vocab",
+      "id": "words-feelings-1-deck-1",
+      "title": {"vi": "Bộ thẻ 1", "en": "Deck 1 of 3"},
+      "cards": [
+        {"vi": "năng động", "en": "energetic", "example": "Bà ngoại rất năng động.", "exampleEn": "The grandma is very energetic."},
+        {"vi": "ổn", "en": "OK, fine", "example": "Bạn có ổn không?", "exampleEn": "Are you ok?"},
+        {"vi": "cảm xúc", "en": "feeling", "example": "Tôi không hiểu cảm xúc của anh ấy.", "exampleEn": "I don't understand his feelings."},
+        {"vi": "lo lắng", "en": "to worry; worried", "example": "Mẹ tôi đang lo lắng.", "exampleEn": "My mom is worried."},
+        {"vi": "vui vẻ", "en": "cheerful", "example": "Anh ấy là một người rất vui vẻ.", "exampleEn": "He's a very cheerful person."},
+        {"vi": "tha thứ", "en": "to forgive", "example": "Tôi đã tha thứ cho anh ấy.", "exampleEn": "I forgave him."},
+        {"vi": "hiền", "en": "gentle, kind", "example": "Anh ấy là một người rất hiền.", "exampleEn": "He's a very friendly person."},
+        {"vi": "ghét", "en": "to hate", "example": "Tôi ghét chờ đợi.", "exampleEn": "I hate waiting."},
+        {"vi": "cảm thấy", "en": "to feel", "example": "Tôi cảm thấy đau ở đầu gối.", "exampleEn": "I feel pain in my knee."}
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "words-feelings-1-deck-2",
+      "title": {"vi": "Bộ thẻ 2", "en": "Deck 2 of 3"},
+      "cards": [
+        {"vi": "cười", "en": "to laugh, to smile", "example": "Em bé đang cười.", "exampleEn": "The baby is laughing."},
+        {"vi": "cảm giác", "en": "feeling", "example": "Tôi có cảm giác không tốt.", "exampleEn": "I have a bad feeling."},
+        {"vi": "biểu cảm", "en": "expressive; expression", "example": "Khuôn mặt anh ấy rất biểu cảm.", "exampleEn": "His face is very expressive."},
+        {"vi": "sợ", "en": "to be afraid of", "example": "Tôi sợ chó.", "exampleEn": "I am afraid of dogs."},
+        {"vi": "ngạc nhiên", "en": "surprised", "example": "Tôi đã rất ngạc nhiên.", "exampleEn": "I was very surprised."},
+        {"vi": "giận", "en": "angry", "example": "Anh ấy giận vì cô ấy nói dối.", "exampleEn": "He was angry because she lied."},
+        {"vi": "nụ cười", "en": "smile", "example": "Nụ cười của em bé thật đáng yêu.", "exampleEn": "The baby's smile is cute."},
+        {"vi": "thông minh", "en": "smart", "example": "Anh ấy thông minh.", "exampleEn": "He is smart."},
+        {"vi": "khóc", "en": "to cry", "example": "Em gái tôi hay khóc.", "exampleEn": "My little sister cries a lot."}
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "words-feelings-1-deck-3",
+      "title": {"vi": "Bộ thẻ 3", "en": "Deck 3 of 3"},
+      "cards": [
+        {"vi": "bình tĩnh", "en": "calm; to calm down", "example": "Hãy bình tĩnh nghe tôi nói.", "exampleEn": "Calm down and listen."},
+        {"vi": "xấu hổ", "en": "embarrassed, ashamed", "example": "Tôi cảm thấy rất xấu hổ.", "exampleEn": "I felt really embarrassed."},
+        {"vi": "trưởng thành", "en": "mature", "example": "Anh ấy trưởng thành mặc dù còn trẻ.", "exampleEn": "He is mature although he is young."},
+        {"vi": "hạnh phúc", "en": "happy; happiness", "example": "Tôi rất hạnh phúc vì có những người bạn tốt.", "exampleEn": "I'm really happy to have good friends."},
+        {"vi": "phản ứng", "en": "to react; reaction", "example": "Cô ấy đã phản ứng rất tốt.", "exampleEn": "She showed a good reaction."},
+        {"vi": "ích kỷ", "en": "selfish", "example": "Đừng nói những điều ích kỷ như vậy.", "exampleEn": "Don't say such selfish things."},
+        {"vi": "an tâm", "en": "reassured, at ease", "example": "Nghe vậy, tôi cảm thấy an tâm.", "exampleEn": "Hearing that, I felt reassured."},
+        {"vi": "tin tưởng", "en": "to trust", "example": "Tôi tin tưởng bạn.", "exampleEn": "I trust you."}
+      ]
+    },
+    {
+      "type": "quiz",
+      "id": "words-feelings-1-quiz",
+      "title": {"vi": "Kiểm tra nhanh", "en": "Quick check"},
+      "questions": [
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "giận", "audio": "giận", "options": ["to forgive", "happy; happiness", "angry", "selfish"], "answer": 2, "note": "giận = angry. Anh ấy giận vì cô ấy nói dối. = He was angry because she lied."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "ích kỷ", "audio": "ích kỷ", "options": ["angry", "selfish", "to react; reaction", "calm; to calm down"], "answer": 1, "note": "ích kỷ = selfish. Đừng nói những điều ích kỷ như vậy. = Don't say such selfish things."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "lo lắng", "audio": "lo lắng", "options": ["to laugh, to smile", "to worry; worried", "cheerful", "selfish"], "answer": 1, "note": "lo lắng = to worry; worried. Mẹ tôi đang lo lắng. = My mom is worried."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "hạnh phúc", "audio": "hạnh phúc", "options": ["to laugh, to smile", "smile", "happy; happiness", "to be afraid of"], "answer": 2, "note": "hạnh phúc = happy; happiness. Tôi rất hạnh phúc vì có những người bạn tốt. = I'm really happy to have good friends."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "hiền", "audio": "hiền", "options": ["to trust", "gentle, kind", "OK, fine", "selfish"], "answer": 1, "note": "hiền = gentle, kind. Anh ấy là một người rất hiền. = He's a very friendly person."},
+        {"ask": {"vi": "Dịch sang tiếng Việt", "en": "Translate"}, "prompt": "cheerful", "options": ["thông minh", "cảm thấy", "ngạc nhiên", "vui vẻ"], "answer": 3, "note": "vui vẻ = cheerful. Anh ấy là một người rất vui vẻ. = He's a very cheerful person."},
+        {"ask": {"vi": "Dịch sang tiếng Việt", "en": "Translate"}, "prompt": "feeling", "options": ["cảm xúc", "biểu cảm", "lo lắng", "vui vẻ"], "answer": 0, "note": "cảm xúc = feeling. Tôi không hiểu cảm xúc của anh ấy. = I don't understand his feelings."},
+        {"ask": {"vi": "Dịch sang tiếng Việt", "en": "Translate"}, "prompt": "reassured, at ease", "options": ["tha thứ", "cười", "cảm giác", "an tâm"], "answer": 3, "note": "an tâm = reassured, at ease. Nghe vậy, tôi cảm thấy an tâm. = Hearing that, I felt reassured."}
+      ]
+    }
+  ]
+}

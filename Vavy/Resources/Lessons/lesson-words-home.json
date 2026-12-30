@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "id": "words-home",
+  "order": 15,
+  "title": {"vi": "Từ vựng: Nhà cửa & thiên nhiên", "en": "Words: Home, food & nature"},
+  "summary": "Things at home, food, weather and nature.",
+  "icon": "house",
+  "accent": "clay",
+  "requires": ["outings"],
+  "glossary": {
+    "bếp": "kitchen; stove", "nơi": "place", "cơm": "rice", "thế giới": "world",
+    "bữa sáng": "breakfast", "tiếng động": "noise", "quần áo": "clothes", "ánh sáng": "light",
+    "xe đạp": "bicycle", "bật đèn": "to switch on the light", "cửa sổ": "window", "cửa": "door",
+    "trời": "sky; weather", "tường": "wall", "món ăn": "dish (of food)", "rừng": "forest",
+    "bữa ăn": "meal", "gió": "wind", "hoa": "flower", "không khí": "air; atmosphere",
+    "thịt": "meat", "thiên nhiên": "nature", "cây": "tree", "làng": "village",
+    "sáng lên": "to light up, to shine", "sáng sủa": "bright", "lửa": "fire", "nến": "candle",
+    "ngôi sao": "star", "nhạt": "bland, lacking flavour", "đồ đạc": "furniture, belongings", "ghế": "chair",
+    "mưa": "rain", "mèo": "cat", "chó": "dog", "cầu thang": "stairs",
+    "rung rinh": "to sway, to flutter", "mặt trăng": "moon", "chìa khóa": "key"
+  },
+  "activities": [
+    {
+      "type": "vocab",
+      "id": "words-home-deck-1",
+      "title": {"vi": "Bộ thẻ 1", "en": "Deck 1 of 4"},
+      "cards": [
+        {"vi": "bếp", "en": "kitchen; stove", "example": "Phòng có bếp.", "exampleEn": "The room has a kitchen."},
+        {"vi": "nơi", "en": "place", "example": "Tôi muốn đi nhiều nơi.", "exampleEn": "I want to go to lots of places."},
+        {"vi": "cơm", "en": "rice", "example": "Tôi thích ăn cơm.", "exampleEn": "I like to eat rice."},
+        {"vi": "thế giới", "en": "world", "example": "Thế giới lớn lắm.", "exampleEn": "The world is big."},
+        {"vi": "bữa sáng", "en": "breakfast", "example": "Bạn đã ăn gì vào bữa sáng?", "exampleEn": "What did you eat for breakfast?"},
+        {"vi": "tiếng động", "en": "noise", "example": "Có tiếng động bên ngoài.", "exampleEn": "There is a noise outside."},
+        {"vi": "quần áo", "en": "clothes", "example": "Tôi treo quần áo lên móc áo.", "exampleEn": "I hung the clothes on the hanger."},
+        {"vi": "ánh sáng", "en": "light", "example": "Phòng này có nhiều ánh sáng, thật tốt.", "exampleEn": "This room has a lot of light, really good."},
+        {"vi": "xe đạp", "en": "bicycle", "example": "Tôi đi xe đạp đến trường.", "exampleEn": "I cycle to school."},
+        {"vi": "bật đèn", "en": "to switch on the light", "example": "Em bật đèn lên nhé.", "exampleEn": "Switch on the light, please."}
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "words-home-deck-2",
+      "title": {"vi": "Bộ thẻ 2", "en": "Deck 2 of 4"},
+      "cards": [
+        {"vi": "cửa sổ", "en": "window", "example": "Hãy mở cửa sổ.", "exampleEn": "Open the window."},
+        {"vi": "cửa", "en": "door", "example": "Anh ấy đã mở cửa.", "exampleEn": "He opened the door."},
+        {"vi": "trời", "en": "sky; weather", "example": "Trời trong xanh.", "exampleEn": "The sky is clear blue."},
+        {"vi": "tường", "en": "wall", "example": "Có bức tranh treo trên tường.", "exampleEn": "There's a painting on the wall."},
+        {"vi": "món ăn", "en": "dish (of food)", "example": "Đây là một món ăn Việt Nam.", "exampleEn": "This is a Vietnamese dish."},
+        {"vi": "rừng", "en": "forest", "example": "Tôi thích đi dạo trong rừng.", "exampleEn": "I like to walk in the forest."},
+        {"vi": "bữa ăn", "en": "meal", "example": "Bữa ăn hôm nay rất ngon.", "exampleEn": "Today's meal was delicious."},
+        {"vi": "gió", "en": "wind", "example": "Hôm nay gió thổi mạnh.", "exampleEn": "The wind is strong today."},
+        {"vi": "hoa", "en": "flower", "example": "Mẹ tôi thích hoa.", "exampleEn": "My mother likes flowers."},
+        {"vi": "không khí", "en": "air; atmosphere", "example": "Đây là một cửa hàng có không khí rất tốt.", "exampleEn": "The shop has a really good atmosphere."}
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "words-home-deck-3",
+      "title": {"vi": "Bộ thẻ 3", "en": "Deck 3 of 4"},
+      "cards": [
+        {"vi": "thịt", "en": "meat", "example": "Thịt chín rồi.", "exampleEn": "The meat is cooked."},
+        {"vi": "thiên nhiên", "en": "nature", "example": "Hãy cùng nhau bảo vệ thiên nhiên.", "exampleEn": "Let's protect nature together."},
+        {"vi": "cây", "en": "tree", "example": "Có cây trong vườn.", "exampleEn": "There is a tree in the yard."},
+        {"vi": "làng", "en": "village", "example": "Tôi đến từ làng bên cạnh.", "exampleEn": "I came from the next village over."},
+        {"vi": "sáng lên", "en": "to light up, to shine", "example": "Đôi mắt cô ấy đang sáng lên vì niềm vui.", "exampleEn": "Her eyes are shining with delight."},
+        {"vi": "sáng sủa", "en": "bright", "example": "Khi bật đèn, phòng sẽ sáng sủa hơn.", "exampleEn": "If you turn the lights on, it gets bright."},
+        {"vi": "lửa", "en": "fire", "example": "Tắt lửa đi.", "exampleEn": "Put the fire out."},
+        {"vi": "nến", "en": "candle", "example": "Thắp nến lên đi.", "exampleEn": "Light the candle."},
+        {"vi": "ngôi sao", "en": "star", "example": "Tối nay có rất nhiều ngôi sao.", "exampleEn": "There are lots of stars tonight."},
+        {"vi": "nhạt", "en": "bland, lacking flavour", "example": "Món ăn này nhạt quá.", "exampleEn": "This dish is too bland."}
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "words-home-deck-4",
+      "title": {"vi": "Bộ thẻ 4", "en": "Deck 4 of 4"},
+      "cards": [
+        {"vi": "đồ đạc", "en": "furniture, belongings", "example": "Có rất nhiều đồ đạc trong phòng.", "exampleEn": "There are a lot of things in the room."},
+        {"vi": "ghế", "en": "chair", "example": "Tôi ngồi xuống ghế.", "exampleEn": "I sat down on the chair."},
+        {"vi": "mưa", "en": "rain", "example": "Trời đang mưa.", "exampleEn": "It's raining."},
+        {"vi": "mèo", "en": "cat", "example": "Tôi rất thích mèo.", "exampleEn": "I love cats."},
+        {"vi": "chó", "en": "dog", "example": "Nhà tôi có hai con chó.", "exampleEn": "We have two dogs."},
+        {"vi": "cầu thang", "en": "stairs", "example": "Cầu thang ở đằng kia.", "exampleEn": "The stairs are over there."},
+        {"vi": "rung rinh", "en": "to sway, to flutter", "example": "Gió làm cây cối rung rinh.", "exampleEn": "The trees are swaying in the wind."},
+        {"vi": "mặt trăng", "en": "moon", "example": "Tối nay trăng trông sáng lắm.", "exampleEn": "You can see the moon brightly tonight."},
+        {"vi": "chìa khóa", "en": "key", "example": "Đây là chìa khóa căn hộ.", "exampleEn": "This is the key to the apartment."}
+      ]
+    },
+    {
+      "type": "quiz",
+      "id": "words-home-quiz",
+      "title": {"vi": "Kiểm tra nhanh", "en": "Quick check"},
+      "questions": [
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "cơm", "audio": "cơm", "options": ["meal", "to sway, to flutter", "place", "rice"], "answer": 3, "note": "cơm = rice. Tôi thích ăn cơm. = I like to eat rice."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "quần áo", "audio": "quần áo", "options": ["clothes", "world", "noise", "sky; weather"], "answer": 0, "note": "quần áo = clothes. Tôi treo quần áo lên móc áo. = I hung the clothes on the hanger."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "đồ đạc", "audio": "đồ đạc", "options": ["key", "furniture, belongings", "air; atmosphere", "tree"], "answer": 1, "note": "đồ đạc = furniture, belongings. Có rất nhiều đồ đạc trong phòng. = There are a lot of things in the room."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "bữa sáng", "audio": "bữa sáng", "options": ["dog", "breakfast", "nature", "stairs"], "answer": 1, "note": "bữa sáng = breakfast. Bạn đã ăn gì vào bữa sáng? = What did you eat for breakfast?"},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "thiên nhiên", "audio": "thiên nhiên", "options": ["meat", "nature", "candle", "kitchen; stove"], "answer": 1, "note": "thiên nhiên = nature. Hãy cùng nhau bảo vệ thiên nhiên. = Let's protect nature together."},
+        {"ask": {"vi": "Dịch sang tiếng Việt", "en": "Translate"}, "prompt": "window", "options": ["thiên nhiên", "bếp", "ngôi sao", "cửa sổ"], "answer": 3, "note": "cửa sổ = window. Hãy mở cửa sổ. = Open the window."},
+        {"ask": {"vi": "Dịch sang tiếng Việt", "en": "Translate"}, "prompt": "bright", "options": ["cây", "trời", "sáng sủa", "tường"], "answer": 2, "note": "sáng sủa = bright. Khi bật đèn, phòng sẽ sáng sủa hơn. = If you turn the lights on, it gets bright."},
+        {"ask": {"vi": "Dịch sang tiếng Việt", "en": "Translate"}, "prompt": "light", "options": ["chìa khóa", "tiếng động", "ánh sáng", "thịt"], "answer": 2, "note": "ánh sáng = light. Phòng này có nhiều ánh sáng, thật tốt. = This room has a lot of light, really good."}
+      ]
+    }
+  ]
+}

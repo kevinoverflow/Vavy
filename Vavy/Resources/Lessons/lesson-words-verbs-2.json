@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "id": "words-verbs-2",
+  "order": 10,
+  "title": {"vi": "Từ vựng: Hành động 2", "en": "Words: Everyday actions 2"},
+  "summary": "The verbs you use all day.",
+  "icon": "figure.walk",
+  "accent": "gold",
+  "requires": ["words-verbs-1"],
+  "glossary": {
+    "đứng lên": "to stand up", "đưa": "to give, to hand over", "lái": "to drive", "gửi": "to send",
+    "chạm vào": "to touch", "để lại": "to leave (behind)", "đỗ": "to park (North; South: đậu)", "bay": "to fly",
+    "gật đầu": "to nod", "ngủ": "to sleep", "đánh thức": "to wake someone up", "di chuyển": "to move, to get around",
+    "đứng dậy": "to stand up", "tìm thấy": "to find", "tụ tập": "to gather, to hang out together", "bỏ": "to throw away; to quit",
+    "muốn": "to want", "tránh": "to avoid, to evade", "làm xong": "to end, to finish", "nhìn ra ngoài": "to look out, to gaze",
+    "vác": "to carry (on your back or shoulder)", "buông tay": "to let go (of someone's hand)", "mang đến": "to bring", "nhìn lên": "to look up",
+    "vẫy": "to wave, to wag", "nổi": "to float", "rời khỏi": "to leave", "bỏ qua": "to skip, to ignore",
+    "mang": "to carry", "ôm": "to hug, to hold in one's arms", "nắm": "to grab", "vuốt ve": "to pat, to stroke",
+    "để": "to put somewhere", "đẩy": "to push, to press down", "che": "to cover, to block", "lạc đường": "to get lost",
+    "qua đường": "to cross the street", "xóa": "to delete, to erase", "đến gần": "to come closer, to approach"
+  },
+  "activities": [
+    {
+      "type": "vocab",
+      "id": "words-verbs-2-deck-1",
+      "title": {"vi": "Bộ thẻ 1", "en": "Deck 1 of 4"},
+      "cards": [
+        {"vi": "đứng lên", "en": "to stand up", "example": "Mọi người đứng lên nhé.", "exampleEn": "Everyone, please stand up."},
+        {"vi": "đưa", "en": "to give, to hand over", "example": "Đưa tiền cho tôi.", "exampleEn": "Give me money."},
+        {"vi": "lái", "en": "to drive", "example": "Tôi lái xe ô tô.", "exampleEn": "I drive a car."},
+        {"vi": "gửi", "en": "to send", "example": "Tôi đã gửi hành lý đến nhà anh ấy.", "exampleEn": "I sent the luggage to his house."},
+        {"vi": "chạm vào", "en": "to touch", "example": "Khi tay em chạm tay anh, tim anh đập thình thịch.", "exampleEn": "When your hand touched mine, my heart pounded."},
+        {"vi": "để lại", "en": "to leave (behind)", "example": "Cô ấy đã để lại tin nhắn.", "exampleEn": "She left a message."},
+        {"vi": "đỗ", "en": "to park (North; South: đậu)", "example": "Một chiếc xe buýt lớn đang đỗ trên đường.", "exampleEn": "A big bus is parked on the street."},
+        {"vi": "bay", "en": "to fly", "example": "Chim đang bay.", "exampleEn": "A bird flies."},
+        {"vi": "gật đầu", "en": "to nod", "example": "Cô ấy gật đầu đồng ý.", "exampleEn": "She showed agreement with a nod."},
+        {"vi": "ngủ", "en": "to sleep", "example": "Hôm qua tôi đã ngủ 8 tiếng.", "exampleEn": "I slept for eight hours yesterday."}
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "words-verbs-2-deck-2",
+      "title": {"vi": "Bộ thẻ 2", "en": "Deck 2 of 4"},
+      "cards": [
+        {"vi": "đánh thức", "en": "to wake someone up", "example": "Hãy đánh thức tôi vào lúc 6 giờ sáng mai.", "exampleEn": "Please wake me up tomorrow at six o'clock."},
+        {"vi": "di chuyển", "en": "to move, to get around", "example": "Chúng tôi di chuyển bằng xe thuê.", "exampleEn": "We traveled around by a rental car."},
+        {"vi": "đứng dậy", "en": "to stand up", "example": "Anh ấy đột nhiên đứng dậy.", "exampleEn": "He suddenly stood up."},
+        {"vi": "tìm thấy", "en": "to find", "example": "Tôi không tìm thấy kính của tôi.", "exampleEn": "I can't find my glasses."},
+        {"vi": "tụ tập", "en": "to gather, to hang out together", "example": "Mọi người đang tụ tập trước ga tàu.", "exampleEn": "Lots of people are gathered in front of the station."},
+        {"vi": "bỏ", "en": "to throw away; to quit", "example": "Đừng bỏ loại rau này.", "exampleEn": "Please don't throw these vegetables away."},
+        {"vi": "muốn", "en": "to want", "example": "Anh ấy muốn kết hôn với tôi.", "exampleEn": "He wants to marry me."},
+        {"vi": "tránh", "en": "to avoid, to evade", "example": "Cô ấy đang tránh tôi từ hôm qua.", "exampleEn": "She has been avoiding me since yesterday."},
+        {"vi": "làm xong", "en": "to end, to finish", "example": "Cuối cùng cũng làm xong bài tập.", "exampleEn": "At last I have finished my homework."},
+        {"vi": "nhìn ra ngoài", "en": "to look out, to gaze", "example": "Con mèo đang nhìn ra ngoài cửa sổ.", "exampleEn": "The cat is at the window staring outside."}
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "words-verbs-2-deck-3",
+      "title": {"vi": "Bộ thẻ 3", "en": "Deck 3 of 4"},
+      "cards": [
+        {"vi": "vác", "en": "to carry (on your back or shoulder)", "example": "Hãy vác giúp tôi cái túi này.", "exampleEn": "Please help me carry this bag."},
+        {"vi": "buông tay", "en": "to let go (of someone's hand)", "example": "Đừng buông tay trẻ em.", "exampleEn": "Don't let go of your child's hand."},
+        {"vi": "mang đến", "en": "to bring", "example": "Hãy mang ghế đến đây.", "exampleEn": "Please bring the chair here."},
+        {"vi": "nhìn lên", "en": "to look up", "example": "Tôi nhìn lên bầu trời.", "exampleEn": "I looked up at the sky."},
+        {"vi": "vẫy", "en": "to wave, to wag", "example": "Con chó đang vẫy đuôi.", "exampleEn": "The dog is wagging its tail."},
+        {"vi": "nổi", "en": "to float", "example": "Có một chiếc thuyền đang nổi trên biển.", "exampleEn": "The boat is floating off the coast."},
+        {"vi": "rời khỏi", "en": "to leave", "example": "Anh ấy đã rời khỏi nhóm.", "exampleEn": "He left the group."},
+        {"vi": "bỏ qua", "en": "to skip, to ignore", "example": "Ý kiến của anh ấy đã bị bỏ qua.", "exampleEn": "His opinion was disregarded."},
+        {"vi": "mang", "en": "to carry", "example": "Anh ấy đang mang một túi hành lý lớn.", "exampleEn": "He is carrying some large luggage."},
+        {"vi": "ôm", "en": "to hug, to hold in one's arms", "example": "Bà nội đang ôm con mèo.", "exampleEn": "Grandma is holding a cat."}
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "words-verbs-2-deck-4",
+      "title": {"vi": "Bộ thẻ 4", "en": "Deck 4 of 4"},
+      "cards": [
+        {"vi": "nắm", "en": "to grab", "example": "Cô ấy nắm tay tôi.", "exampleEn": "She grabbed my hand."},
+        {"vi": "vuốt ve", "en": "to pat, to stroke", "example": "Tôi vuốt ve đầu con mèo.", "exampleEn": "I patted the cat's head."},
+        {"vi": "để", "en": "to put somewhere", "example": "Tôi sẽ để ô ở cửa.", "exampleEn": "I'll put my umbrella by the door."},
+        {"vi": "đẩy", "en": "to push, to press down", "example": "Đẩy từ phía sau rất nguy hiểm.", "exampleEn": "Pushing from behind is dangerous."},
+        {"vi": "che", "en": "to cover, to block", "example": "Mặt trời bị mây che khuất.", "exampleEn": "The sun was blocked by clouds."},
+        {"vi": "lạc đường", "en": "to get lost", "example": "Tôi bị lạc đường.", "exampleEn": "I lost my way."},
+        {"vi": "qua đường", "en": "to cross the street", "example": "Cẩn thận khi qua đường!", "exampleEn": "Be careful crossing the street!"},
+        {"vi": "xóa", "en": "to delete, to erase", "example": "Tôi xóa ảnh cũ rồi.", "exampleEn": "I deleted the old photos."},
+        {"vi": "đến gần", "en": "to come closer, to approach", "example": "Thời hạn đang đến gần.", "exampleEn": "The deadline is approaching."}
+      ]
+    },
+    {
+      "type": "quiz",
+      "id": "words-verbs-2-quiz",
+      "title": {"vi": "Kiểm tra nhanh", "en": "Quick check"},
+      "questions": [
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "đánh thức", "audio": "đánh thức", "options": ["to carry", "to fly", "to bring", "to wake someone up"], "answer": 3, "note": "đánh thức = to wake someone up. Hãy đánh thức tôi vào lúc 6 giờ sáng mai. = Please wake me up tomorrow at six o'clock."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "muốn", "audio": "muốn", "options": ["to cross the street", "to want", "to send", "to wave, to wag"], "answer": 1, "note": "muốn = to want. Anh ấy muốn kết hôn với tôi. = He wants to marry me."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "chạm vào", "audio": "chạm vào", "options": ["to move, to get around", "to touch", "to bring", "to get lost"], "answer": 1, "note": "chạm vào = to touch. Khi tay em chạm tay anh, tim anh đập thình thịch. = When your hand touched mine, my heart pounded."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "làm xong", "audio": "làm xong", "options": ["to leave", "to grab", "to end, to finish", "to give, to hand over"], "answer": 2, "note": "làm xong = to end, to finish. Cuối cùng cũng làm xong bài tập. = At last I have finished my homework."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "tìm thấy", "audio": "tìm thấy", "options": ["to find", "to get lost", "to wave, to wag", "to bring"], "answer": 0, "note": "tìm thấy = to find. Tôi không tìm thấy kính của tôi. = I can't find my glasses."},
+        {"ask": {"vi": "Dịch sang tiếng Việt", "en": "Translate"}, "prompt": "to gather, to hang out together", "options": ["gật đầu", "đưa", "tụ tập", "vác"], "answer": 2, "note": "tụ tập = to gather, to hang out together. Mọi người đang tụ tập trước ga tàu. = Lots of people are gathered in front of the station."},
+        {"ask": {"vi": "Dịch sang tiếng Việt", "en": "Translate"}, "prompt": "to stand up", "options": ["đứng lên", "nhìn lên", "làm xong", "buông tay"], "answer": 0, "note": "đứng lên = to stand up. Mọi người đứng lên nhé. = Everyone, please stand up."},
+        {"ask": {"vi": "Dịch sang tiếng Việt", "en": "Translate"}, "prompt": "to leave", "options": ["lái", "rời khỏi", "vuốt ve", "bỏ"], "answer": 1, "note": "rời khỏi = to leave. Anh ấy đã rời khỏi nhóm. = He left the group."}
+      ]
+    }
+  ]
+}

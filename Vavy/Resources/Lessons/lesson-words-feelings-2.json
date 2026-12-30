@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "id": "words-feelings-2",
+  "order": 13,
+  "title": {"vi": "Từ vựng: Cảm xúc & tính cách 2", "en": "Words: Feelings & personality 2"},
+  "summary": "Say how you feel and what people are like.",
+  "icon": "face.smiling",
+  "accent": "green",
+  "requires": ["words-feelings-1"],
+  "glossary": {
+    "tình yêu": "love", "không kìm được": "can't hold back", "im lặng": "silent, quiet", "trung thực": "honest, upright",
+    "ngọt ngào": "sweet (words, feelings)", "thưởng thức": "to enjoy", "thoải mái": "comfortable, relaxed", "nước mắt": "tear",
+    "hồi hộp": "nervous, on edge", "đáng tiếc": "a pity, regrettable", "xinh": "pretty", "quan tâm": "to care about; to be interested in",
+    "phiền phức": "annoying, troublesome", "tự tin": "confident", "vô dụng": "useless", "chịu đựng": "to endure, to put up with",
+    "hài lòng": "satisfied", "đẹp trai": "handsome", "khó chịu": "uncomfortable; annoyed", "chịu": "to bear, to stand",
+    "mong muốn": "to wish, to hope", "ngốc": "silly, stupid", "ngại": "to feel awkward, to hesitate", "tâm hồn": "soul, spirit",
+    "nghiêm túc": "serious", "sốc": "shocked; shock"
+  },
+  "activities": [
+    {
+      "type": "vocab",
+      "id": "words-feelings-2-deck-1",
+      "title": {"vi": "Bộ thẻ 1", "en": "Deck 1 of 3"},
+      "cards": [
+        {"vi": "tình yêu", "en": "love", "example": "Trẻ em cần tình yêu của cha mẹ.", "exampleEn": "Kids need the love of their parents."},
+        {"vi": "không kìm được", "en": "can't hold back", "example": "Tôi vui đến mức không kìm được nước mắt.", "exampleEn": "I was so happy I couldn't hold back my tears."},
+        {"vi": "im lặng", "en": "silent, quiet", "example": "Anh ấy rất im lặng.", "exampleEn": "He is very quiet."},
+        {"vi": "trung thực", "en": "honest, upright", "example": "Cô ấy rất trung thực.", "exampleEn": "She's very honest."},
+        {"vi": "ngọt ngào", "en": "sweet (words, feelings)", "example": "Lời nói của anh ấy rất ngọt ngào.", "exampleEn": "His words are so sweet."},
+        {"vi": "thưởng thức", "en": "to enjoy", "example": "Hôm nay tôi muốn thưởng thức thời gian một mình.", "exampleEn": "Today I would like to enjoy some alone time."},
+        {"vi": "thoải mái", "en": "comfortable, relaxed", "example": "Tôi muốn sống một cuộc sống thoải mái.", "exampleEn": "I want to live a relaxed life."},
+        {"vi": "nước mắt", "en": "tear", "example": "Nước mắt tôi chảy dài trên má.", "exampleEn": "Tears rolled down my cheeks."},
+        {"vi": "hồi hộp", "en": "nervous, on edge", "example": "Hôm qua, tôi rất hồi hộp khi phát biểu.", "exampleEn": "I was really nervous during my speech yesterday."}
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "words-feelings-2-deck-2",
+      "title": {"vi": "Bộ thẻ 2", "en": "Deck 2 of 3"},
+      "cards": [
+        {"vi": "đáng tiếc", "en": "a pity, regrettable", "example": "Trận đấu đó đã kết thúc với kết quả đáng tiếc.", "exampleEn": "The result of the game was disappointing."},
+        {"vi": "xinh", "en": "pretty", "example": "Linh là một người xinh.", "exampleEn": "Linh is a beautiful person."},
+        {"vi": "quan tâm", "en": "to care about; to be interested in", "example": "Tôi quan tâm đến lịch sử.", "exampleEn": "I'm interested in history."},
+        {"vi": "phiền phức", "en": "annoying, troublesome", "example": "Công ty có chuyện phiền phức xảy ra.", "exampleEn": "There was some trouble at the office."},
+        {"vi": "tự tin", "en": "confident", "example": "Cô ấy rất tự tin.", "exampleEn": "She's very confident."},
+        {"vi": "vô dụng", "en": "useless", "example": "Anh ấy là một người đàn ông vô dụng.", "exampleEn": "He's a loser."},
+        {"vi": "chịu đựng", "en": "to endure, to put up with", "example": "Cô ấy đã chịu đựng rất nhiều khó khăn.", "exampleEn": "She has endured a lot of hardship."},
+        {"vi": "hài lòng", "en": "satisfied", "example": "Anh ấy có vẻ hài lòng với kết quả.", "exampleEn": "He seems to be satisfied with the result."},
+        {"vi": "đẹp trai", "en": "handsome", "example": "Tôi đã gặp một chàng trai trẻ rất đẹp trai.", "exampleEn": "I met a good-looking young man."}
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "words-feelings-2-deck-3",
+      "title": {"vi": "Bộ thẻ 3", "en": "Deck 3 of 3"},
+      "cards": [
+        {"vi": "khó chịu", "en": "uncomfortable; annoyed", "example": "Ăn quá nhiều nên bụng khó chịu.", "exampleEn": "I ate too much and my stomach feels uncomfortable."},
+        {"vi": "chịu", "en": "to bear, to stand", "example": "Tôi chịu không nổi cái nóng này.", "exampleEn": "I can't stand this heat."},
+        {"vi": "mong muốn", "en": "to wish, to hope", "example": "Tôi mong muốn được sống ở Việt Nam.", "exampleEn": "I wish to live in Vietnam."},
+        {"vi": "ngốc", "en": "silly, stupid", "example": "Tôi thật ngốc.", "exampleEn": "I was foolish."},
+        {"vi": "ngại", "en": "to feel awkward, to hesitate", "example": "Đừng ngại, hãy nói bất cứ điều gì.", "exampleEn": "Please don't hesitate to tell me anything."},
+        {"vi": "tâm hồn", "en": "soul, spirit", "example": "Tâm hồn anh ấy sẽ sống mãi mãi.", "exampleEn": "His spirit will live on for eternity."},
+        {"vi": "nghiêm túc", "en": "serious", "example": "Anh ấy đã lắng nghe một cách nghiêm túc.", "exampleEn": "He listened seriously."},
+        {"vi": "sốc", "en": "shocked; shock", "example": "Tin tức đó đã làm tôi sốc.", "exampleEn": "That news shocked me."}
+      ]
+    },
+    {
+      "type": "quiz",
+      "id": "words-feelings-2-quiz",
+      "title": {"vi": "Kiểm tra nhanh", "en": "Quick check"},
+      "questions": [
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "vô dụng", "audio": "vô dụng", "options": ["silly, stupid", "useless", "a pity, regrettable", "pretty"], "answer": 1, "note": "vô dụng = useless. Anh ấy là một người đàn ông vô dụng. = He's a loser."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "xinh", "audio": "xinh", "options": ["pretty", "to endure, to put up with", "to bear, to stand", "useless"], "answer": 0, "note": "xinh = pretty. Linh là một người xinh. = Linh is a beautiful person."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "phiền phức", "audio": "phiền phức", "options": ["annoying, troublesome", "can't hold back", "nervous, on edge", "shocked; shock"], "answer": 0, "note": "phiền phức = annoying, troublesome. Công ty có chuyện phiền phức xảy ra. = There was some trouble at the office."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "chịu", "audio": "chịu", "options": ["to endure, to put up with", "handsome", "soul, spirit", "to bear, to stand"], "answer": 3, "note": "chịu = to bear, to stand. Tôi chịu không nổi cái nóng này. = I can't stand this heat."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "trung thực", "audio": "trung thực", "options": ["silly, stupid", "pretty", "honest, upright", "a pity, regrettable"], "answer": 2, "note": "trung thực = honest, upright. Cô ấy rất trung thực. = She's very honest."},
+        {"ask": {"vi": "Dịch sang tiếng Việt", "en": "Translate"}, "prompt": "love", "options": ["tình yêu", "hài lòng", "không kìm được", "chịu"], "answer": 0, "note": "tình yêu = love. Trẻ em cần tình yêu của cha mẹ. = Kids need the love of their parents."},
+        {"ask": {"vi": "Dịch sang tiếng Việt", "en": "Translate"}, "prompt": "soul, spirit", "options": ["đáng tiếc", "quan tâm", "trung thực", "tâm hồn"], "answer": 3, "note": "tâm hồn = soul, spirit. Tâm hồn anh ấy sẽ sống mãi mãi. = His spirit will live on for eternity."},
+        {"ask": {"vi": "Dịch sang tiếng Việt", "en": "Translate"}, "prompt": "silent, quiet", "options": ["ngốc", "hồi hộp", "im lặng", "khó chịu"], "answer": 2, "note": "im lặng = silent, quiet. Anh ấy rất im lặng. = He is very quiet."}
+      ]
+    }
+  ]
+}

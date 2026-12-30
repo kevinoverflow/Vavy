@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "id": "pho-stall",
+  "order": 3,
+  "title": { "vi": "Ở quán phở", "en": "At the phở stall" },
+  "summary": "Order, ask, pay.",
+  "icon": "fork.knife",
+  "accent": "clay",
+  "requires": ["tones"],
+  "glossary": {
+    "Cho": "give", "cho": "give", "em": "me (to an elder)", "một": "one", "bát": "bowl (North)", "tô": "bowl (South)",
+    "bạt": "tarp", "phở": "phở (noodle soup)", "Phở": "phở (noodle soup)", "phổ": "popular; spectrum", "bò": "beef",
+    "bỏ": "to drop, leave", "ở": "at, in", "đây": "here", "đầy": "full", "ngon": "delicious", "ngón": "finger, toe",
+    "lắm": "very, really", "lăm": "five (in 15, 25…)", "hành": "scallion", "thìa": "spoon (North)",
+    "muỗng": "spoon (South)", "nước": "water", "tiền": "money", "quá": "so, very", "qua": "to pass by, to cross",
+    "ít": "a little", "thôi": "only, just", "thối": "smelly, rotten", "chai": "bottle", "lọc": "filtered",
+    "suối": "stream, spring", "thanh toán": "to pay", "tính": "to count", "ơi": "hey (calling someone)"
+  },
+  "activities": [
+    {
+      "type": "phrasebook",
+      "id": "pho-phrases",
+      "phrases": [
+        { "vi": "Xin chào!", "en": "Hello!", "words": [{ "vi": "xin", "en": "to ask (polite)" }, { "vi": "chào", "en": "greet" }] },
+        { "vi": "Cho tôi một bát phở bò.", "south": "Cho tôi một tô phở bò.", "en": "A bowl of beef phở, please.",
+          "words": [{ "vi": "cho", "en": "give" }, { "vi": "tôi", "en": "me" }, { "vi": "một", "en": "one" }, { "vi": "bát", "en": "bowl" }, { "vi": "phở", "en": "phở" }, { "vi": "bò", "en": "beef" }],
+          "southWords": [{ "vi": "cho", "en": "give" }, { "vi": "tôi", "en": "me" }, { "vi": "một", "en": "one" }, { "vi": "tô", "en": "bowl" }, { "vi": "phở", "en": "phở" }, { "vi": "bò", "en": "beef" }] },
+        { "vi": "Ít hành thôi.", "en": "Just a little scallion.", "words": [{ "vi": "ít", "en": "a little" }, { "vi": "hành", "en": "scallion" }, { "vi": "thôi", "en": "only, just" }] },
+        { "vi": "Cho tôi xin cái thìa.", "south": "Cho tôi xin cái muỗng.", "en": "Could I have a spoon?",
+          "words": [{ "vi": "cho tôi", "en": "let me" }, { "vi": "xin", "en": "ask for" }, { "vi": "cái", "en": "classifier" }, { "vi": "thìa", "en": "spoon" }],
+          "southWords": [{ "vi": "cho tôi", "en": "let me" }, { "vi": "xin", "en": "ask for" }, { "vi": "cái", "en": "classifier" }, { "vi": "muỗng", "en": "spoon" }] },
+        { "vi": "Một chai nước lọc.", "south": "Một chai nước suối.", "en": "A bottle of still water.",
+          "words": [{ "vi": "một", "en": "one" }, { "vi": "chai", "en": "bottle" }, { "vi": "nước", "en": "water" }, { "vi": "lọc", "en": "filtered" }],
+          "southWords": [{ "vi": "một", "en": "one" }, { "vi": "chai", "en": "bottle" }, { "vi": "nước", "en": "water" }, { "vi": "suối", "en": "spring" }] },
+        { "vi": "Ngon quá!", "en": "So delicious!", "words": [{ "vi": "ngon", "en": "delicious" }, { "vi": "quá", "en": "so, very" }] },
+        { "vi": "Em ơi, thanh toán!", "south": "Em ơi, tính tiền!", "en": "Excuse me, the bill please!",
+          "words": [{ "vi": "em", "en": "you (younger person)" }, { "vi": "ơi", "en": "hey (calling)" }, { "vi": "thanh toán", "en": "pay" }],
+          "southWords": [{ "vi": "em", "en": "you (younger person)" }, { "vi": "ơi", "en": "hey (calling)" }, { "vi": "tính", "en": "count" }, { "vi": "tiền", "en": "money" }] }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "pho-vocab",
+      "title": { "vi": "Bộ thẻ: Ở quán phở", "en": "Deck: At the phở stall" },
+      "cards": [
+        { "vi": "bát", "en": "bowl", "example": "Cho em một bát phở.", "exampleEn": "A bowl of phở for me, please." },
+        { "vi": "hành", "en": "scallion", "example": "Ít hành thôi ạ.", "exampleEn": "Just a little scallion, please." },
+        { "vi": "phở", "en": "phở (noodle soup)", "example": "Em thích phở bò.", "exampleEn": "I like beef phở." },
+        { "vi": "ngon", "en": "delicious", "example": "Phở ở đây ngon lắm.", "exampleEn": "The phở here is really good." },
+        { "vi": "muỗng", "en": "spoon (South)", "example": "Cho em xin cái muỗng.", "exampleEn": "Could I have a spoon?" },
+        { "vi": "một", "en": "one", "example": "Một chai nước lọc.", "exampleEn": "One bottle of still water." },
+        { "vi": "nước", "en": "water", "example": "Cho em một cốc nước.", "exampleEn": "A glass of water, please." }
+      ]
+    },
+    {
+      "type": "quiz",
+      "id": "pho-quiz",
+      "questions": [
+        { "ask": { "vi": "Chọn nghĩa đúng", "en": "Pick the meaning" }, "prompt": "Bao nhiêu tiền?", "audio": "Bao nhiêu tiền?", "options": ["Where is it?", "How much is it?", "What time is it?", "What is your name?"], "answer": 1, "note": "Bao nhiêu = how much / how many, tiền = money." },
+        { "ask": { "vi": "Điền vào chỗ trống", "en": "Fill the gap" }, "prompt": "Cho tôi một ___ phở bò.", "audio": "Cho tôi một bát phở bò.", "options": ["chai", "bát", "con", "giờ"], "answer": 1, "note": "bát = bowl (North). In the South you will hear tô: Cho tôi một tô phở bò." },
+        { "ask": { "vi": "Chọn nghĩa đúng", "en": "Pick the meaning" }, "prompt": "Ngon quá!", "audio": "Ngon quá!", "options": ["So delicious!", "Too spicy!", "Very expensive!", "Not hungry!"], "answer": 0, "note": "ngon = delicious, quá = so, very (after an adjective)." },
+        { "ask": { "vi": "Dịch sang tiếng Việt", "en": "Translate" }, "prompt": "water", "options": ["nước", "bát", "hành", "thìa"], "answer": 0, "note": "nước = water. nước lọc = still (filtered) water." },
+        { "ask": { "vi": "Chọn nghĩa đúng", "en": "Pick the meaning" }, "prompt": "Ít hành thôi.", "audio": "Ít hành thôi.", "options": ["Just a little scallion.", "No scallion at all.", "Extra scallion.", "Scallion on the side."], "answer": 0, "note": "ít = a little, thôi = only, just. For none at all: Không hành." }
+      ]
+    },
+    {
+      "type": "conversation",
+      "id": "pho-talk",
+      "title": { "vi": "Gọi món", "en": "Ordering phở" },
+      "partner": { "name": "Chị Lan", "place": "quán phở", "initial": "L" },
+      "dialect": "north",
+      "turns": [
+        { "partner": { "vi": "Chào em! Em ăn gì?", "en": "Hi! What would you like?" }, "user": { "vi": "Cho em một bát phở bò.", "en": "A bowl of beef phở, please." } },
+        { "partner": { "vi": "Có ăn hành không em?", "en": "Do you want scallion?" }, "user": { "vi": "Ít hành thôi ạ.", "en": "Just a little, please." } },
+        { "partner": { "vi": "Của em đây. Bốn mươi lăm nghìn.", "en": "Here you go. 45,000 đồng." }, "user": { "vi": "Ngon quá! Cảm ơn chị.", "en": "So delicious! Thank you." } }
+      ],
+      "roleplay": {
+        "persona": "Chị Lan, a warm, quick-talking phở vendor in Hà Nội's Old Quarter who calls customers “em”.",
+        "setting": "A busy street-side phở stall at breakfast time.",
+        "goals": ["Order a bowl of phở", "Say how much scallion you want", "Ask for a drink", "Ask for the bill and pay"],
+        "opening": "Chào em! Em ăn gì?"
+      }
+    },
+    {
+      "type": "spotError",
+      "id": "pho-spot",
+      "items": [
+        { "words": ["Cho", "em", "một", "bạt", "phở", "bò"], "punct": ".", "index": 3, "correct": "bát", "wrongMeaning": "tarp", "literal": "“A tarp of beef phở, please”", "en": "A bowl of beef phở, please." },
+        { "words": ["Ít", "hành", "thối", "ạ"], "punct": ".", "index": 2, "correct": "thôi", "wrongMeaning": "smelly, rotten", "literal": "“A little rotten scallion, please”", "en": "Just a little scallion, please." },
+        { "words": ["Phở", "ngon", "qua"], "punct": "!", "index": 2, "correct": "quá", "wrongMeaning": "to pass by, to cross", "literal": "“Phở, delicious, passing by”", "en": "The phở is so delicious!" }
+      ]
+    },
+    {
+      "type": "buildSentence",
+      "id": "pho-build",
+      "items": [
+        { "en": "A bowl of beef phở, please.", "vi": "Cho em một bát phở bò.", "answer": ["Cho", "em", "một", "bát", "phở", "bò"], "distractors": ["bạt", "phổ", "bỏ"] },
+        { "en": "The phở here is really good.", "vi": "Phở ở đây ngon lắm.", "answer": ["Phở", "ở", "đây", "ngon", "lắm"], "distractors": ["lăm", "đầy", "ngón"] }
+      ]
+    }
+  ]
+}

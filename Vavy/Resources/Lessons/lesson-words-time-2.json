@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "words-time-2",
+  "order": 7,
+  "title": {"vi": "Từ vựng: Thời gian 2", "en": "Words: Time 2"},
+  "summary": "When, how often, how long.",
+  "icon": "clock",
+  "accent": "clay",
+  "requires": ["words-time-1"],
+  "glossary": {
+    "lần đầu tiên": "for the first time", "tháng": "month", "lúc đó": "at that moment, back then", "tuần": "week",
+    "một lần": "once, one time", "cuối cùng": "in the end", "một lúc": "a moment, a while", "sắp": "about to, soon",
+    "ngay lập tức": "immediately", "tháng sau": "next month", "ngày xưa": "in the old days, long ago", "lâu": "a long time",
+    "luôn": "always", "gần đây": "recently, lately", "bây giờ": "now", "buổi sáng": "morning",
+    "đột nhiên": "suddenly", "tự nhiên": "suddenly, out of nowhere; natural", "một lần nữa": "one more time", "khi còn nhỏ": "when I was little",
+    "giữa chừng": "halfway, midway", "cuối": "end", "tương lai": "future", "quá khứ": "the past",
+    "tối qua": "last night, last evening", "như trước": "as before", "thường": "usually", "hiện tại": "present time, now",
+    "thời đại": "era, age"
+  },
+  "activities": [
+    {
+      "type": "vocab",
+      "id": "words-time-2-deck-1",
+      "title": {"vi": "Bộ thẻ 1", "en": "Deck 1 of 3"},
+      "cards": [
+        {"vi": "lần đầu tiên", "en": "for the first time", "example": "Đây là lần đầu tiên tôi đến Việt Nam.", "exampleEn": "This is my first time in Vietnam."},
+        {"vi": "tháng", "en": "month", "example": "Sinh nhật của tôi là vào tháng Ba.", "exampleEn": "My birthday is in March."},
+        {"vi": "lúc đó", "en": "at that moment, back then", "example": "Lúc đó, con mèo nhảy ra.", "exampleEn": "In that moment a cat jumped out."},
+        {"vi": "tuần", "en": "week", "example": "Trời đã mưa hai tuần liền.", "exampleEn": "It has rained for two weeks straight."},
+        {"vi": "một lần", "en": "once, one time", "example": "Tôi đã đến Huế một lần.", "exampleEn": "I've been to Huế once."},
+        {"vi": "cuối cùng", "en": "in the end", "example": "Cuối cùng, tôi đã tìm được một bạn gái.", "exampleEn": "In the end, I found a girlfriend."},
+        {"vi": "một lúc", "en": "a moment, a while", "example": "Đợi tôi một lúc nhé.", "exampleEn": "Wait for me a moment."},
+        {"vi": "sắp", "en": "about to, soon", "example": "Sắp đến Tết rồi.", "exampleEn": "Tết is coming soon."},
+        {"vi": "ngay lập tức", "en": "immediately", "example": "Dừng lại ngay lập tức!", "exampleEn": "Stop immediately!"},
+        {"vi": "tháng sau", "en": "next month", "example": "Từ tháng sau, tôi sẽ trở thành sinh viên đại học.", "exampleEn": "From next month I'll be a university student."}
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "words-time-2-deck-2",
+      "title": {"vi": "Bộ thẻ 2", "en": "Deck 2 of 3"},
+      "cards": [
+        {"vi": "ngày xưa", "en": "in the old days, long ago", "example": "Ngày xưa, nơi đây là biển.", "exampleEn": "In the past, there was a beach here."},
+        {"vi": "lâu", "en": "a long time", "example": "Anh ấy đã nhìn bức tranh đó rất lâu.", "exampleEn": "He looked at the painting for a long time."},
+        {"vi": "luôn", "en": "always", "example": "Anh ấy luôn làm việc trong im lặng.", "exampleEn": "He always works in silence."},
+        {"vi": "gần đây", "en": "recently, lately", "example": "Gần đây, công việc rất bận rộn.", "exampleEn": "Lately, work has been busy."},
+        {"vi": "bây giờ", "en": "now", "example": "Bây giờ tôi đi tập gym.", "exampleEn": "I'm going to the gym now."},
+        {"vi": "buổi sáng", "en": "morning", "example": "Buổi sáng tôi uống cà phê.", "exampleEn": "In the morning I drink coffee."},
+        {"vi": "đột nhiên", "en": "suddenly", "example": "Có người đột nhiên nói chuyện với em.", "exampleEn": "Suddenly someone talked to me."},
+        {"vi": "tự nhiên", "en": "suddenly, out of nowhere; natural", "example": "Anh ấy tự nhiên chạy đi.", "exampleEn": "He suddenly began running."},
+        {"vi": "một lần nữa", "en": "one more time", "example": "Anh ấy đã trở lại đây một lần nữa.", "exampleEn": "He came back one more time."},
+        {"vi": "khi còn nhỏ", "en": "when I was little", "example": "Khi còn nhỏ, tôi thường chơi ở công viên đó.", "exampleEn": "I often played in that park when I was a kid."}
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "words-time-2-deck-3",
+      "title": {"vi": "Bộ thẻ 3", "en": "Deck 3 of 3"},
+      "cards": [
+        {"vi": "giữa chừng", "en": "halfway, midway", "example": "Hãy nghỉ ngơi khoảng 30 phút giữa chừng.", "exampleEn": "Let's take a rest on the way for about 30 minutes."},
+        {"vi": "cuối", "en": "end", "example": "Tôi sẽ về nước vào cuối tháng này.", "exampleEn": "I'm going back home at the end of this month."},
+        {"vi": "tương lai", "en": "future", "example": "Không ai biết được tương lai.", "exampleEn": "Nobody knows the future."},
+        {"vi": "quá khứ", "en": "the past", "example": "Đó là chuyện của quá khứ.", "exampleEn": "That's in the past now."},
+        {"vi": "tối qua", "en": "last night, last evening", "example": "Tối qua, tôi đã nhìn thấy một ngôi sao băng.", "exampleEn": "I saw a shooting star last night."},
+        {"vi": "như trước", "en": "as before", "example": "Anh ấy vẫn bận rộn như trước.", "exampleEn": "He is busy as usual."},
+        {"vi": "thường", "en": "usually", "example": "Tôi thường mặc áo thun và quần jean.", "exampleEn": "I usually wear a T-shirt and jeans."},
+        {"vi": "hiện tại", "en": "present time, now", "example": "Nhiệt độ hiện tại là 30 độ.", "exampleEn": "The current temperature is 30 degrees."},
+        {"vi": "thời đại", "en": "era, age", "example": "Bây giờ là thời đại của robot.", "exampleEn": "Now is the age of working robots."}
+      ]
+    },
+    {
+      "type": "quiz",
+      "id": "words-time-2-quiz",
+      "title": {"vi": "Kiểm tra nhanh", "en": "Quick check"},
+      "questions": [
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "khi còn nhỏ", "audio": "khi còn nhỏ", "options": ["usually", "now", "month", "when I was little"], "answer": 3, "note": "khi còn nhỏ = when I was little. Khi còn nhỏ, tôi thường chơi ở công viên đó. = I often played in that park when I was a kid."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "tương lai", "audio": "tương lai", "options": ["future", "in the end", "suddenly", "era, age"], "answer": 0, "note": "tương lai = future. Không ai biết được tương lai. = Nobody knows the future."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "cuối cùng", "audio": "cuối cùng", "options": ["in the end", "once, one time", "in the old days, long ago", "era, age"], "answer": 0, "note": "cuối cùng = in the end. Cuối cùng, tôi đã tìm được một bạn gái. = In the end, I found a girlfriend."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "thường", "audio": "thường", "options": ["one more time", "when I was little", "usually", "future"], "answer": 2, "note": "thường = usually. Tôi thường mặc áo thun và quần jean. = I usually wear a T-shirt and jeans."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "cuối", "audio": "cuối", "options": ["end", "always", "era, age", "present time, now"], "answer": 0, "note": "cuối = end. Tôi sẽ về nước vào cuối tháng này. = I'm going back home at the end of this month."},
+        {"ask": {"vi": "Dịch sang tiếng Việt", "en": "Translate"}, "prompt": "month", "options": ["tự nhiên", "tháng", "tối qua", "một lần"], "answer": 1, "note": "tháng = month. Sinh nhật của tôi là vào tháng Ba. = My birthday is in March."},
+        {"ask": {"vi": "Dịch sang tiếng Việt", "en": "Translate"}, "prompt": "last night, last evening", "options": ["hiện tại", "quá khứ", "tháng", "tối qua"], "answer": 3, "note": "tối qua = last night, last evening. Tối qua, tôi đã nhìn thấy một ngôi sao băng. = I saw a shooting star last night."},
+        {"ask": {"vi": "Dịch sang tiếng Việt", "en": "Translate"}, "prompt": "era, age", "options": ["tháng", "gần đây", "thời đại", "cuối"], "answer": 2, "note": "thời đại = era, age. Bây giờ là thời đại của robot. = Now is the age of working robots."}
+      ]
+    }
+  ]
+}

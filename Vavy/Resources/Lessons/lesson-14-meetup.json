@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "meetup",
+  "order": 29,
+  "title": { "vi": "Hẹn gặp", "en": "Making plans" },
+  "summary": "Times, days and dates. Set up a meetup or a date.",
+  "icon": "calendar",
+  "accent": "clay",
+  "requires": ["airport"],
+  "glossary": {
+    "hôm nay": "today", "hôm": "day", "nay": "now, this", "là": "to be", "lá": "leaf", "thứ": "day of the week; ordinal",
+    "thư": "letter", "mấy": "how many, which (number)", "mây": "cloud", "ngày": "day; date", "mai": "tomorrow (in ngày mai)",
+    "mái": "roof", "ngày mai": "tomorrow", "bạn": "you, friend", "bán": "to sell", "rảnh": "free (not busy)",
+    "ranh": "border; cunning", "không": "question particle", "mình": "I, me; we (casual)", "đến": "to arrive",
+    "muộn": "late (North)", "trễ": "late (South)", "muốn": "to want", "mười": "ten", "mươi": "ten (in 20, 30…)",
+    "phút": "minute", "giờ": "hour, o'clock", "gặp nhau": "to meet each other", "lúc": "at (a time)",
+    "tối": "evening", "sáng": "morning", "chiều": "afternoon", "rưỡi": "half past", "tuần sau": "next week",
+    "tháng": "month", "Chủ nhật": "Sunday"
+  },
+  "activities": [
+    {
+      "type": "phrasebook",
+      "id": "meetup-phrases",
+      "phrases": [
+        { "vi": "Mấy giờ rồi?", "en": "What time is it?", "words": [{ "vi": "mấy giờ", "en": "what time" }, { "vi": "rồi", "en": "already (now)" }] },
+        { "vi": "Bây giờ là bảy giờ tối.", "en": "It's 7 p.m.", "words": [{ "vi": "bây giờ", "en": "now" }, { "vi": "là", "en": "is" }, { "vi": "bảy giờ", "en": "seven o'clock" }, { "vi": "tối", "en": "evening" }] },
+        { "vi": "Hôm nay là thứ mấy?", "en": "What day is it today?", "words": [{ "vi": "hôm nay", "en": "today" }, { "vi": "là", "en": "is" }, { "vi": "thứ mấy", "en": "which day (lit. which number)" }] },
+        { "vi": "Hôm nay là thứ Bảy.", "en": "Today is Saturday.", "words": [{ "vi": "hôm nay", "en": "today" }, { "vi": "là", "en": "is" }, { "vi": "thứ Bảy", "en": "Saturday (lit. seventh)" }] },
+        { "vi": "Ngày mai bạn rảnh không?", "en": "Are you free tomorrow?", "words": [{ "vi": "ngày mai", "en": "tomorrow" }, { "vi": "bạn", "en": "you" }, { "vi": "rảnh", "en": "free" }, { "vi": "không", "en": "question particle" }] },
+        { "vi": "Mình gặp nhau lúc mấy giờ?", "en": "What time shall we meet?", "words": [{ "vi": "mình", "en": "we" }, { "vi": "gặp nhau", "en": "meet each other" }, { "vi": "lúc", "en": "at" }, { "vi": "mấy giờ", "en": "what time" }] },
+        { "vi": "Bảy giờ tối nay nhé.", "south": "Bảy giờ tối nay nha.", "en": "Seven tonight, OK?",
+          "words": [{ "vi": "bảy giờ", "en": "seven o'clock" }, { "vi": "tối nay", "en": "tonight" }, { "vi": "nhé", "en": "OK?" }],
+          "southWords": [{ "vi": "bảy giờ", "en": "seven o'clock" }, { "vi": "tối nay", "en": "tonight" }, { "vi": "nha", "en": "OK?" }] },
+        { "vi": "Mình gặp nhau ở đâu?", "en": "Where shall we meet?", "words": [{ "vi": "mình", "en": "we" }, { "vi": "gặp nhau", "en": "meet each other" }, { "vi": "ở đâu", "en": "where" }] },
+        { "vi": "Mình đến muộn mười phút.", "south": "Mình tới trễ mười phút.", "en": "I'll be ten minutes late.",
+          "words": [{ "vi": "mình", "en": "I" }, { "vi": "đến", "en": "arrive" }, { "vi": "muộn", "en": "late" }, { "vi": "mười phút", "en": "ten minutes" }],
+          "southWords": [{ "vi": "mình", "en": "I" }, { "vi": "tới", "en": "arrive" }, { "vi": "trễ", "en": "late" }, { "vi": "mười phút", "en": "ten minutes" }] },
+        { "vi": "Ngày mười lăm tháng tám.", "en": "The fifteenth of August.", "words": [{ "vi": "ngày", "en": "day" }, { "vi": "mười lăm", "en": "fifteen" }, { "vi": "tháng tám", "en": "August (lit. month eight)" }] },
+        { "vi": "Tuần sau nhé!", "south": "Tuần sau nha!", "en": "Next week, then!",
+          "words": [{ "vi": "tuần sau", "en": "next week" }, { "vi": "nhé", "en": "OK?" }],
+          "southWords": [{ "vi": "tuần sau", "en": "next week" }, { "vi": "nha", "en": "OK?" }] }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "meetup-vocab",
+      "title": { "vi": "Bộ thẻ: Thời gian", "en": "Deck: Time" },
+      "cards": [
+        { "vi": "giờ", "en": "hour, o'clock", "example": "Bây giờ là mấy giờ?", "exampleEn": "What time is it now?" },
+        { "vi": "phút", "en": "minute", "example": "Đợi mình năm phút nhé.", "exampleEn": "Wait five minutes for me." },
+        { "vi": "hôm nay", "en": "today", "example": "Hôm nay trời đẹp quá.", "exampleEn": "The weather is lovely today." },
+        { "vi": "ngày mai", "en": "tomorrow", "example": "Ngày mai mình đi Huế.", "exampleEn": "Tomorrow I'm going to Huế." },
+        { "vi": "sáng", "en": "morning", "example": "Tám giờ sáng mai nhé.", "exampleEn": "Eight tomorrow morning, OK?" },
+        { "vi": "chiều", "en": "afternoon", "example": "Chiều nay bạn rảnh không?", "exampleEn": "Are you free this afternoon?" },
+        { "vi": "tối", "en": "evening", "example": "Tối nay đi ăn nhé.", "exampleEn": "Let's go out to eat tonight." },
+        { "vi": "thứ", "en": "day of the week", "example": "Thứ Hai mình đi làm.", "exampleEn": "I go to work on Monday." },
+        { "vi": "rảnh", "en": "free (not busy)", "example": "Cuối tuần mình rảnh.", "exampleEn": "I'm free at the weekend." },
+        { "vi": "muộn", "en": "late (North; South: trễ)", "example": "Xin lỗi, mình đến muộn.", "exampleEn": "Sorry, I'm late." }
+      ]
+    },
+    {
+      "type": "quiz",
+      "id": "meetup-quiz",
+      "questions": [
+        { "ask": { "vi": "Chọn nghĩa đúng", "en": "Pick the meaning" }, "prompt": "Hôm nay là thứ mấy?", "audio": "Hôm nay là thứ mấy?", "options": ["What day is it today?", "What's the date today?", "What time is it?", "Are you free today?"], "answer": 0, "note": "thứ mấy = which day of the week. For the date ask: Hôm nay là ngày bao nhiêu?" },
+        { "ask": { "vi": "Chọn nghĩa đúng", "en": "Pick the meaning" }, "prompt": "thứ Hai", "audio": "thứ Hai", "options": ["Monday", "Tuesday", "Sunday", "Second week"], "answer": 0, "note": "Weekdays are numbered from Monday: thứ Hai (Mon) … thứ Bảy (Sat). Sunday is Chủ nhật." },
+        { "ask": { "vi": "Điền vào chỗ trống", "en": "Fill the gap" }, "prompt": "Mình gặp nhau ___ mấy giờ?", "audio": "Mình gặp nhau lúc mấy giờ?", "options": ["lúc", "lục", "ở", "với"], "answer": 0, "note": "lúc = at (a point in time): lúc bảy giờ = at seven. ở = at (a place)." },
+        { "ask": { "vi": "Chọn nghĩa đúng", "en": "Pick the meaning" }, "prompt": "Bảy giờ tối", "audio": "Bảy giờ tối", "options": ["7 p.m.", "7 a.m.", "7 minutes", "Seven days"], "answer": 0, "note": "Add the part of the day after the hour: sáng (morning), trưa (noon), chiều (afternoon), tối (evening), đêm (night)." },
+        { "ask": { "vi": "Chọn nghĩa đúng", "en": "Pick the meaning" }, "prompt": "Mình đến muộn mười phút.", "audio": "Mình đến muộn mười phút.", "options": ["I'll be ten minutes late.", "I'll arrive in ten minutes.", "I'm ten minutes early.", "I want ten minutes."], "answer": 0, "note": "muộn = late (North). In the South: Mình tới trễ mười phút. Don't confuse muộn with muốn (to want)." },
+        { "ask": { "vi": "Dịch sang tiếng Việt", "en": "Translate" }, "prompt": "August 15th", "options": ["ngày mười lăm tháng tám", "tháng mười lăm ngày tám", "ngày tám tháng mười lăm", "thứ mười lăm tháng tám"], "answer": 0, "note": "Dates go day → month: ngày + number + tháng + number. Months are numbered too: tháng tám = month eight." }
+      ]
+    },
+    {
+      "type": "conversation",
+      "id": "meetup-talk",
+      "title": { "vi": "Hẹn đi ăn tối", "en": "Planning dinner" },
+      "partner": { "name": "Quân", "place": "điện thoại", "initial": "Q" },
+      "dialect": "north",
+      "turns": [
+        { "partner": { "vi": "Ngày mai bạn rảnh không?", "en": "Are you free tomorrow?" }, "user": { "vi": "Ngày mai mình rảnh buổi tối.", "en": "I'm free tomorrow evening." } },
+        { "partner": { "vi": "Đi ăn tối với mình nhé?", "en": "Want to have dinner with me?" }, "user": { "vi": "Được đấy! Mình gặp nhau lúc mấy giờ?", "en": "Sounds good! What time shall we meet?" } },
+        { "partner": { "vi": "Bảy giờ tối được không?", "en": "Is 7 p.m. OK?" }, "user": { "vi": "Bảy giờ rưỡi nhé. Mình gặp nhau ở đâu?", "en": "Half past seven, OK? Where shall we meet?" } },
+        { "partner": { "vi": "Ở quán bún chả gần hồ Tây.", "en": "At the bún chả place near West Lake." }, "user": { "vi": "Được, hẹn gặp bạn ngày mai!", "en": "OK, see you tomorrow!" } }
+      ],
+      "roleplay": {
+        "persona": "Quân, a friend in Hà Nội in his twenties who is calling to make plans. Relaxed, a bit indecisive about the time and place.",
+        "setting": "A phone call to arrange dinner tomorrow.",
+        "goals": ["Say when you are free", "Agree on a day and time", "Agree on a place", "Say you might be a little late"],
+        "opening": "Ngày mai bạn rảnh không?"
+      }
+    },
+    {
+      "type": "spotError",
+      "id": "meetup-spot",
+      "items": [
+        { "words": ["Hôm", "nay", "là", "thư", "mấy"], "punct": "?", "index": 3, "correct": "thứ", "wrongMeaning": "letter", "literal": "“Today is letter number what?”", "en": "What day is it today?" },
+        { "words": ["Ngày", "mai", "bạn", "ranh", "không"], "punct": "?", "index": 3, "correct": "rảnh", "wrongMeaning": "cunning", "literal": "“Are you cunning tomorrow?”", "en": "Are you free tomorrow?" },
+        { "words": ["Mình", "đến", "muốn", "mười", "phút"], "punct": ".", "index": 2, "correct": "muộn", "wrongMeaning": "to want", "literal": "“I'll arrive wanting ten minutes”", "en": "I'll be ten minutes late." }
+      ]
+    },
+    {
+      "type": "buildSentence",
+      "id": "meetup-build",
+      "items": [
+        { "en": "What day is it today?", "vi": "Hôm nay là thứ mấy?", "answer": ["Hôm", "nay", "là", "thứ", "mấy"], "distractors": ["thư", "mây", "lá"] },
+        { "en": "Are you free tomorrow?", "vi": "Ngày mai bạn rảnh không?", "answer": ["Ngày", "mai", "bạn", "rảnh", "không"], "distractors": ["ranh", "bán", "mái"] },
+        { "en": "I'll be ten minutes late.", "vi": "Mình đến muộn mười phút.", "answer": ["Mình", "đến", "muộn", "mười", "phút"], "distractors": ["muốn", "mươi"] }
+      ]
+    }
+  ]
+}

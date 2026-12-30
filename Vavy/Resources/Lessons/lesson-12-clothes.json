@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "id": "clothes",
+  "order": 24,
+  "title": { "vi": "Quần áo & phụ kiện", "en": "Clothes & accessories" },
+  "summary": "T-shirts, trousers, shoes, bags, and the four verbs for “wear”.",
+  "icon": "tshirt",
+  "accent": "gold",
+  "requires": ["shopping"],
+  "glossary": {
+    "tôi": "I, me", "đeo": "to wear (glasses, jewellery, a bag)", "đèo": "mountain pass; to give a lift",
+    "kính": "glasses", "kinh": "scripture; capital city", "đôi": "pair", "đồi": "hill", "giày": "shoes",
+    "này": "this", "đẹp": "pretty, nice", "quá": "so, very", "qua": "to pass by", "áo": "top, shirt",
+    "áo phông": "T-shirt (North)", "áo thun": "T-shirt (South)", "quần": "trousers", "quần dài": "long trousers",
+    "quần đùi": "shorts", "dép": "sandals, flip-flops", "túi": "bag", "tui": "I (South, casual)", "mũ": "hat (North)",
+    "mù": "blind", "nón": "hat (South)", "váy": "skirt, dress", "vảy": "scale (of a fish)", "đồng hồ": "watch",
+    "mặc": "to wear (clothes)", "đội": "to wear (on the head)", "đi": "to wear (shoes, North)",
+    "mang": "to wear (shoes, South)", "bằng": "made of", "da": "leather; skin", "hợp": "to suit", "cái": "classifier for things"
+  },
+  "activities": [
+    {
+      "type": "phrasebook",
+      "id": "clothes-phrases",
+      "phrases": [
+        { "vi": "Mặc áo, đội mũ, đi giày, đeo kính.", "south": "Mặc áo, đội nón, mang giày, đeo kính.", "en": "Wear a top, a hat, shoes, glasses.",
+          "words": [{ "vi": "mặc", "en": "wear (clothes)" }, { "vi": "áo", "en": "top" }, { "vi": "đội", "en": "wear (on the head)" }, { "vi": "mũ", "en": "hat" }, { "vi": "đi", "en": "wear (shoes)" }, { "vi": "giày", "en": "shoes" }, { "vi": "đeo", "en": "wear (accessories)" }, { "vi": "kính", "en": "glasses" }],
+          "southWords": [{ "vi": "mặc", "en": "wear (clothes)" }, { "vi": "áo", "en": "top" }, { "vi": "đội", "en": "wear (on the head)" }, { "vi": "nón", "en": "hat" }, { "vi": "mang", "en": "wear (shoes)" }, { "vi": "giày", "en": "shoes" }, { "vi": "đeo", "en": "wear (accessories)" }, { "vi": "kính", "en": "glasses" }] },
+        { "vi": "Tôi muốn mua một cái áo phông.", "south": "Tôi muốn mua một cái áo thun.", "en": "I want to buy a T-shirt.",
+          "words": [{ "vi": "tôi", "en": "I" }, { "vi": "muốn", "en": "want" }, { "vi": "mua", "en": "buy" }, { "vi": "một cái", "en": "a, one (thing)" }, { "vi": "áo phông", "en": "T-shirt" }],
+          "southWords": [{ "vi": "tôi", "en": "I" }, { "vi": "muốn", "en": "want" }, { "vi": "mua", "en": "buy" }, { "vi": "một cái", "en": "a, one (thing)" }, { "vi": "áo thun", "en": "T-shirt" }] },
+        { "vi": "Có quần dài không?", "en": "Do you have long trousers?", "words": [{ "vi": "có … không", "en": "do you have…?" }, { "vi": "quần dài", "en": "long trousers" }] },
+        { "vi": "Đôi giày này đẹp quá!", "en": "These shoes are so nice!", "words": [{ "vi": "đôi", "en": "pair" }, { "vi": "giày", "en": "shoes" }, { "vi": "này", "en": "this" }, { "vi": "đẹp", "en": "nice" }, { "vi": "quá", "en": "so" }] },
+        { "vi": "Cái túi này bằng da à?", "en": "Is this bag leather?", "words": [{ "vi": "cái túi", "en": "bag" }, { "vi": "này", "en": "this" }, { "vi": "bằng", "en": "made of" }, { "vi": "da", "en": "leather" }, { "vi": "à", "en": "(checking question)" }] },
+        { "vi": "Tôi cần mua một cái mũ.", "south": "Tôi cần mua một cái nón.", "en": "I need to buy a hat.",
+          "words": [{ "vi": "tôi", "en": "I" }, { "vi": "cần", "en": "need" }, { "vi": "mua", "en": "buy" }, { "vi": "một cái", "en": "a" }, { "vi": "mũ", "en": "hat" }],
+          "southWords": [{ "vi": "tôi", "en": "I" }, { "vi": "cần", "en": "need" }, { "vi": "mua", "en": "buy" }, { "vi": "một cái", "en": "a" }, { "vi": "nón", "en": "hat" }] },
+        { "vi": "Đôi dép này rẻ quá.", "en": "These sandals are so cheap.", "words": [{ "vi": "đôi", "en": "pair" }, { "vi": "dép", "en": "sandals" }, { "vi": "này", "en": "this" }, { "vi": "rẻ", "en": "cheap" }, { "vi": "quá", "en": "so" }] },
+        { "vi": "Cái váy này hợp với chị lắm.", "en": "This dress really suits you.", "words": [{ "vi": "cái váy", "en": "dress" }, { "vi": "này", "en": "this" }, { "vi": "hợp với", "en": "suits" }, { "vi": "chị", "en": "you (older woman)" }, { "vi": "lắm", "en": "really" }] },
+        { "vi": "Tôi đeo kính.", "en": "I wear glasses.", "words": [{ "vi": "tôi", "en": "I" }, { "vi": "đeo", "en": "wear" }, { "vi": "kính", "en": "glasses" }] }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "clothes-vocab",
+      "title": { "vi": "Bộ thẻ: Quần áo", "en": "Deck: Clothes" },
+      "cards": [
+        { "vi": "áo", "en": "top, shirt, jacket", "example": "Cái áo này bao nhiêu tiền?", "exampleEn": "How much is this top?" },
+        { "vi": "quần", "en": "trousers", "example": "Quần này hơi dài.", "exampleEn": "These trousers are a bit long." },
+        { "vi": "giày", "en": "shoes", "example": "Tôi muốn mua một đôi giày.", "exampleEn": "I want to buy a pair of shoes." },
+        { "vi": "dép", "en": "sandals, flip-flops", "example": "Ở Việt Nam ai cũng đi dép.", "exampleEn": "In Vietnam everyone wears sandals." },
+        { "vi": "túi", "en": "bag", "example": "Cái túi này đẹp quá.", "exampleEn": "This bag is so nice." },
+        { "vi": "mũ", "en": "hat (North; South: nón)", "example": "Trời nắng, nhớ đội mũ nhé.", "exampleEn": "It's sunny, remember to wear a hat." },
+        { "vi": "váy", "en": "skirt, dress", "example": "Chị mặc váy đẹp quá.", "exampleEn": "Your dress is so pretty." },
+        { "vi": "kính", "en": "glasses", "example": "Tôi quên kính ở nhà.", "exampleEn": "I left my glasses at home." },
+        { "vi": "đồng hồ", "en": "watch, clock", "example": "Anh đeo đồng hồ mới à?", "exampleEn": "Are you wearing a new watch?" },
+        { "vi": "mặc", "en": "to wear (clothes)", "example": "Hôm nay em mặc gì?", "exampleEn": "What are you wearing today?" }
+      ]
+    },
+    {
+      "type": "quiz",
+      "id": "clothes-quiz",
+      "questions": [
+        { "ask": { "vi": "Điền vào chỗ trống", "en": "Fill the gap" }, "prompt": "Trời nắng, nhớ ___ mũ nhé.", "audio": "Trời nắng, nhớ đội mũ nhé.", "options": ["đội", "mặc", "đeo", "đi"], "answer": 0, "note": "Vietnamese has a verb per body part: đội (head), mặc (clothes), đi / mang (shoes), đeo (glasses, jewellery, watches, bags)." },
+        { "ask": { "vi": "Điền vào chỗ trống", "en": "Fill the gap" }, "prompt": "Tôi ___ kính.", "audio": "Tôi đeo kính.", "options": ["đeo", "mặc", "đội", "đi"], "answer": 0, "note": "đeo = to wear accessories: đeo kính (glasses), đeo đồng hồ (a watch), đeo khẩu trang (a face mask)." },
+        { "ask": { "vi": "Chọn đáp án đúng", "en": "Pick the answer" }, "prompt": "Which classifier goes with shoes?", "options": ["đôi", "cái", "con", "quả"], "answer": 0, "note": "đôi = pair: một đôi giày, một đôi dép. A single item of clothing takes cái: một cái áo." },
+        { "ask": { "vi": "Chọn đáp án đúng", "en": "Pick the answer" }, "prompt": "In Saigon, an áo phông is called…", "options": ["áo thun", "áo dài", "áo mưa", "áo khoác"], "answer": 0, "note": "T-shirt: áo phông (North), áo thun (South). áo dài = the traditional long dress, áo mưa = raincoat, áo khoác = jacket." },
+        { "ask": { "vi": "Dịch sang tiếng Việt", "en": "Translate" }, "prompt": "bag", "options": ["túi", "tui", "tủi", "tôi"], "answer": 0, "note": "túi = bag. tui = I (South, casual), tủi = to feel hurt, tôi = I." }
+      ]
+    },
+    {
+      "type": "conversation",
+      "id": "clothes-talk",
+      "title": { "vi": "Đi trung tâm thương mại", "en": "At the mall" },
+      "partner": { "name": "Chị Ngọc", "place": "trung tâm thương mại", "initial": "N" },
+      "dialect": "north",
+      "turns": [
+        { "partner": { "vi": "Hôm nay em muốn mua gì?", "en": "What do you want to buy today?" }, "user": { "vi": "Em muốn mua một đôi giày và một cái áo phông.", "en": "I want to buy a pair of shoes and a T-shirt." } },
+        { "partner": { "vi": "Đôi giày này thế nào?", "en": "How about these shoes?" }, "user": { "vi": "Đẹp quá! Nhưng hơi đắt.", "en": "Really nice! But a bit expensive." } },
+        { "partner": { "vi": "Thế cái túi này thì sao?", "en": "What about this bag then?" }, "user": { "vi": "Em thích lắm. Cái túi này bằng da à?", "en": "I love it. Is this bag leather?" } },
+        { "partner": { "vi": "Ừ, da thật đấy. Em đội thử cái mũ này đi!", "en": "Yes, real leather. Try this hat on!" }, "user": { "vi": "Cái mũ này hợp với em không chị?", "en": "Does this hat suit me?" } }
+      ],
+      "roleplay": {
+        "persona": "Chị Ngọc, the learner's fashionable older cousin in Hà Nội, who loves shopping and gives honest opinions on what suits them.",
+        "setting": "Walking through a shopping mall in Hà Nội together.",
+        "goals": ["Say what clothes you want to buy", "Ask what something is made of", "Use the right verb for wearing it", "Ask if it suits you"],
+        "opening": "Hôm nay em muốn mua gì?"
+      }
+    },
+    {
+      "type": "spotError",
+      "id": "clothes-spot",
+      "items": [
+        { "words": ["Tôi", "đeo", "kinh"], "punct": ".", "index": 2, "correct": "kính", "wrongMeaning": "scripture", "literal": "“I wear scripture”", "en": "I wear glasses." },
+        { "words": ["Tôi", "cần", "mua", "một", "cái", "mù"], "punct": ".", "index": 5, "correct": "mũ", "wrongMeaning": "blind", "literal": "“I need to buy a blind”", "en": "I need to buy a hat." },
+        { "words": ["Cái", "tui", "này", "bằng", "da", "à"], "punct": "?", "index": 1, "correct": "túi", "wrongMeaning": "I, me (South)", "literal": "“Is this me made of leather?”", "en": "Is this bag leather?" },
+        { "words": ["Cái", "vảy", "này", "hợp", "với", "chị", "lắm"], "punct": ".", "index": 1, "correct": "váy", "wrongMeaning": "fish scale", "literal": "“This fish scale really suits you”", "en": "This dress really suits you." }
+      ]
+    },
+    {
+      "type": "buildSentence",
+      "id": "clothes-build",
+      "items": [
+        { "en": "I wear glasses.", "vi": "Tôi đeo kính.", "answer": ["Tôi", "đeo", "kính"], "distractors": ["kinh", "đèo"] },
+        { "en": "These shoes are so nice!", "vi": "Đôi giày này đẹp quá!", "answer": ["Đôi", "giày", "này", "đẹp", "quá"], "distractors": ["đồi", "qua"] }
+      ]
+    }
+  ]
+}

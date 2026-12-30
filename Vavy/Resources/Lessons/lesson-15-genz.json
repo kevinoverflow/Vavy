@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "id": "genz",
+  "order": 30,
+  "title": { "vi": "Thả thính & tiếng lóng", "en": "Flirting & Gen Z slang" },
+  "summary": "Chat, compliment, flirt a little, and sound like a local Gen Z.",
+  "icon": "heart.text.square",
+  "accent": "gold",
+  "requires": ["meetup"],
+  "glossary": {
+    "bạn": "you, friend", "bán": "to sell", "dễ thương": "cute", "dễ": "easy", "dế": "cricket (insect)",
+    "thương": "to love, to adore", "thường": "usual, ordinary", "quá": "so, very", "có": "to have", "cò": "stork",
+    "người yêu": "boyfriend, girlfriend, partner", "người": "person", "yêu": "to love", "yếu": "weak",
+    "chưa": "yet? (question); not yet", "chừa": "to leave aside; to quit (a habit)", "thả thính": "to flirt (lit. drop bait)",
+    "crush": "crush", "cho mình xin": "could I have", "xin": "to ask for", "xỉn": "drunk (South, slang)",
+    "Zalo": "Zalo (Vietnam's main messaging app)", "nhắn tin": "to text, to message", "u là trời": "OMG (from ôi trời)",
+    "xỉu": "to faint; I'm dead (too cute, too funny)", "đỉnh": "awesome, top-tier (lit. peak)",
+    "đỉnh của chóp": "the very best (lit. top of the peak)", "toang": "doomed, screwed", "cạn lời": "speechless",
+    "khum": "no, not (cute spelling of không)", "chill": "to chill, relaxed", "hóng": "to wait eagerly (for news, gossip)",
+    "hơi hơi": "kind of, a little", "Việt kiều": "overseas Vietnamese", "ghê": "really, so (South, casual)"
+  },
+  "activities": [
+    {
+      "type": "phrasebook",
+      "id": "genz-phrases",
+      "phrases": [
+        { "vi": "Bạn dễ thương quá!", "en": "You're so cute!", "words": [{ "vi": "bạn", "en": "you" }, { "vi": "dễ thương", "en": "cute" }, { "vi": "quá", "en": "so" }] },
+        { "vi": "Bạn có người yêu chưa?", "en": "Are you seeing anyone?", "words": [{ "vi": "bạn", "en": "you" }, { "vi": "có … chưa", "en": "have … yet?" }, { "vi": "người yêu", "en": "partner" }] },
+        { "vi": "Cho mình xin Zalo nhé?", "south": "Cho mình xin Zalo nha?", "en": "Can I get your Zalo?",
+          "words": [{ "vi": "cho mình xin", "en": "could I have" }, { "vi": "Zalo", "en": "Zalo (messaging app)" }, { "vi": "nhé", "en": "OK?" }],
+          "southWords": [{ "vi": "cho mình xin", "en": "could I have" }, { "vi": "Zalo", "en": "Zalo (messaging app)" }, { "vi": "nha", "en": "OK?" }] },
+        { "vi": "Đi cà phê với mình không?", "en": "Want to grab a coffee with me?", "words": [{ "vi": "đi cà phê", "en": "go for coffee" }, { "vi": "với", "en": "with" }, { "vi": "mình", "en": "me" }, { "vi": "không", "en": "question particle" }] },
+        { "vi": "Nói chuyện với bạn vui thật.", "south": "Nói chuyện với bạn vui ghê.", "en": "Talking with you is really fun.",
+          "words": [{ "vi": "nói chuyện", "en": "talk" }, { "vi": "với", "en": "with" }, { "vi": "bạn", "en": "you" }, { "vi": "vui", "en": "fun" }, { "vi": "thật", "en": "really" }],
+          "southWords": [{ "vi": "nói chuyện", "en": "talk" }, { "vi": "với", "en": "with" }, { "vi": "bạn", "en": "you" }, { "vi": "vui", "en": "fun" }, { "vi": "ghê", "en": "so (casual)" }] },
+        { "vi": "Tối nay mình nhắn tin cho bạn nhé.", "south": "Tối nay mình nhắn tin cho bạn nha.", "en": "I'll text you tonight.",
+          "words": [{ "vi": "tối nay", "en": "tonight" }, { "vi": "mình", "en": "I" }, { "vi": "nhắn tin", "en": "text" }, { "vi": "cho bạn", "en": "you (to you)" }, { "vi": "nhé", "en": "OK?" }],
+          "southWords": [{ "vi": "tối nay", "en": "tonight" }, { "vi": "mình", "en": "I" }, { "vi": "nhắn tin", "en": "text" }, { "vi": "cho bạn", "en": "you (to you)" }, { "vi": "nha", "en": "OK?" }] },
+        { "vi": "Đang thả thính à?", "en": "Are you flirting with me?", "words": [{ "vi": "đang", "en": "(right now)" }, { "vi": "thả thính", "en": "flirt (lit. drop bait)" }, { "vi": "à", "en": "(checking question)" }] },
+        { "vi": "U là trời!", "en": "Oh my god!", "words": [{ "vi": "u là trời", "en": "OMG (playful form of ôi trời)" }] },
+        { "vi": "Xỉu luôn!", "en": "I'm dead! (too cute / too funny)", "words": [{ "vi": "xỉu", "en": "faint" }, { "vi": "luôn", "en": "totally" }] },
+        { "vi": "Đỉnh của chóp!", "en": "Absolutely top-tier!", "words": [{ "vi": "đỉnh", "en": "peak" }, { "vi": "của", "en": "of" }, { "vi": "chóp", "en": "tip, top" }] },
+        { "vi": "Toang rồi!", "en": "We're doomed!", "words": [{ "vi": "toang", "en": "broken open, doomed" }, { "vi": "rồi", "en": "already" }] },
+        { "vi": "Cạn lời.", "en": "I'm speechless.", "words": [{ "vi": "cạn", "en": "run dry" }, { "vi": "lời", "en": "words" }] },
+        { "vi": "Khum biết nữa.", "en": "Dunno. (cute)", "words": [{ "vi": "khum", "en": "not (cute spelling of không)" }, { "vi": "biết", "en": "know" }, { "vi": "nữa", "en": "(softener)" }] },
+        { "vi": "Chill thôi.", "en": "Just chill.", "words": [{ "vi": "chill", "en": "chill" }, { "vi": "thôi", "en": "just" }] }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "genz-vocab",
+      "title": { "vi": "Bộ thẻ: Tiếng lóng", "en": "Deck: Slang" },
+      "cards": [
+        { "vi": "dễ thương", "en": "cute", "example": "Con mèo này dễ thương quá!", "exampleEn": "This cat is so cute!" },
+        { "vi": "người yêu", "en": "boyfriend, girlfriend, partner", "example": "Người yêu mình ở Đà Lạt.", "exampleEn": "My partner is in Đà Lạt." },
+        { "vi": "thả thính", "en": "to flirt (lit. drop bait)", "example": "Anh ấy thả thính cả ngày.", "exampleEn": "He flirts all day long." },
+        { "vi": "nhắn tin", "en": "to text, to message", "example": "Nhắn tin cho mình nhé.", "exampleEn": "Text me, OK?" },
+        { "vi": "đỉnh", "en": "awesome, top-tier", "example": "Bài hát này đỉnh thật.", "exampleEn": "This song is seriously awesome." },
+        { "vi": "xỉu", "en": "I'm dead (too cute, too funny)", "example": "Xỉu với bạn luôn!", "exampleEn": "You're killing me!" },
+        { "vi": "toang", "en": "doomed, screwed", "example": "Quên ví rồi, toang!", "exampleEn": "Forgot my wallet. I'm screwed!" },
+        { "vi": "cạn lời", "en": "speechless", "example": "Mình cạn lời với bạn luôn.", "exampleEn": "You leave me speechless." },
+        { "vi": "hóng", "en": "to wait eagerly (for news, gossip)", "example": "Mình đang hóng phim mới.", "exampleEn": "I can't wait for the new film." }
+      ]
+    },
+    {
+      "type": "quiz",
+      "id": "genz-quiz",
+      "questions": [
+        { "ask": { "vi": "Chọn nghĩa đúng", "en": "Pick the meaning" }, "prompt": "thả thính", "audio": "thả thính", "options": ["To flirt", "To go fishing", "To gossip", "To ghost someone"], "answer": 0, "note": "thả thính = to drop bait (the roasted rice used to lure fish). Falling for it is dính thính, “getting hooked”." },
+        { "ask": { "vi": "Chọn nghĩa đúng", "en": "Pick the meaning" }, "prompt": "Toang rồi!", "audio": "Toang rồi!", "options": ["We're doomed!", "We made it!", "Let's go!", "So delicious!"], "answer": 0, "note": "toang = burst wide open. Online it became slang for “it's over / we're screwed”. Thôi xong = same idea." },
+        { "ask": { "vi": "Chọn nghĩa đúng", "en": "Pick the meaning" }, "prompt": "Bạn có người yêu chưa?", "audio": "Bạn có người yêu chưa?", "options": ["Are you seeing anyone?", "Do you love me?", "Who is your friend?", "Are you married?"], "answer": 0, "note": "người yêu = partner (lit. person to love). có … chưa? = have … yet? A very common, quite direct question in Vietnam." },
+        { "ask": { "vi": "Chọn nghĩa đúng", "en": "Texting: pick the meaning" }, "prompt": "ko", "options": ["không (no, not)", "có (yes)", "OK", "con (child)"], "answer": 0, "note": "In texts: ko / k = không, đc = được, j = gì, ny = người yêu, mn = mọi người (everyone)." },
+        { "ask": { "vi": "Chọn nghĩa đúng", "en": "Texting: pick the meaning" }, "prompt": "Ib mình nhé!", "options": ["DM me!", "Call me!", "Follow me!", "Wait for me!"], "answer": 0, "note": "ib = inbox, used as a verb: send me a private message." },
+        { "ask": { "vi": "Chọn nghĩa đúng", "en": "Pick the meaning" }, "prompt": "Xỉu luôn!", "audio": "Xỉu luôn!", "options": ["I'm dead! (too cute or funny)", "I'm exhausted.", "I'm drunk.", "I'm leaving."], "answer": 0, "note": "xỉu = to faint. Gen Z also says xỉu ngang (“fainted sideways”) for extra drama." },
+        { "ask": { "vi": "Chọn đáp án đúng", "en": "Pick the answer" }, "prompt": "Someone a bit older switches from calling you “bạn” to “em”. What does it usually signal?", "options": ["They're getting closer, maybe flirting", "They're angry with you", "They think you're rude", "They want to stop talking"], "answer": 0, "note": "In couples the older one (often the guy) is anh and the younger is em. Moving to anh/em can feel warmer and flirtier. Gen Z friends also use cậu/tớ or tui/bà." }
+      ]
+    },
+    {
+      "type": "conversation",
+      "id": "genz-talk",
+      "title": { "vi": "Làm quen ở quán cà phê", "en": "Getting to know someone" },
+      "partner": { "name": "Vy", "place": "quán cà phê", "initial": "V" },
+      "dialect": "south",
+      "turns": [
+        { "partner": { "vi": "Ủa, bạn là Việt kiều hả? Nói tiếng Việt giỏi ghê!", "en": "Oh, are you overseas Vietnamese? Your Vietnamese is so good!" }, "user": { "vi": "Cảm ơn bạn, mình đang học thôi.", "en": "Thanks, I'm still learning." } },
+        { "partner": { "vi": "Bạn qua đây chơi bao lâu?", "en": "How long are you here for?" }, "user": { "vi": "Mình ở đây ba tuần. Bạn dễ thương quá!", "en": "Three weeks. You're so cute!" } },
+        { "partner": { "vi": "U là trời, đang thả thính hả?", "en": "OMG, are you flirting?" }, "user": { "vi": "Hơi hơi. Cho mình xin số điện thoại nha?", "en": "Kind of. Can I get your number?" }, "hint": "hơi hơi = kind of, a little. A playful way to admit it." },
+        { "partner": { "vi": "Nè, số mình đây. Nhắn Zalo cho mình nha!", "en": "Here's my number. Message me on Zalo!" }, "user": { "vi": "Tối nay mình nhắn tin cho bạn nha.", "en": "I'll text you tonight." } }
+      ],
+      "roleplay": {
+        "persona": "Vy, a witty Gen Z Saigonese in her early twenties who teases a lot and mixes in slang (u là trời, xỉu, đỉnh, khum, chill) and the odd English word. Friendly and playful, but keep it respectful and light.",
+        "setting": "Sitting next to each other at a busy café in Saigon, striking up a conversation.",
+        "goals": ["Start a conversation and introduce yourself", "Give a compliment", "Understand and react to slang", "Ask for her Zalo or number", "Suggest meeting again"],
+        "opening": "Ủa, bạn là Việt kiều hả? Nói tiếng Việt giỏi ghê!"
+      }
+    },
+    {
+      "type": "spotError",
+      "id": "genz-spot",
+      "items": [
+        { "words": ["Bạn", "dễ", "thường", "quá"], "punct": "!", "index": 2, "correct": "thương", "wrongMeaning": "usual, ordinary", "literal": "“You're so easily ordinary!”", "en": "You're so cute!" },
+        { "words": ["Bạn", "có", "người", "yếu", "chưa"], "punct": "?", "index": 3, "correct": "yêu", "wrongMeaning": "weak", "literal": "“Do you have a weakling yet?”", "en": "Are you seeing anyone?" },
+        { "words": ["Cho", "mình", "xỉn", "Zalo", "nha"], "punct": "?", "index": 2, "correct": "xin", "wrongMeaning": "drunk (slang)", "literal": "“Let me get drunk Zalo?”", "en": "Can I get your Zalo?" }
+      ]
+    },
+    {
+      "type": "buildSentence",
+      "id": "genz-build",
+      "items": [
+        { "en": "You're so cute!", "vi": "Bạn dễ thương quá!", "answer": ["Bạn", "dễ", "thương", "quá"], "distractors": ["thường", "dế", "bán"] },
+        { "en": "Are you seeing anyone?", "vi": "Bạn có người yêu chưa?", "answer": ["Bạn", "có", "người", "yêu", "chưa"], "distractors": ["yếu", "chừa", "cò"] }
+      ]
+    }
+  ]
+}

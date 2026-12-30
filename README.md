@@ -1,68 +1,69 @@
-# Vavy
+# Vavy · Học tiếng Việt
 
-A strict, native iOS pronunciation tutor for Vietnamese. Not a flashcard app, not a speech-to-text demo — it shows you a word, listens to your attempt, and tells you exactly what was wrong: tone, vowel, initial or final consonant, or audio quality. No pass unless the pronunciation was actually strict enough.
+An iOS app for learning Vietnamese with a focus on the six tones, built in SwiftUI from the
+"Vietnamese Learning App" Claude Design canvas.
 
+## Run
+
+Open `Vavy.xcodeproj` in Xcode 26 or later and run the **Vavy** scheme (iOS 26+). Tests:
+
+```bash
+xcodebuild -project Vavy.xcodeproj -scheme Vavy -destination 'platform=iOS Simulator,name=iPhone 17' test
 ```
-mã
-ngã tone · Northern / Hanoi
 
-[ Listen ]  [ Record ]
+In Debug builds, launch with `-VavyUnlockAll` to open every unit.
 
-→ Not passed. Recognized correctly, but the tone
-  was not strict enough.
-```
+## What's inside
 
-## What makes this different
-
-- **Strict, not encouraging.** A high-level score alone is never the verdict — every result names the specific problem (tone, vowel, consonant, completeness, audio quality) and gives a corrective drill.
-- **Two independent signals agree before you pass.** [Azure Pronunciation Assessment](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-pronunciation-assessment) runs server-side; a rule-based DSP pitch analyzer runs **on-device**, right after you stop recording, and both have to line up on tone before the app calls it a pass.
-- **You watch your own pitch while you speak.** Not a static waveform after the fact — a live, scrolling contour that tracks your voice in real time.
-
-## Live pitch trace
-
-`AVAudioEngine` taps the microphone buffer directly, runs a YIN-style pitch estimate per 40&nbsp;ms frame (5&nbsp;ms hop) while you're still talking, and plots it — speaker-normalized to semitones so it's shape, not absolute pitch, that matters.
-
-<img src="docs/images/live-pitch-mockup.svg" alt="Live pitch trace during recording" width="360">
-
-## Expected vs. actual, after you stop
-
-Once the recording ends, the same pitch data is quintile-summarized into a 5-point contour and compared against the tone's expected shape. Gaps are drawn as gaps, not zeros — a glottal break mid-syllable is a real feature of ngã and nặng, not missing data.
-
-<img src="docs/images/tone-analysis-mockup.svg" alt="Expected vs actual tone contour chart" width="360">
-
-## Per-item progress
-
-Every graded attempt (pass or not-passed — audio-quality retries don't count) is kept locally per lesson item, so you can see where you actually stand across the full tone set instead of just your last attempt.
-
-<img src="docs/images/progress-mockup.svg" alt="Per-item pass/fail progress list" width="360">
+| Screen | From the design | Notes |
+|---|---|---|
+| Home (Học) | ✓ | Daily XP goal, streak, learning path from lesson JSON, practice tiles, word of the day |
+| Tone explorer (Thanh điệu) | ✓ | Explore, listen, or try the speaking trainer and personalized tone contrasts |
+| Lesson quiz | ✓ | Multiple choice with notes; "Hỏi AI" explains why |
+| Phrasebook (Mẫu câu) | ✓ | Bắc/Nam dialect switch, word-by-word glosses, tap a word to look it up |
+| Conversation (Hội thoại) | ✓ | Say each line; every syllable's tone is checked; expected vs. your pitch contour |
+| Vocabulary (Từ vựng) | ✓ | Speak-to-pass flashcards with spaced repetition and tone filters |
+| Spot the wrong tone (Tìm lỗi) | ✓ | |
+| Build the sentence (Xếp câu) | ✓ | Tone-twin distractors and hints |
+| Lesson overview | new | All activities in a unit with best scores |
+| AI free conversation | new | Role-play any scene with the configured LLM, with corrections and hints |
+| Word lookup | new | Lesson glossary, iOS dictionary, Apple Translate and AI explanation |
+| Settings, AI, Lesson library | new | Provider setup, import/generate/share lesson packs |
 
 ## Architecture
 
-```
-Vavy/
-  App/                    App entry point
-  Features/
-    Lesson/                Prompt display, lesson flow, per-item progress
-    Recording/              Recording UI, live pitch view
-    Evaluation/              Pass/fail feedback, contour chart
-  Core/
-    Audio/                  AVAudioEngine recording, YIN pitch estimator,
-                             on-device tone classifier, audio quality checks
-    Networking/             Multipart upload to the backend
-    Models/                 Training items, assessment results
-    Data/                   Starter lesson content, local progress history
-    Debug/                  Debug-only request/response log (DEBUG builds)
-```
+- **Lessons are data.** `LessonPack` (Codable) mirrors the JSON in `Vavy/Resources/Lessons`. See
+  [LESSON_FORMAT.md](LESSON_FORMAT.md). `ContentStore` merges bundled and imported packs and validates them.
+- **Vietnamese speech.** [VieNeu-TTS v3 Turbo](scripts/speech/README.md) runs on the device.
+  Settings › Speech follows the dialect by default, with Đoan Trang for Bắc and Mỹ Duyên for Nam.
+  Bundled lessons use instant clips. Imported lessons and new conversation replies use the
+  included model without a download or speech server. For offline AI replies, choose Apple
+  Intelligence on a device with Vietnamese support. External AI providers still require a connection.
+- **Pronunciation.** Graded attempts use Apple Vietnamese recognition without answer hints. The transcript
+  determines progress. The app adds pitch and timing coaching, replay, and an experimental Core ML match for
+  isolated tones. See [Pronunciation](PRONUNCIATION.md) for recording credits, model training and limitations.
+- **LLM adapters.** `LLMClient` has two implementations: `FoundationModelsClient` (Apple Intelligence, on-device) and
+  `OpenAICompatibleClient` (any `/chat/completions` server: OpenAI, OpenRouter, Groq, Mistral, Ollama, LM Studio…).
+  Choose and configure them in Settings › AI; the API key is stored in the Keychain. Prompts live in `TutorPrompts`.
+- **Dictionary.** `UIReferenceLibraryViewController` (the system "Look Up" dictionary; it offers to download a
+  Vietnamese dictionary), Apple's Translation sheet, the lesson glossaries, and the AI tutor.
+- **Progress.** SwiftData models for completed activities, XP events (daily goal and streak), flashcard scheduling
+  (SM-2 style) and tone slips.
 
-The iOS app never talks to Azure directly and holds no Azure credentials — it uploads a recording plus its own on-device tone analysis to a Node.js backend, which owns Azure evaluation and the final pass/fail decision. On-device analysis can **rescue** a pass when Azure's transcription mangles a tone diacritic it clearly heard correctly; it never single-handedly fails an attempt Azure corroborated, because hỏi and ngã are phonetically merged for many speakers and no on-device heuristic fixes that. See `CLAUDE.md` and `PROJECT_SUMMARY.md` for the full decision rule and rationale.
+## Feedback
 
-## Running it
+Shake the device on any screen (simulator: Device › Shake, ⌃⌘Z) or use Settings › Send feedback now. The app
+captures the screen, lets you draw on it and pick a category, and saves a bundle to `Documents/Feedback/<date>-<category>/`:
+`screenshot.png`, `annotated.png`, `feedback.json` and a `feedback.md` with your note plus screen context
+(tab, open activity, device, appearance, text size). Shaking can be turned off in Settings.
 
-1. Open `Vavy.xcodeproj` in Xcode and run the `Vavy` scheme.
-2. By default the app talks to the deployed backend at `https://vavy-backend.vercel.app`. To use a local backend instead (see the `vavy-backend` repo), enter its URL in the in-app backend field of a `DEBUG` build — bare tunnel hosts like `abc123.ngrok-free.app` are normalized automatically.
-3. `localhost` reaches your Mac from the simulator; a physical iPhone needs your Mac's LAN IP or a tunnel URL instead.
-4. Tap the mic, say the prompt, tap stop. The app checks audio quality and runs on-device tone analysis locally before uploading anything.
+- Simulator: `scripts/pull-feedback.sh` copies it into `./feedback/` (gitignored), where Claude can read it.
+- iPhone: Files › On My iPhone › Vavy › Feedback, Finder file sharing, or the Share button after saving.
 
-## Status
+## Notes
 
-Static UI, recording, backend upload, real Azure-backed evaluation, live pitch trace, contour comparison, and per-item progress are all in. Not yet built: Anki/CSV import (intentionally deferred — see `CLAUDE.md`), authentication, and anything beyond the hardcoded starter lesson set.
+- Speech recognition and Apple Intelligence need a real device for full behavior; the simulator has no speech input,
+  and Foundation Models may fail there with a `SensitiveContentAnalysisML` error.
+- Plain-http LLM servers are allowed only on the local network (`NSAllowsLocalNetworking`). On a device, use your
+  computer's address instead of `localhost`.
+- Typeface: Be Vietnam Pro (SIL Open Font License 1.1), bundled in `Vavy/Resources/Fonts`.

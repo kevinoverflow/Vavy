@@ -1,0 +1,25 @@
+Training 1583 clips, 50 speaker groups, 32 errors
+Five folds, false rejection budget 14%
+h4 0.001 global caught 22, rejected 217/1551, alternatives caught 6680/7755
+h4 0.001 per-tone caught 19, rejected 213/1551, alternatives caught 6411/7755
+h4 0.01 global caught 21, rejected 217/1551, alternatives caught 6734/7755
+h4 0.01 per-tone caught 22, rejected 213/1551, alternatives caught 6392/7755
+h8 0.001 global caught 26, rejected 217/1551, alternatives caught 6787/7755
+h8 0.001 per-tone caught 24, rejected 213/1551, alternatives caught 6392/7755
+h8 0.01 global caught 26, rejected 217/1551, alternatives caught 6924/7755
+h8 0.01 per-tone caught 24, rejected 213/1551, alternatives caught 6423/7755
+h11 0.001 global caught 21, rejected 217/1551, alternatives caught 6310/7755
+h11 0.001 per-tone caught 19, rejected 213/1551, alternatives caught 5569/7755
+h11 0.01 global caught 25, rejected 217/1551, alternatives caught 6541/7755
+h11 0.01 per-tone caught 22, rejected 213/1551, alternatives caught 5811/7755
+h4+h8+h11 0.001 global caught 25, rejected 217/1551, alternatives caught 7023/7755
+h4+h8+h11 0.001 per-tone caught 25, rejected 213/1551, alternatives caught 6677/7755
+h4+h8+h11 0.01 global caught 26, rejected 217/1551, alternatives caught 6940/7755
+h4+h8+h11 0.01 per-tone caught 25, rejected 213/1551, alternatives caught 6515/7755
+h4+h8+h11+vowel 0.001 global caught 25, rejected 217/1551, alternatives caught 7039/7755
+h4+h8+h11+vowel 0.001 per-tone caught 25, rejected 213/1551, alternatives caught 6691/7755
+h4+h8+h11+vowel 0.01 global caught 26, rejected 217/1551, alternatives caught 6946/7755
+h4+h8+h11+vowel 0.01 per-tone caught 25, rejected 213/1551, alternatives caught 6533/7755
+Pitch OOF caught 26/32, rejected 318/1551, balanced accuracy 80.37%
+Combined OOF caught 27/32, rejected 286/1551, balanced accuracy 82.97%
+Selected {"combination": {"low": 0.025, "floor": 0.2, "pitch": 0.44, "high": 0.8218394521504635}, "layers": ["h4", "h8", "h11", "vowel"], "C": 0.01, "revision": "69e9000591623e5a4fc2f502407860bcdc0de0b2", "tones": ["ngang", "huyền", "hỏi", "ngã", "sắc", "nặng"], "budget": 0.14, "perTone": false, "thresholds": [0.15241056119865454, 0.15241056119865454, 0.15241056119865454, 0.15241056119865454, 0.15241056119865454, 0.15241056119865454]}

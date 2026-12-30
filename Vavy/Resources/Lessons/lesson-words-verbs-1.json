@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "words-verbs-1",
+  "order": 9,
+  "title": {"vi": "Từ vựng: Hành động 1", "en": "Words: Everyday actions 1"},
+  "summary": "The verbs you use all day.",
+  "icon": "figure.walk",
+  "accent": "gold",
+  "requires": ["directions"],
+  "glossary": {
+    "cầm": "to hold", "sử dụng": "to use", "ăn": "to eat", "gọi": "to call; to order (food)",
+    "đến": "to come, to arrive", "mở": "to open", "tiếp tục": "to continue", "cho tôi xem": "let me see, show me",
+    "thay đổi": "to change", "mua": "to buy", "thức dậy": "wake up", "chọn": "to choose, pick",
+    "ngồi": "to sit", "tiến lên": "to move forward", "hát": "to sing", "đi ra": "to go out",
+    "nhìn thấy": "to see", "đưa ra": "to put forward, to come up with", "quay lại": "to come back, to return", "theo": "to follow",
+    "chuyển": "to switch, to change; to move", "đi bộ": "to walk", "nghe thấy": "to hear", "nghỉ": "to rest; to take time off",
+    "không thể": "cannot", "muốn có": "to want to have", "đưa vào": "to bring in, to put in", "giúp đỡ": "to help",
+    "biến mất": "to disappear", "rời xa": "to move away from, to leave", "chạy": "to run", "dậy": "to get up",
+    "rơi": "to fall, to drop", "tìm": "to look for", "tìm được": "to find", "cần": "to need",
+    "treo": "to hang", "xem": "to watch", "trả lại": "to give back, to return", "xuất hiện": "to appear"
+  },
+  "activities": [
+    {
+      "type": "vocab",
+      "id": "words-verbs-1-deck-1",
+      "title": {"vi": "Bộ thẻ 1", "en": "Deck 1 of 4"},
+      "cards": [
+        {"vi": "cầm", "en": "to hold", "example": "Cầm cái này.", "exampleEn": "Hold this."},
+        {"vi": "sử dụng", "en": "to use", "example": "Tôi sử dụng máy tính hàng ngày.", "exampleEn": "I use a computer every day."},
+        {"vi": "ăn", "en": "to eat", "example": "Hôm qua tôi đã ăn cà ri Thái.", "exampleEn": "I ate Thai curry yesterday."},
+        {"vi": "gọi", "en": "to call; to order (food)", "example": "Gọi cho tôi ngày mai nhé.", "exampleEn": "Call me tomorrow, OK?"},
+        {"vi": "đến", "en": "to come, to arrive", "example": "Bạn sẽ đến khi nào?", "exampleEn": "When will you come?"},
+        {"vi": "mở", "en": "to open", "example": "Mở cửa ra.", "exampleEn": "Open the door."},
+        {"vi": "tiếp tục", "en": "to continue", "example": "Hãy tiếp tục công việc của bạn.", "exampleEn": "Please carry on with your work."},
+        {"vi": "cho tôi xem", "en": "let me see, show me", "example": "Cho tôi xem máy ảnh đó.", "exampleEn": "Please show me that camera."},
+        {"vi": "thay đổi", "en": "to change", "example": "Thay đổi thời gian hẹn.", "exampleEn": "Let's change the meeting time."},
+        {"vi": "mua", "en": "to buy", "example": "Hôm qua, tôi đã mua CD.", "exampleEn": "Yesterday I bought a CD."}
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "words-verbs-1-deck-2",
+      "title": {"vi": "Bộ thẻ 2", "en": "Deck 2 of 4"},
+      "cards": [
+        {"vi": "thức dậy", "en": "wake up", "example": "Bạn thức dậy mấy giờ?", "exampleEn": "When do you wake up?"},
+        {"vi": "chọn", "en": "to choose, pick", "example": "Chọn quà là một việc rất thú vị.", "exampleEn": "Picking presents is really fun."},
+        {"vi": "ngồi", "en": "to sit", "example": "Ngồi xuống đây.", "exampleEn": "Sit down here."},
+        {"vi": "tiến lên", "en": "to move forward", "example": "Hãy tiến lên phía trước.", "exampleEn": "Please move forward."},
+        {"vi": "hát", "en": "to sing", "example": "Mình đi hát karaoke nhé.", "exampleEn": "Let's go sing karaoke."},
+        {"vi": "đi ra", "en": "to go out", "example": "Sáng nay tôi đi ra khỏi nhà.", "exampleEn": "I left the house in the morning."},
+        {"vi": "nhìn thấy", "en": "to see", "example": "Từ đây có thể nhìn thấy núi rất rõ.", "exampleEn": "From here you can see the mountain very clearly."},
+        {"vi": "đưa ra", "en": "to put forward, to come up with", "example": "Anh ấy đưa ra một ý kiến hay.", "exampleEn": "He came up with a good suggestion."},
+        {"vi": "quay lại", "en": "to come back, to return", "example": "Bây giờ tôi sẽ quay lại công ty.", "exampleEn": "I'll head back to the office now."},
+        {"vi": "theo", "en": "to follow", "example": "Theo tôi nhé.", "exampleEn": "Follow me, OK?"}
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "words-verbs-1-deck-3",
+      "title": {"vi": "Bộ thẻ 3", "en": "Deck 3 of 4"},
+      "cards": [
+        {"vi": "chuyển", "en": "to switch, to change; to move", "example": "Đèn tín hiệu đã chuyển sang màu xanh.", "exampleEn": "The traffic light turned green."},
+        {"vi": "đi bộ", "en": "to walk", "example": "Hãy đi bộ đến ga.", "exampleEn": "Let's walk to the station."},
+        {"vi": "nghe thấy", "en": "to hear", "example": "Tôi nghe thấy tiếng tivi từ phòng bên cạnh.", "exampleEn": "I can hear the tv from room next door."},
+        {"vi": "nghỉ", "en": "to rest; to take time off", "example": "Hôm nay là ngày cuối cùng của kỳ nghỉ hè.", "exampleEn": "Today is the last day of summer rest (vacation)."},
+        {"vi": "không thể", "en": "cannot", "example": "Hôm nay tôi không thể đi.", "exampleEn": "I can't go today."},
+        {"vi": "muốn có", "en": "to want to have", "example": "Tôi muốn có một con mèo.", "exampleEn": "I'd like to have a cat."},
+        {"vi": "đưa vào", "en": "to bring in, to put in", "example": "Anh ấy đưa xe vào nhà.", "exampleEn": "He brings the bike inside."},
+        {"vi": "giúp đỡ", "en": "to help", "example": "Cô ấy đã giúp đỡ con chó bị bệnh.", "exampleEn": "She helped a sick dog."},
+        {"vi": "biến mất", "en": "to disappear", "example": "Con mèo đột nhiên biến mất.", "exampleEn": "The cat suddenly disappeared."},
+        {"vi": "rời xa", "en": "to move away from, to leave", "example": "Tôi đã rời xa gia đình bốn năm rồi.", "exampleEn": "I've been away from my family for four years."}
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "words-verbs-1-deck-4",
+      "title": {"vi": "Bộ thẻ 4", "en": "Deck 4 of 4"},
+      "cards": [
+        {"vi": "chạy", "en": "to run", "example": "Anh ấy chạy 3 km mỗi ngày.", "exampleEn": "He runs 3 km every day."},
+        {"vi": "dậy", "en": "to get up", "example": "Tôi dậy lúc 6 giờ sáng.", "exampleEn": "I get up at 6 a.m."},
+        {"vi": "rơi", "en": "to fall, to drop", "example": "Cái áo rơi xuống đất.", "exampleEn": "The jacket fell on the floor."},
+        {"vi": "tìm", "en": "to look for", "example": "Tôi đang tìm một chiếc áo len màu hồng.", "exampleEn": "I'm looking for a pink sweater."},
+        {"vi": "tìm được", "en": "to find", "example": "Tôi đã tìm được công việc mới.", "exampleEn": "I found a new job."},
+        {"vi": "cần", "en": "to need", "example": "Anh cần một bạn gái.", "exampleEn": "I need a girlfriend."},
+        {"vi": "treo", "en": "to hang", "example": "Có một chiếc lịch đẹp treo trên tường nhỉ.", "exampleEn": "There's a nice calendar hanging on the wall."},
+        {"vi": "xem", "en": "to watch", "example": "Muốn xem Netflix không?", "exampleEn": "Want to watch Netflix?"},
+        {"vi": "trả lại", "en": "to give back, to return", "example": "Tôi đã trả sách lại cho thư viện.", "exampleEn": "I returned the book to the library."},
+        {"vi": "xuất hiện", "en": "to appear", "example": "Mặt trời xuất hiện giữa những đám mây.", "exampleEn": "Sun popped out between clouds."}
+      ]
+    },
+    {
+      "type": "quiz",
+      "id": "words-verbs-1-quiz",
+      "title": {"vi": "Kiểm tra nhanh", "en": "Quick check"},
+      "questions": [
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "tiến lên", "audio": "tiến lên", "options": ["to use", "to get up", "to move forward", "to help"], "answer": 2, "note": "tiến lên = to move forward. Hãy tiến lên phía trước. = Please move forward."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "nghe thấy", "audio": "nghe thấy", "options": ["to go out", "to hang", "to hear", "to call; to order (food)"], "answer": 2, "note": "nghe thấy = to hear. Tôi nghe thấy tiếng tivi từ phòng bên cạnh. = I can hear the tv from room next door."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "rơi", "audio": "rơi", "options": ["to walk", "to want to have", "to fall, to drop", "to come back, to return"], "answer": 2, "note": "rơi = to fall, to drop. Cái áo rơi xuống đất. = The jacket fell on the floor."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "cầm", "audio": "cầm", "options": ["to follow", "to put forward, to come up with", "to hold", "to move forward"], "answer": 2, "note": "cầm = to hold. Cầm cái này. = Hold this."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "dậy", "audio": "dậy", "options": ["to give back, to return", "to find", "to need", "to get up"], "answer": 3, "note": "dậy = to get up. Tôi dậy lúc 6 giờ sáng. = I get up at 6 a.m."},
+        {"ask": {"vi": "Dịch sang tiếng Việt", "en": "Translate"}, "prompt": "let me see, show me", "options": ["cho tôi xem", "rời xa", "không thể", "treo"], "answer": 0, "note": "cho tôi xem = let me see, show me. Cho tôi xem máy ảnh đó. = Please show me that camera."},
+        {"ask": {"vi": "Dịch sang tiếng Việt", "en": "Translate"}, "prompt": "to sit", "options": ["rơi", "xuất hiện", "ngồi", "đưa ra"], "answer": 2, "note": "ngồi = to sit. Ngồi xuống đây. = Sit down here."},
+        {"ask": {"vi": "Dịch sang tiếng Việt", "en": "Translate"}, "prompt": "to appear", "options": ["xuất hiện", "treo", "rơi", "ngồi"], "answer": 0, "note": "xuất hiện = to appear. Mặt trời xuất hiện giữa những đám mây. = Sun popped out between clouds."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "words-describe-1",
+  "order": 17,
+  "title": {"vi": "Từ vựng: Miêu tả 1", "en": "Words: Describing things 1"},
+  "summary": "Size, quality, position and direction.",
+  "icon": "ruler",
+  "accent": "gold",
+  "requires": ["cafe"],
+  "glossary": {
+    "tốt": "good", "xấu": "bad; ugly", "nhiều": "many, a lot", "nặng": "heavy",
+    "kỳ": "weird (South: kỳ quá!)", "nhỏ": "small", "dễ": "easy", "sai": "wrong",
+    "miễn phí": "free (of charge)", "bên trên": "above, on top", "mạnh mẽ": "strong (person, character)", "nhanh": "fast",
+    "cần thiết": "necessary", "ngoài": "outside; besides", "nơi khác": "somewhere else", "giống nhau": "alike, the same",
+    "bình thường": "normal, ordinary", "giữa": "middle; between", "đặc biệt": "special", "bên phải": "on the right",
+    "bên trái": "on the left", "còn lại": "remaining, left over", "dài": "long", "hết": "all gone; to run out",
+    "lạ": "strange, unfamiliar", "khó": "difficult", "ở dưới": "under, below", "an toàn": "safe; safely",
+    "phía sau": "behind, at the back", "nhẹ": "light (weight)", "cũ": "old (things); ex-"
+  },
+  "activities": [
+    {
+      "type": "vocab",
+      "id": "words-describe-1-deck-1",
+      "title": {"vi": "Bộ thẻ 1", "en": "Deck 1 of 3"},
+      "cards": [
+        {"vi": "tốt", "en": "good", "example": "Em là một người tốt.", "exampleEn": "You're a good person."},
+        {"vi": "xấu", "en": "bad; ugly", "example": "Người đó là người xấu.", "exampleEn": "That person is a bad person."},
+        {"vi": "nhiều", "en": "many, a lot", "example": "Tôi có rất nhiều bạn bè.", "exampleEn": "I have a lot of friends."},
+        {"vi": "nặng", "en": "heavy", "example": "Hành lý này nặng quá.", "exampleEn": "This package is heavy."},
+        {"vi": "kỳ", "en": "weird (South: kỳ quá!)", "example": "Anh ấy kỳ quá.", "exampleEn": "He's so weird."},
+        {"vi": "nhỏ", "en": "small", "example": "Máy ảnh của tôi nhỏ.", "exampleEn": "My camera is small."},
+        {"vi": "dễ", "en": "easy", "example": "Bài kiểm tra này rất dễ.", "exampleEn": "This test is really easy."},
+        {"vi": "sai", "en": "wrong", "example": "Câu trả lời sai.", "exampleEn": "The answer is wrong."},
+        {"vi": "miễn phí", "en": "free (of charge)", "example": "Cái này miễn phí.", "exampleEn": "This is for free."},
+        {"vi": "bên trên", "en": "above, on top", "example": "Cuốn sách ở bên trên bàn.", "exampleEn": "The book is on the table."},
+        {"vi": "mạnh mẽ", "en": "strong (person, character)", "example": "Cô ấy là một người phụ nữ mạnh mẽ.", "exampleEn": "She's a strong woman."}
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "words-describe-1-deck-2",
+      "title": {"vi": "Bộ thẻ 2", "en": "Deck 2 of 3"},
+      "cards": [
+        {"vi": "nhanh", "en": "fast", "example": "Từ Berlin đến Munich mất ba tiếng rưỡi. – Nhanh quá!", "exampleEn": "Berlin to Munich takes three and a half hours. – That's fast!"},
+        {"vi": "cần thiết", "en": "necessary", "example": "Đây là cuốn sách cần thiết cho bài học.", "exampleEn": "This book is necessary for our studies."},
+        {"vi": "ngoài", "en": "outside; besides", "example": "Ngoài trời nóng lắm.", "exampleEn": "It's hot outside."},
+        {"vi": "nơi khác", "en": "somewhere else", "example": "Mình gặp nhau ở nơi khác nhé.", "exampleEn": "Let's meet somewhere else."},
+        {"vi": "giống nhau", "en": "alike, the same", "example": "Hai chị em giống nhau quá.", "exampleEn": "The two sisters look so alike."},
+        {"vi": "bình thường", "en": "normal, ordinary", "example": "Hôm nay tôi thấy bình thường.", "exampleEn": "I feel normal today."},
+        {"vi": "giữa", "en": "middle; between", "example": "Nhà tôi ở giữa hai cửa hàng.", "exampleEn": "My house is between two shops."},
+        {"vi": "đặc biệt", "en": "special", "example": "Cho tôi một tô phở đặc biệt.", "exampleEn": "Please give me a bowl of special pho."},
+        {"vi": "bên phải", "en": "on the right", "example": "Cửa bên phải.", "exampleEn": "The door on the right."},
+        {"vi": "bên trái", "en": "on the left", "example": "Nhà vệ sinh ở bên trái.", "exampleEn": "The toilet is on the left."},
+        {"vi": "còn lại", "en": "remaining, left over", "example": "Còn lại rất nhiều thức ăn.", "exampleEn": "There was a lot of food left over."}
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "words-describe-1-deck-3",
+      "title": {"vi": "Bộ thẻ 3", "en": "Deck 3 of 3"},
+      "cards": [
+        {"vi": "dài", "en": "long", "example": "Tóc cô ấy rất dài.", "exampleEn": "Her hair is really long."},
+        {"vi": "hết", "en": "all gone; to run out", "example": "Tôi đã ăn hết cơm.", "exampleEn": "I ate all the rice."},
+        {"vi": "lạ", "en": "strange, unfamiliar", "example": "Tôi nghe thấy tiếng động lạ.", "exampleEn": "I heard a weird noise."},
+        {"vi": "khó", "en": "difficult", "example": "Bài thi rất khó.", "exampleEn": "The exam was very hard."},
+        {"vi": "ở dưới", "en": "under, below", "example": "Con chó ngủ ở dưới ghế.", "exampleEn": "The dog sleeps under the chair."},
+        {"vi": "an toàn", "en": "safe; safely", "example": "Tôi không cảm thấy an toàn.", "exampleEn": "I didn't feel safe."},
+        {"vi": "phía sau", "en": "behind, at the back", "example": "Kéo nằm ở phía sau bàn.", "exampleEn": "The scissors are behind the table."},
+        {"vi": "nhẹ", "en": "light (weight)", "example": "Giày này rất nhẹ.", "exampleEn": "These shoes are light."},
+        {"vi": "cũ", "en": "old (things); ex-", "example": "Cô ấy là bạn gái cũ của tôi.", "exampleEn": "She is my ex."}
+      ]
+    },
+    {
+      "type": "quiz",
+      "id": "words-describe-1-quiz",
+      "title": {"vi": "Kiểm tra nhanh", "en": "Quick check"},
+      "questions": [
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "khó", "audio": "khó", "options": ["small", "special", "strong (person, character)", "difficult"], "answer": 3, "note": "khó = difficult. Bài thi rất khó. = The exam was very hard."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "bên phải", "audio": "bên phải", "options": ["special", "on the right", "old (things); ex-", "normal, ordinary"], "answer": 1, "note": "bên phải = on the right. Cửa bên phải. = The door on the right."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "tốt", "audio": "tốt", "options": ["free (of charge)", "safe; safely", "special", "good"], "answer": 3, "note": "tốt = good. Em là một người tốt. = You're a good person."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "bên trên", "audio": "bên trên", "options": ["strange, unfamiliar", "long", "above, on top", "many, a lot"], "answer": 2, "note": "bên trên = above, on top. Cuốn sách ở bên trên bàn. = The book is on the table."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "phía sau", "audio": "phía sau", "options": ["on the right", "behind, at the back", "all gone; to run out", "bad; ugly"], "answer": 1, "note": "phía sau = behind, at the back. Kéo nằm ở phía sau bàn. = The scissors are behind the table."},
+        {"ask": {"vi": "Dịch sang tiếng Việt", "en": "Translate"}, "prompt": "middle; between", "options": ["mạnh mẽ", "giữa", "cần thiết", "ở dưới"], "answer": 1, "note": "giữa = middle; between. Nhà tôi ở giữa hai cửa hàng. = My house is between two shops."},
+        {"ask": {"vi": "Dịch sang tiếng Việt", "en": "Translate"}, "prompt": "heavy", "options": ["nhẹ", "nhỏ", "nặng", "an toàn"], "answer": 2, "note": "nặng = heavy. Hành lý này nặng quá. = This package is heavy."},
+        {"ask": {"vi": "Dịch sang tiếng Việt", "en": "Translate"}, "prompt": "special", "options": ["giống nhau", "đặc biệt", "nhỏ", "bình thường"], "answer": 1, "note": "đặc biệt = special. Cho tôi một tô phở đặc biệt. = Please give me a bowl of special pho."}
+      ]
+    }
+  ]
+}

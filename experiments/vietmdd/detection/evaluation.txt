@@ -1,0 +1,21 @@
+Compiled Core ML vs refit max score difference 3.47e-07, identical decisions
+496 test clips, 24 groups, 8 with errors
+Isolated v3 caught 20/41, rejected 84/455, balanced accuracy 65.16%
+Encoder only caught 17/41, rejected 57/455, balanced accuracy 64.47%
+Combined caught 22/41, rejected 75/455, balanced accuracy 68.59%
+Encoder requested-tone ROC AUC 0.7062
+Newly detected 2 newly missed 0
+Correct rescued 18 newly rejected 9
+error detection change +4.88 pp, 95% speaker bootstrap [+0.00, +8.70] pp (9999 valid)
+false rejection change -1.98 pp, 95% speaker bootstrap [-3.84, +0.00] pp (10000 valid)
+Excluding largest error group (23 errors)
+Isolated v3 caught 12/18, rejected 82/418, balanced accuracy 73.52%
+Combined caught 13/18, rejected 75/418, balanced accuracy 77.14%
+Requested tone | caught v3 v4 total | rejected v3 v4 total
+ngang | 0 0 0 | 11 7 198
+huyền | 4 6 15 | 20 19 82
+hỏi | 3 3 3 | 11 12 28
+ngã | 6 6 6 | 8 8 10
+sắc | 6 6 14 | 18 14 98
+nặng | 1 1 3 | 16 15 39
+More errors caught with no extra total false rejections: True

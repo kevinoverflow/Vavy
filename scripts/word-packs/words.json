@@ -1,0 +1,3973 @@
+[
+ {
+  "vi": "TÔI",
+  "en": "I",
+  "example": "Tôi là Ronaldo.",
+  "exampleEn": "I am Ronaldo.",
+  "key": "tôi"
+ },
+ {
+  "vi": "Bạn",
+  "en": "You",
+  "example": "Bạn là ai?",
+  "exampleEn": "Who are you?",
+  "key": "bạn",
+  "en_alt": "friend or \"you\" (in case you are same age)"
+ },
+ {
+  "vi": "chị",
+  "en": "\"you\" for slightly older females",
+  "example": "Em thích áo khoác của chị.",
+  "exampleEn": "I like your jacket.",
+  "key": "chị"
+ },
+ {
+  "vi": "anh ấy",
+  "en": "he, him",
+  "example": "Anh ấy là Tom.",
+  "exampleEn": "He is Tom.",
+  "key": "anh ấy"
+ },
+ {
+  "vi": "thích",
+  "en": "to like",
+  "example": "Tôi thích rượu.",
+  "exampleEn": "I like wine.",
+  "key": "thích",
+  "en_alt": "to like, to be pleased with"
+ },
+ {
+  "vi": "con trai",
+  "en": "boy",
+  "example": "James là con trai",
+  "exampleEn": "James is a boy.",
+  "key": "con trai"
+ },
+ {
+  "vi": "Tốt",
+  "en": "good",
+  "example": "Em là một người tốt.",
+  "exampleEn": "You're a good person.",
+  "key": "tốt"
+ },
+ {
+  "vi": "người + country",
+  "en": "Nationality",
+  "example": "tôi là người Đức",
+  "exampleEn": "I am German.",
+  "key": "người + country"
+ },
+ {
+  "vi": "ngôn ngữ",
+  "en": "Language",
+  "example": "Tôi thích học ngôn ngữ",
+  "exampleEn": "I love studying languages.",
+  "key": "ngôn ngữ"
+ },
+ {
+  "vi": "KHÔNG",
+  "en": "No",
+  "example": "A: Em độc thân không?\nB: Không!",
+  "exampleEn": "A: Are you single?\nB: No!",
+  "key": "không"
+ },
+ {
+  "vi": "cậu",
+  "en": "You (to someone same or younger age)",
+  "example": "cậu làm gì?",
+  "exampleEn": "What are you doing DUDE?",
+  "key": "cậu"
+ },
+ {
+  "vi": "sau",
+  "en": "behind",
+  "example": "Hoàng đang đứng sau nhà.",
+  "exampleEn": "Hoàng stands behind the house.",
+  "key": "sau",
+  "en_alt": "after"
+ },
+ {
+  "vi": "năng động",
+  "en": "energetic",
+  "example": "Bà ngoại rất năng động.",
+  "exampleEn": "The grandma is very energetic.",
+  "key": "năng động"
+ },
+ {
+  "vi": "luôn luôn",
+  "en": "always",
+  "example": "Anh luôn luôn nhớ em.",
+  "exampleEn": "I always miss you.",
+  "key": "luôn luôn"
+ },
+ {
+  "vi": "Cầm",
+  "en": "to hold",
+  "example": "Cầm cái này.",
+  "exampleEn": "Hold this.",
+  "key": "cầm"
+ },
+ {
+  "vi": "mọi người",
+  "en": "everyone",
+  "example": "Mọi người đều khỏe.",
+  "exampleEn": "Everyone is healthy",
+  "key": "mọi người",
+  "en_alt": "everybody"
+ },
+ {
+  "vi": "Sử dụng",
+  "en": "to use",
+  "example": "Tôi sử dụng máy tính hàng ngày.",
+  "exampleEn": "I use computer every day.",
+  "key": "sử dụng"
+ },
+ {
+  "vi": "ổn",
+  "en": "To be okay.",
+  "example": "Bạn có ổn không?",
+  "exampleEn": "Are you ok?",
+  "key": "ổn",
+  "en_alt": "condition, state of health"
+ },
+ {
+  "vi": "kiểm tra",
+  "en": "test",
+  "example": "Hãy bắt đầu bài kiểm tra.",
+  "exampleEn": "Please start the test.",
+  "key": "kiểm tra",
+  "en_alt": "to check, to make sure of"
+ },
+ {
+  "vi": "Hôm nay",
+  "en": "today",
+  "example": "Hôm nay mình sẽ nói tiếng Việt.",
+  "exampleEn": "Today we speak Viet.",
+  "key": "hôm nay"
+ },
+ {
+  "vi": "bếp",
+  "en": "kitchen",
+  "example": "Phòng có bếp.",
+  "exampleEn": "Room has a kitchen",
+  "key": "bếp"
+ },
+ {
+  "vi": "Xấu",
+  "en": "ugly/bad",
+  "example": "Người đó là người xấu.",
+  "exampleEn": "This person is ugly/bad person.",
+  "key": "xấu",
+  "en_alt": "ugly, bad"
+ },
+ {
+  "vi": "Được thôi",
+  "en": "Well..",
+  "example": "Được thôi, vậy là đủ rồi.",
+  "exampleEn": "Well, that is enough.",
+  "key": "được thôi"
+ },
+ {
+  "vi": "ăn",
+  "en": "eat",
+  "example": "Hôm qua tôi đã ăn cà ri Thái.",
+  "exampleEn": "I ate thai curry yesterday.",
+  "key": "ăn",
+  "en_alt": "to eat, to live on"
+ },
+ {
+  "vi": "nhiều",
+  "en": "many, a lot",
+  "example": "Tôi có rất nhiều bạn bè.",
+  "exampleEn": "I have a lot of friends.",
+  "key": "nhiều"
+ },
+ {
+  "vi": "nơi",
+  "en": "location, place",
+  "example": "Tôi muốn đi nhiều nơi.",
+  "exampleEn": "I wanna go to many places.",
+  "key": "nơi"
+ },
+ {
+  "vi": "Gọi",
+  "en": "to call",
+  "example": "Gọi cho tôi ngày mai nhé.",
+  "exampleEn": "Call the waiter tomorrow yeah?",
+  "key": "gọi",
+  "en_alt": "to call, order"
+ },
+ {
+  "vi": "đến",
+  "en": "to come",
+  "example": "Bạn sẽ đến khi nào?",
+  "exampleEn": "When will you come?",
+  "key": "đến",
+  "en_alt": "to arrive"
+ },
+ {
+  "vi": "Cảm xúc",
+  "en": "feeling",
+  "example": "Tôi không hiểu cảm xúc của anh ấy.",
+  "exampleEn": "I don't understand his feelings.",
+  "key": "cảm xúc"
+ },
+ {
+  "vi": "ai",
+  "en": "who",
+  "example": "Bạn muốn gặp ai?",
+  "exampleEn": "Who do you wanna meet?",
+  "key": "ai"
+ },
+ {
+  "vi": "con",
+  "en": "kid",
+  "example": "Đứa trẻ đó không hiểu tiếng Nhật.",
+  "exampleEn": "The kid doesn't understand Japanese.",
+  "key": "con"
+ },
+ {
+  "vi": "loại gì",
+  "en": "what type of",
+  "example": "đây là loại thịt gì vậy?",
+  "exampleEn": "what kind of meat is this?",
+  "key": "loại gì"
+ },
+ {
+  "vi": "Ý nghĩa",
+  "en": "meaning, significance",
+  "example": "Tôi không hiểu ý nghĩa của nó.",
+  "exampleEn": "I don't understand what you mean.",
+  "key": "ý nghĩa"
+ },
+ {
+  "vi": "lo lắng",
+  "en": "to be concerned",
+  "example": "Mẹ tôi đang lo lắng.",
+  "exampleEn": "My mom is worried.",
+  "key": "lo lắng"
+ },
+ {
+  "vi": "tình hình",
+  "en": "situation, condition",
+  "example": "Tình hình rất tồi tệ.",
+  "exampleEn": "The situation is bad.",
+  "key": "tình hình"
+ },
+ {
+  "vi": "tin",
+  "en": "to believe",
+  "example": "Tin vào Phật giáo",
+  "exampleEn": "Believe in buddhism.",
+  "key": "tin"
+ },
+ {
+  "vi": "tự",
+  "en": "myself",
+  "example": "Nếu có từ nào không hiểu, hãy tự tra.",
+  "exampleEn": "If you dont understand a word, pls look it up yourself.",
+  "key": "tự"
+ },
+ {
+  "vi": "tìm hiểu",
+  "en": "to get to know someone, research",
+  "example": "",
+  "exampleEn": "",
+  "key": "tìm hiểu"
+ },
+ {
+  "vi": "tai nạn",
+  "en": "accident",
+  "example": "tai nạn xe",
+  "exampleEn": "car accident",
+  "key": "tai nạn"
+ },
+ {
+  "vi": "cũng",
+  "en": "same",
+  "example": "Tôi cũng nghĩ như vậy.",
+  "exampleEn": "I thought the same.",
+  "key": "cũng"
+ },
+ {
+  "vi": "điều",
+  "en": "thing",
+  "example": "Tôi đã làm điều không phải với anh ấy.",
+  "exampleEn": "I did something not correct with him.",
+  "key": "điều"
+ },
+ {
+  "vi": "tất nhiên",
+  "en": "of course",
+  "example": "Tất nhiên là tôi nhớ bạn.",
+  "exampleEn": "Of course I remember you.",
+  "key": "tất nhiên"
+ },
+ {
+  "vi": "rất",
+  "en": "very",
+  "example": "cuốn sách này rất thú vị.",
+  "exampleEn": "This book is very interesting.",
+  "key": "rất"
+ },
+ {
+  "vi": "vui vẻ",
+  "en": "fun",
+  "example": "Anh ấy là một người rất vui vẻ.",
+  "exampleEn": "He is a funny person.",
+  "key": "vui vẻ"
+ },
+ {
+  "vi": "Xin phép.",
+  "en": "Saying goodbye (politely)",
+  "example": "",
+  "exampleEn": "",
+  "key": "xin phép."
+ },
+ {
+  "vi": "mở",
+  "en": "open",
+  "example": "mở cửa",
+  "exampleEn": "open the door",
+  "key": "mở",
+  "en_alt": "open up, to open"
+ },
+ {
+  "vi": "bận rộn",
+  "en": "busy",
+  "example": "Tôi bận lắm, xin hãy giúp tôi.",
+  "exampleEn": "I am busy, please help",
+  "key": "bận rộn"
+ },
+ {
+  "vi": "công việc",
+  "en": "work, job",
+  "example": "Công việc của bạn là gì?",
+  "exampleEn": "What's your job?",
+  "key": "công việc"
+ },
+ {
+  "vi": "tiếp tục",
+  "en": "continue",
+  "example": "Hãy tiếp tục công việc của bạn.",
+  "exampleEn": "Pls continue your work",
+  "key": "tiếp tục",
+  "en_alt": "to continue, proceed"
+ },
+ {
+  "vi": "cho tôi xem",
+  "en": "let me see, show me",
+  "example": "Cho tôi xem máy ảnh đó.",
+  "exampleEn": "Pls let me see that camera.",
+  "key": "cho tôi xem"
+ },
+ {
+  "vi": "gia đình",
+  "en": "family",
+  "example": "gia đình của anh rất tốt bụng.",
+  "exampleEn": "My family is kind.",
+  "key": "gia đình"
+ },
+ {
+  "vi": "hẹn",
+  "en": "to meet",
+  "example": "Tôi có hẹn với bạn bè.",
+  "exampleEn": "I meet with my friend",
+  "key": "hẹn"
+ },
+ {
+  "vi": "quên",
+  "en": "to forget",
+  "example": "Đừng quên lời hứa nhé.",
+  "exampleEn": "Don't forget your promise.",
+  "key": "quên"
+ },
+ {
+  "vi": "lời hứa",
+  "en": "promise",
+  "example": "Anh ấy là người giữ lời hứa.",
+  "exampleEn": "He is someone who keeps promises.",
+  "key": "lời hứa"
+ },
+ {
+  "vi": "Thay đổi",
+  "en": "to change",
+  "example": "Thay đổi thời gian hẹn.",
+  "exampleEn": "Let's change the meeting time.",
+  "key": "thay đổi"
+ },
+ {
+  "vi": "trước",
+  "en": "in front",
+  "example": "chúng ta gặp nhau trước nhà hàng。",
+  "exampleEn": "We meet in front of the restaurant.",
+  "key": "trước",
+  "en_alt": "first"
+ },
+ {
+  "vi": "lần sau",
+  "en": "next time",
+  "example": "Lần sau chúng ta gặp nhau ở đâu?",
+  "exampleEn": "Where do we meet next time?",
+  "key": "lần sau"
+ },
+ {
+  "vi": "từ bây giờ",
+  "en": "from now on",
+  "example": "Từ bây giờ em sẽ tập gym nhiều hơn.",
+  "exampleEn": "From now on I will go to the gym more.",
+  "key": "từ bây giờ"
+ },
+ {
+  "vi": "dừng",
+  "en": "to stop",
+  "example": "Xin dừng xe trước tòa nhà đó.",
+  "exampleEn": "Pls stop in front of that house.",
+  "key": "dừng"
+ },
+ {
+  "vi": "tha thứ",
+  "en": "to forgive",
+  "example": "Tôi đã tha thứ cho anh ấy.",
+  "exampleEn": "I forgave him.",
+  "key": "tha thứ"
+ },
+ {
+  "vi": "Vui",
+  "en": "happy, glad",
+  "example": "Tôi rất vui khi được gặp anh ấy.",
+  "exampleEn": "I am very happy because I can meet you.",
+  "key": "vui",
+  "en_alt": "funny, happy"
+ },
+ {
+  "vi": "cố gắng",
+  "en": "to give it your best",
+  "example": "Tôi đang cố gắng tập thể thao.",
+  "exampleEn": "I currently work out hard.",
+  "key": "cố gắng"
+ },
+ {
+  "vi": "thế à",
+  "en": "Oh really?",
+  "example": "",
+  "exampleEn": "",
+  "key": "thế à"
+ },
+ {
+  "vi": "Không có gì",
+  "en": "you're welcome",
+  "example": "",
+  "exampleEn": "",
+  "key": "không có gì"
+ },
+ {
+  "vi": "nước",
+  "en": "country",
+  "example": "Bạn thích nước nào?",
+  "exampleEn": "Which country do you like?",
+  "key": "nước",
+  "en_alt": "water"
+ },
+ {
+  "vi": "hiền",
+  "en": "friendly",
+  "example": "Anh ấy là một người rất hiền",
+  "exampleEn": "He's a very friendly person.",
+  "key": "hiền"
+ },
+ {
+  "vi": "Ghét",
+  "en": "Hatred",
+  "example": "Tôi không thích chờ đợi.",
+  "exampleEn": "I don't like to wait.",
+  "key": "ghét"
+ },
+ {
+  "vi": "rất nhiều",
+  "en": "a lot",
+  "example": "Tôi tập luyện rất nhiều",
+  "exampleEn": "I work out a lot.",
+  "key": "rất nhiều"
+ },
+ {
+  "vi": "lần này",
+  "en": "this time",
+  "example": "Lần này tôi tha thứ cho bạn",
+  "exampleEn": "This time I forgive you.",
+  "key": "lần này"
+ },
+ {
+  "vi": "Tối",
+  "en": "night",
+  "example": "Tối qua tôi ở nhà.",
+  "exampleEn": "Yesterday evening I was home.",
+  "key": "tối",
+  "en_alt": "darkness"
+ },
+ {
+  "vi": "mua",
+  "en": "buy",
+  "example": "Hôm qua, tôi đã mua CD.",
+  "exampleEn": "Yesterday I bought a cd",
+  "key": "mua"
+ },
+ {
+  "vi": "cho đến bây giờ",
+  "en": "until now",
+  "example": "Em là cô gái xinh đẹp nhất cho đến bây giờ.",
+  "exampleEn": "You are the prettiest girl until now.",
+  "key": "cho đến bây giờ"
+ },
+ {
+  "vi": "thằng",
+  "en": "this guy (negative nuance) or very close friends",
+  "example": "Thằng đó không nghe lời người khác.",
+  "exampleEn": "This guy doesn't listen to the advice of other people.",
+  "key": "thằng"
+ },
+ {
+  "vi": "Anh này",
+  "en": "this guy",
+  "example": "Anh này đẹp trai",
+  "exampleEn": "This guy is handsome.",
+  "key": "anh này"
+ },
+ {
+  "vi": "nếu như",
+  "en": "if...",
+  "example": "Nếu bạn có thời gian, chúng ta uống cà phê nhé.",
+  "exampleEn": "If you have time, let's drink coffee ok?",
+  "key": "nếu như"
+ },
+ {
+  "vi": "hiểu",
+  "en": "understanding",
+  "example": "Cảm ơn vì đã hiểu cho tôi.",
+  "exampleEn": "Thanks for understanding",
+  "key": "hiểu",
+  "en_alt": "to understand"
+ },
+ {
+  "vi": "Ước mơ",
+  "en": "dream",
+  "example": "Ước mơ của tôi là trở thành giáo viên.",
+  "exampleEn": "My dream is to become a teacher.",
+  "key": "ước mơ"
+ },
+ {
+  "vi": "mày",
+  "en": "you (informal among close friends)",
+  "example": "Mày muốn gì。",
+  "exampleEn": "What do you want (dude)?",
+  "key": "mày"
+ },
+ {
+  "vi": "nặng",
+  "en": "heavy",
+  "example": "Hành lý này nặng quá.",
+  "exampleEn": "This package is heavy.",
+  "key": "nặng"
+ },
+ {
+  "vi": "Bài kiểm tra",
+  "en": "exam",
+  "example": "Bài kiểm tra lần này khó quá.",
+  "exampleEn": "The exam was hard this time.",
+  "key": "bài kiểm tra"
+ },
+ {
+  "vi": "kỳ",
+  "en": "weird",
+  "example": "Anh ấy kỳ.",
+  "exampleEn": "That guy is weird.",
+  "key": "kỳ"
+ },
+ {
+  "vi": "phụ nữ",
+  "en": "woman",
+  "example": "Tôi là phụ nữ.",
+  "exampleEn": "I am a woman.",
+  "key": "phụ nữ"
+ },
+ {
+  "vi": "thức dậy",
+  "en": "wake up",
+  "example": "Bạn thức dậy mấy giờ?",
+  "exampleEn": "When do you wake up?",
+  "key": "thức dậy"
+ },
+ {
+  "vi": "thông báo",
+  "en": "to inform",
+  "example": "thông báo cho mọi người về vấn đề này.",
+  "exampleEn": "Inform everyone about this.",
+  "key": "thông báo"
+ },
+ {
+  "vi": "nhỏ",
+  "en": "small",
+  "example": "Máy ảnh của tôi nhỏ.",
+  "exampleEn": "My camera is small",
+  "key": "nhỏ"
+ },
+ {
+  "vi": "Chọn",
+  "en": "to choose, pick",
+  "example": "Chọn quà là một việc rất thú vị.",
+  "exampleEn": "Picking presents is really fun",
+  "key": "chọn"
+ },
+ {
+  "vi": "ngồi",
+  "en": "to sit",
+  "example": "ngồi xuống đây.",
+  "exampleEn": "Sit down here.",
+  "key": "ngồi"
+ },
+ {
+  "vi": "dễ",
+  "en": "easy",
+  "example": "Bài kiểm tra này rất dễ.",
+  "exampleEn": "The test is really easy",
+  "key": "dễ"
+ },
+ {
+  "vi": "giúp",
+  "en": "help, favor",
+  "example": "Làm ơn giúp anh một việc",
+  "exampleEn": "Please help me with this thing.",
+  "key": "giúp"
+ },
+ {
+  "vi": "tiến lên",
+  "en": "to drive forward",
+  "example": "Hãy tiến lên phía trước.",
+  "exampleEn": "Pls drive forward.",
+  "key": "tiến lên"
+ },
+ {
+  "vi": "Hoàn toàn",
+  "en": "at all",
+  "example": "Tôi hoàn toàn không hiểu.",
+  "exampleEn": "I dont understand at all.",
+  "key": "hoàn toàn",
+  "en_alt": "entirely"
+ },
+ {
+  "vi": "bởi vì",
+  "en": "because",
+  "example": "Em thích anh bởi vì anh đẹp trai.",
+  "exampleEn": "I like you because you are handsome.",
+  "key": "bởi vì"
+ },
+ {
+  "vi": "anh họ",
+  "en": "cousin (male)",
+  "example": "Andy là anh họ của tôi.",
+  "exampleEn": "Andy is my cousin.",
+  "key": "anh họ"
+ },
+ {
+  "vi": "uống",
+  "en": "drink",
+  "example": "Tôi uống nước.",
+  "exampleEn": "I drink water",
+  "key": "uống"
+ },
+ {
+  "vi": "thời gian rảnh",
+  "en": "free time",
+  "example": "Ngày mai tôi rảnh.",
+  "exampleEn": "Tomorrow I am free.",
+  "key": "thời gian rảnh"
+ },
+ {
+  "vi": "thời gian",
+  "en": "time",
+  "example": "Thời gian trôi nhanh",
+  "exampleEn": "the time flies.",
+  "key": "thời gian"
+ },
+ {
+  "vi": "giờ",
+  "en": "hour",
+  "example": "A: Mấy giờ rồi?\nB: 3 giờ rồi.",
+  "exampleEn": "A: What time is it?\nB: It's 3pm.",
+  "key": "giờ"
+ },
+ {
+  "vi": "bắt đầu",
+  "en": "to start",
+  "example": "Tôi mới bắt đầu học tiếng Việt.",
+  "exampleEn": "I just started learning Viet.",
+  "key": "bắt đầu"
+ },
+ {
+  "vi": "hai",
+  "en": "two",
+  "example": "Tôi gặp người này hai lần.",
+  "exampleEn": "I met this person twice.",
+  "key": "hai"
+ },
+ {
+  "vi": "ba",
+  "en": "3",
+  "example": "Cô ấy có 3 đứa con",
+  "exampleEn": "she has 3 kids.",
+  "key": "ba"
+ },
+ {
+  "vi": "Bốn/tư",
+  "en": "four",
+  "example": "Đây là lần thứ tư tôi đến Hawaii.",
+  "exampleEn": "This is my fourth trip to Hawaii.",
+  "key": "bốn/tư"
+ },
+ {
+  "vi": "năm",
+  "en": "five",
+  "example": "Chúng tôi\nđi 5 người.",
+  "exampleEn": "We are 5 people.",
+  "key": "năm"
+ },
+ {
+  "vi": "sáu",
+  "en": "six",
+  "example": "Anh ấy có sáu đứa con.",
+  "exampleEn": "He has 6 kids.",
+  "key": "sáu"
+ },
+ {
+  "vi": "bảy",
+  "en": "seven",
+  "example": "Đây là 7 quả chuối.",
+  "exampleEn": "Here are 7 bananas.",
+  "key": "bảy"
+ },
+ {
+  "vi": "tám",
+  "en": "8",
+  "example": "cho tôi tám quả táo.",
+  "exampleEn": "Give me 8 apples.",
+  "key": "tám"
+ },
+ {
+  "vi": "chín",
+  "en": "nine",
+  "example": "Chúng tôi có 9 chỗ đặt trước",
+  "exampleEn": "We have 9 reserved seats.",
+  "key": "chín"
+ },
+ {
+  "vi": "mười",
+  "en": "ten",
+  "example": "",
+  "exampleEn": "",
+  "key": "mười"
+ },
+ {
+  "vi": "hát",
+  "en": "to sing",
+  "example": "hát karaoke",
+  "exampleEn": "to sing karaoke",
+  "key": "hát"
+ },
+ {
+  "vi": "khuôn mặt",
+  "en": "face",
+  "example": "Anh ấy có khuôn mặt to",
+  "exampleEn": "He has a big face.",
+  "key": "khuôn mặt"
+ },
+ {
+  "vi": "sáng nay",
+  "en": "this morning",
+  "example": "Tôi dọn dẹp bếp sáng nay",
+  "exampleEn": "I cleaned the kitchen this morning.",
+  "key": "sáng nay"
+ },
+ {
+  "vi": "đi ra",
+  "en": "to go out",
+  "example": "Sáng nay tôi đi ra khỏi nhà.",
+  "exampleEn": "I left the house in the morning.",
+  "key": "đi ra"
+ },
+ {
+  "vi": "Và",
+  "en": "and",
+  "example": "Tôi thích phở và bánh mì.",
+  "exampleEn": "I like pho and banh mi.",
+  "key": "và"
+ },
+ {
+  "vi": "vẫn",
+  "en": "still",
+  "example": "Bạn vẫn còn yêu người yêu cũ KHÔNG",
+  "exampleEn": "Do you still love your ex?",
+  "key": "vẫn"
+ },
+ {
+  "vi": "sau đó",
+  "en": "afterwards",
+  "example": "Đầu tiên đi thẳng, sau đó rẽ trái.",
+  "exampleEn": "First go straight, then turn left.",
+  "key": "sau đó"
+ },
+ {
+  "vi": "lý do",
+  "en": "reason",
+  "example": "Lý do là gì?",
+  "exampleEn": "What's the reason?",
+  "key": "lý do"
+ },
+ {
+  "vi": "cơm",
+  "en": "rice",
+  "example": "Tôi thích ăn cơm.",
+  "exampleEn": "I like to eat rice.",
+  "key": "cơm"
+ },
+ {
+  "vi": "ở đâu",
+  "en": "where",
+  "example": "chúng ta sẽ gặp nhau ở đâu?",
+  "exampleEn": "Where will we meet?",
+  "key": "ở đâu"
+ },
+ {
+  "vi": "hơi",
+  "en": "a bit",
+  "example": "Tôi hơi mệt.",
+  "exampleEn": "I am a bit tired.",
+  "key": "hơi"
+ },
+ {
+  "vi": "nhìn thấy",
+  "en": "to be visible",
+  "example": "Từ đây có thể nhìn thấy núi rất rõ.",
+  "exampleEn": "From here you can see the mountain very clearly.",
+  "key": "nhìn thấy"
+ },
+ {
+  "vi": "sai",
+  "en": "to be wrong",
+  "example": "Câu trả lời sai.",
+  "exampleEn": "The answer is wrong",
+  "key": "sai",
+  "en_alt": "to be mistaken, to be incorrect"
+ },
+ {
+  "vi": "người đàn ông",
+  "en": "man",
+  "example": "Một người đàn ông đã nói chuyện với chúng tôi.",
+  "exampleEn": "A man started speaking with us.",
+  "key": "người đàn ông",
+  "en_alt": "male, man"
+ },
+ {
+  "vi": "miễn phí",
+  "en": "for free",
+  "example": "cái này miễn phí",
+  "exampleEn": "This is for free.",
+  "key": "miễn phí"
+ },
+ {
+  "vi": "nhà vệ sinh",
+  "en": "toilet",
+  "example": "Nhà vệ sinh ở đâu.",
+  "exampleEn": "Where is the toilet.",
+  "key": "nhà vệ sinh"
+ },
+ {
+  "vi": "sản xuất",
+  "en": "to create, produce",
+  "example": "Họ đã sản xuất một sản phẩm.",
+  "exampleEn": "They created a product.",
+  "key": "sản xuất"
+ },
+ {
+  "vi": "cảm thấy",
+  "en": "to feel",
+  "example": "Tôi cảm thấy đau ở đầu gối.",
+  "exampleEn": "I have pain in my knee.",
+  "key": "cảm thấy"
+ },
+ {
+  "vi": "bên trên",
+  "en": "above",
+  "example": "cuốn sách ở trên bàn",
+  "exampleEn": "book is on the desk.",
+  "key": "bên trên"
+ },
+ {
+  "vi": "mạnh mẽ",
+  "en": "strong",
+  "example": "Hôm nay gió thổi mạnh.",
+  "exampleEn": "Today the wind blows strong.",
+  "key": "mạnh mẽ",
+  "en_alt": "strength"
+ },
+ {
+  "vi": "đưa ra",
+  "en": "to bring out",
+  "example": "",
+  "exampleEn": "",
+  "key": "đưa ra"
+ },
+ {
+  "vi": "cười",
+  "en": "laugh",
+  "example": "Em bé đang cười.",
+  "exampleEn": "The baby laughs",
+  "key": "cười"
+ },
+ {
+  "vi": "mỗi/hàng tháng",
+  "en": "each month",
+  "example": "Tôi tiết kiệm tiền hàng tháng.",
+  "exampleEn": "I save money each month.",
+  "key": "mỗi/hàng tháng"
+ },
+ {
+  "vi": "mỗi năm",
+  "en": "each year",
+  "example": "Mỗi năm, tôi đều về nhà vào dịp Giáng sinh.",
+  "exampleEn": "Each year, I return home for Christmas",
+  "key": "mỗi năm"
+ },
+ {
+  "vi": "du lịch",
+  "en": "travel",
+  "example": "Mỗi năm có rất nhiều người đi du lịch nước ngoài.",
+  "exampleEn": "Each year many people travel to other countries.",
+  "key": "du lịch"
+ },
+ {
+  "vi": "khoảng",
+  "en": "approximately",
+  "example": "Tôi ngủ khoảng 3 tiếng mỗi ngày",
+  "exampleEn": "I sleep approximately 3 hours a day.",
+  "key": "khoảng"
+ },
+ {
+  "vi": "chị gái",
+  "en": "older sister",
+  "example": "Chị gái tôi là sinh viên đại học.",
+  "exampleEn": "My older sister is a student in Uni.",
+  "key": "chị gái"
+ },
+ {
+  "vi": "em trai",
+  "en": "younger brother",
+  "example": "Tôi đã tặng quà cho em trai.",
+  "exampleEn": "I gifted my younger brother a present.",
+  "key": "em trai"
+ },
+ {
+  "vi": "em gái",
+  "en": "younger sister",
+  "example": "Em gái tôi là học sinh.",
+  "exampleEn": "My younger sister is a student (in school).",
+  "key": "em gái"
+ },
+ {
+  "vi": "thế giới",
+  "en": "world",
+  "example": "Thế giới lớn lắm.",
+  "exampleEn": "The world is big.",
+  "key": "thế giới"
+ },
+ {
+  "vi": "Đối thủ",
+  "en": "enemy",
+  "example": "Đối thủ của trận đấu là ai?",
+  "exampleEn": "Who is the enemy of this game?",
+  "key": "đối thủ"
+ },
+ {
+  "vi": "dáng",
+  "en": "figure, appearance",
+  "example": "Cô ấy có dáng nhỏ.",
+  "exampleEn": "She has a small figure.",
+  "key": "dáng"
+ },
+ {
+  "vi": "chết",
+  "en": "die",
+  "example": "Con chó đã chết vì bệnh.",
+  "exampleEn": "My dog died because of illness",
+  "key": "chết",
+  "en_alt": "death"
+ },
+ {
+  "vi": "Sớm",
+  "en": "early",
+  "example": "A Sáng nay, tôi dậy lúc 5 giờ.\nB Sớm quá nhỉ",
+  "exampleEn": "A: This morning, I woke up at 5am.\nB: That's so early.",
+  "key": "sớm"
+ },
+ {
+  "vi": "Nhanh",
+  "en": "fast",
+  "example": "A「Từ Berlin đến Munich mất 3 tiếng rưỡi.」\nB「Nhanh quá.」",
+  "exampleEn": "A: From Berlin to Munich it takes 3 hours.\nB: That's so fast.",
+  "key": "nhanh",
+  "en_alt": "fast (in terms of speed)"
+ },
+ {
+  "vi": "đầu",
+  "en": "head",
+  "example": "Từ sáng nay tôi bị đau đầu.",
+  "exampleEn": "My head hurts sicne this morning",
+  "key": "đầu",
+  "en_alt": "head, upper part"
+ },
+ {
+  "vi": "Quay lại",
+  "en": "return",
+  "example": "Bây giờ tôi sẽ quay lại công ty.",
+  "exampleEn": "I will return to the company.",
+  "key": "quay lại"
+ },
+ {
+  "vi": "liên tục",
+  "en": "continuously",
+  "example": "Anh liên tục nghĩ về em.",
+  "exampleEn": "I always think about you.",
+  "key": "liên tục"
+ },
+ {
+  "vi": "Tại sao",
+  "en": "why",
+  "example": "Tại sao bạn khóc?",
+  "exampleEn": "why are you crying",
+  "key": "tại sao"
+ },
+ {
+  "vi": "như tôi nghĩ",
+  "en": "as I thought",
+  "example": "",
+  "exampleEn": "",
+  "key": "như tôi nghĩ"
+ },
+ {
+  "vi": "mục đích",
+  "en": "intention",
+  "example": "Mục đích của việc đi du lịch là gì?",
+  "exampleEn": "What's the purpose of your trip?",
+  "key": "mục đích",
+  "en_alt": "purpose, aim, object"
+ },
+ {
+  "vi": "cần thiết",
+  "en": "to be necessary",
+  "example": "Đây là cuốn sách cần thiết cho bài học.",
+  "exampleEn": "This book is necessary for our studies.",
+  "key": "cần thiết",
+  "en_alt": "to need, to require"
+ },
+ {
+  "vi": "kết thúc",
+  "en": "to finish",
+  "example": "Cuộc họp sẽ kết thúc vào lúc 4 giờ.",
+  "exampleEn": "The meeting ends at 4.",
+  "key": "kết thúc"
+ },
+ {
+  "vi": "theo",
+  "en": "to follow",
+  "example": "theo tôi nhé.",
+  "exampleEn": "Follow me ok?",
+  "key": "theo"
+ },
+ {
+  "vi": "trên đường",
+  "en": "on the way",
+  "example": "Bây giờ tôi đang trên đường đến công ty.",
+  "exampleEn": "I'm on my way to the office.",
+  "key": "trên đường"
+ },
+ {
+  "vi": "chắc chắn",
+  "en": "surely",
+  "example": "Ngày mai chắc chắn sẽ mưa.",
+  "exampleEn": "Tomorrow it will surely rain.",
+  "key": "chắc chắn",
+  "en_alt": "certainly, surely, if I'm not mistaken..."
+ },
+ {
+  "vi": "chuyển",
+  "en": "to transition",
+  "example": "Đèn tín hiệu đã chuyển sang màu xanh.",
+  "exampleEn": "traffic light transitioned to green.",
+  "key": "chuyển"
+ },
+ {
+  "vi": "Thật tuyệt vời!",
+  "en": "incredible",
+  "example": "",
+  "exampleEn": "",
+  "key": "thật tuyệt vời!"
+ },
+ {
+  "vi": "cô gái",
+  "en": "young woman",
+  "example": "Nhân viên bán hàng là một cô gái trẻ.",
+  "exampleEn": "The seller is a young woman.",
+  "key": "cô gái"
+ },
+ {
+  "vi": "bữa ăn sáng",
+  "en": "breakfast",
+  "example": "Bạn đã ăn gì vào bữa sáng?",
+  "exampleEn": "What did you eat for breakfast?",
+  "key": "bữa ăn sáng"
+ },
+ {
+  "vi": "tiếng động",
+  "en": "noise",
+  "example": "Có tiếng động bên ngoài.",
+  "exampleEn": "There is a noise outside.",
+  "key": "tiếng động"
+ },
+ {
+  "vi": "cơ thể",
+  "en": "body",
+  "example": "Chị gái tôi có cơ thể yếu.",
+  "exampleEn": "My sister has a weak body.",
+  "key": "cơ thể"
+ },
+ {
+  "vi": "quần áo",
+  "en": "clothes",
+  "example": "Tôi treo quần áo lên móc áo.",
+  "exampleEn": "I hanged the clothes on the hanger.",
+  "key": "quần áo"
+ },
+ {
+  "vi": "đi bộ",
+  "en": "to walk",
+  "example": "Hãy đi bộ đến ga.",
+  "exampleEn": "Pls walk to the station.",
+  "key": "đi bộ"
+ },
+ {
+  "vi": "sở thích",
+  "en": "hobby",
+  "example": "Sở thích của bạn là gì?",
+  "exampleEn": "What's your hobby.",
+  "key": "sở thích"
+ },
+ {
+  "vi": "Thời gian trôi qua",
+  "en": "time passes",
+  "example": "Thời gian trôi qua nhanh.",
+  "exampleEn": "Time flies fast.",
+  "key": "thời gian trôi qua"
+ },
+ {
+  "vi": "nghe thấy",
+  "en": "can hear",
+  "example": "Tôi nghe thấy tiếng tivi từ phòng bên cạnh.",
+  "exampleEn": "I can hear the tv from room next door.",
+  "key": "nghe thấy"
+ },
+ {
+  "vi": "từ",
+  "en": "word",
+  "example": "Tôi quên từ tiếng Việt cho \"to speak\".",
+  "exampleEn": "I forgot the Viet word for \"to speak\"",
+  "key": "từ"
+ },
+ {
+  "vi": "năm nay",
+  "en": "this year",
+  "example": "Năm nay tôi sẽ đi Hàn Quốc.",
+  "exampleEn": "This year I go to Korea.",
+  "key": "năm nay"
+ },
+ {
+  "vi": "năm ngoái",
+  "en": "last year",
+  "example": "Tôi đã đi Pháp năm ngoái.",
+  "exampleEn": "I traveled to France last year.",
+  "key": "năm ngoái"
+ },
+ {
+  "vi": "năm sau",
+  "en": "next year",
+  "example": "Năm sau chúng ta cùng đi du lịch nhé.",
+  "exampleEn": "Let's go to vacation next year.",
+  "key": "năm sau"
+ },
+ {
+  "vi": "giết",
+  "en": "to kill",
+  "example": "Tôi giết con ruồi.",
+  "exampleEn": "I kill a fly.",
+  "key": "giết"
+ },
+ {
+  "vi": "không bao giờ",
+  "en": "never",
+  "example": "Anh không bao giờ hút thuốc",
+  "exampleEn": "I never smoke.",
+  "key": "không bao giờ",
+  "en_alt": "never, by no means"
+ },
+ {
+  "vi": "không thể được",
+  "en": "not possible",
+  "example": "Điều đó là không thể được.",
+  "exampleEn": "This can not be possible.",
+  "key": "không thể được"
+ },
+ {
+  "vi": "miệng",
+  "en": "mouth",
+  "example": "Há miệng rộng ra",
+  "exampleEn": "Open your mouth wide.",
+  "key": "miệng"
+ },
+ {
+  "vi": "ngoài",
+  "en": "outside",
+  "example": "Ngoài trời nóng lắm.",
+  "exampleEn": "It's hot outside.",
+  "key": "ngoài",
+  "en_alt": "besides."
+ },
+ {
+  "vi": "Trốn",
+  "en": "hide, escape",
+  "example": "",
+  "exampleEn": "",
+  "key": "trốn"
+ },
+ {
+  "vi": "Ai đó",
+  "en": "someone",
+  "example": "Hãy hỏi ai đó xem.",
+  "exampleEn": "Ask someone.",
+  "key": "ai đó"
+ },
+ {
+  "vi": "ở một nơi khác",
+  "en": "somewhere else",
+  "example": "gặp nhau ở nơi khác nhé.",
+  "exampleEn": "Let's meet somewhere else.",
+  "key": "ở một nơi khác"
+ },
+ {
+  "vi": "giống nhau",
+  "en": "same",
+  "example": "Mình giống nhau",
+  "exampleEn": "we the same.",
+  "key": "giống nhau"
+ },
+ {
+  "vi": "Vấn đề",
+  "en": "problem",
+  "example": "Có một vấn đề.",
+  "exampleEn": "There's a problem.",
+  "key": "vấn đề"
+ },
+ {
+  "vi": "sau này",
+  "en": "later in life",
+  "example": "sau này bạn muốn làm gì?",
+  "exampleEn": "What do you wanna do later in life?",
+  "key": "sau này"
+ },
+ {
+  "vi": "bình thường",
+  "en": "normal, regular",
+  "example": "Cửa hàng đó có món ăn bình thường.",
+  "exampleEn": "This restauirant has normal food.",
+  "key": "bình thường"
+ },
+ {
+  "vi": "trái tim",
+  "en": "heart",
+  "example": "Anh ấy có một trái tim chân thành.",
+  "exampleEn": "He has an honest heart.",
+  "key": "trái tim"
+ },
+ {
+  "vi": "Mùa xuân",
+  "en": "spring",
+  "example": "Mùa xuân năm nay thật ấm áp.",
+  "exampleEn": "The spring this year is warm.",
+  "key": "mùa xuân"
+ },
+ {
+  "vi": "Mùa hè",
+  "en": "summer",
+  "example": "Tôi rất thích mùa hè.",
+  "exampleEn": "I really like summer.",
+  "key": "mùa hè"
+ },
+ {
+  "vi": "Mùa thu",
+  "en": "autumn",
+  "example": "Cô ấy sẽ kết hôn vào mùa thu.",
+  "exampleEn": "She will marry in autumn",
+  "key": "mùa thu"
+ },
+ {
+  "vi": "Mùa đông",
+  "en": "winter",
+  "example": "Mùa đông ở Canada rất lạnh.",
+  "exampleEn": "Winter in canada is cold.",
+  "key": "mùa đông"
+ },
+ {
+  "vi": "nên",
+  "en": "so...",
+  "example": "Anh bị cảm nên anh ở nhà",
+  "exampleEn": "I had fever, so I stay home.",
+  "key": "nên"
+ },
+ {
+  "vi": "tuổi",
+  "en": "age",
+  "example": "Tôi muốn sống đến 100 tuổi.",
+  "exampleEn": "I live til 100.",
+  "key": "tuổi"
+ },
+ {
+  "vi": "nghỉ",
+  "en": "to rest",
+  "example": "Hôm nay là ngày cuối cùng của kỳ nghỉ hè.",
+  "exampleEn": "Today is the last day of summer rest (vacation).",
+  "key": "nghỉ"
+ },
+ {
+  "vi": "ngày",
+  "en": "day",
+  "example": "Tôi đọc sách vào ngày nghỉ.",
+  "exampleEn": "I read books on free days.",
+  "key": "ngày"
+ },
+ {
+  "vi": "giữa",
+  "en": "middle",
+  "example": "",
+  "exampleEn": "",
+  "key": "giữa"
+ },
+ {
+  "vi": "khoảng thời gian",
+  "en": "period of time",
+  "example": "Anh ấy trả lời sau một khoảng thời gian ngắn.",
+  "exampleEn": "He answered after a short period.",
+  "key": "khoảng thời gian"
+ },
+ {
+  "vi": "Về",
+  "en": "regarding...",
+  "example": "Về vấn đề tôi muốn nói chuyện với bạn.",
+  "exampleEn": "Regarding the problem I wanted to talk to you.",
+  "key": "về"
+ },
+ {
+  "vi": "Trái",
+  "en": "left",
+  "example": "Em rẽ trái ở kia.",
+  "exampleEn": "Turn left over there.",
+  "key": "trái"
+ },
+ {
+  "vi": "Phải",
+  "en": "right",
+  "example": "Rẽ phải tại ngã tư.",
+  "exampleEn": "Turn right at intersection.",
+  "key": "phải"
+ },
+ {
+  "vi": "cảm giác",
+  "en": "feeling",
+  "example": "Tôi có cảm giác không tốt.",
+  "exampleEn": "I have a bad feeling.",
+  "key": "cảm giác"
+ },
+ {
+  "vi": "ngực",
+  "en": "chest",
+  "example": "Tôi cảm thấy hơi đau ngực.",
+  "exampleEn": "I have bit pain in my chest",
+  "key": "ngực"
+ },
+ {
+  "vi": "biểu cảm",
+  "en": "expression",
+  "example": "Anh ấy rất giàu biểu cảm nhỉ.",
+  "exampleEn": "He is very expressive right",
+  "key": "biểu cảm"
+ },
+ {
+  "vi": "lần đầu tiên",
+  "en": "for the first time",
+  "example": "Đây là lần đầu tiên tôi đến Tokyo.",
+  "exampleEn": "This is the first time I am in Tokyo.",
+  "key": "lần đầu tiên"
+ },
+ {
+  "vi": "Không thể",
+  "en": "not possible",
+  "example": "Tôi không thể làm việc hàng ngày.",
+  "exampleEn": "I can't work every day.",
+  "key": "không thể"
+ },
+ {
+  "vi": "Muốn có",
+  "en": "to wish",
+  "example": "Tôi muốn mua một máy tính nhỏ.",
+  "exampleEn": "I want a small computer.",
+  "key": "muốn có"
+ },
+ {
+  "vi": "Xin lỗi",
+  "en": "Sorry",
+  "example": "Xin lỗi anh, không có bia nữa.",
+  "exampleEn": "Sorry, there is no beer left.",
+  "key": "xin lỗi",
+  "en_alt": "to apologize"
+ },
+ {
+  "vi": "học thuộc lòng",
+  "en": "to learn by heart",
+  "example": "Mỗi ngày, tôi học thuộc lòng",
+  "exampleEn": "Every day I study by heart",
+  "key": "học thuộc lòng"
+ },
+ {
+  "vi": "đặc biệt",
+  "en": "special",
+  "example": "Cho tôi một tô phở đặc biệt.",
+  "exampleEn": "Please give me a bowl of special pho.",
+  "key": "đặc biệt",
+  "en_alt": "special, extraordinary"
+ },
+ {
+  "vi": "nhớ lại",
+  "en": "to remember",
+  "example": "Tôi nhớ ra một việc quan trọng.",
+  "exampleEn": "I remembered something important.",
+  "key": "nhớ lại",
+  "en_alt": "to look back on (past)"
+ },
+ {
+  "vi": "đưa vào",
+  "en": "to bring inside",
+  "example": "Anh ấy bỏ sổ tay vào túi xách.",
+  "exampleEn": "He put his notebook inside the bag.",
+  "key": "đưa vào"
+ },
+ {
+  "vi": "bên phải",
+  "en": "on the right side",
+  "example": "Cửa bên phải.",
+  "exampleEn": "The door on the right.",
+  "key": "bên phải"
+ },
+ {
+  "vi": "bên trái",
+  "en": "left side",
+  "example": "Rẽ trái",
+  "exampleEn": "Turn left",
+  "key": "bên trái"
+ },
+ {
+  "vi": "Còn lại",
+  "en": "sth is left",
+  "example": "Còn lại rất nhiều thức ăn.",
+  "exampleEn": "There was a lot of food left over.",
+  "key": "còn lại"
+ },
+ {
+  "vi": "trả lời",
+  "en": "to answer",
+  "example": "Tôi sẽ trả lời câu hỏi của thầy.",
+  "exampleEn": "I will answer the question of the teacher.",
+  "key": "trả lời",
+  "en_alt": "reply"
+ },
+ {
+  "vi": "Sợ",
+  "en": "to be afraid",
+  "example": "Tôi sợ chó.",
+  "exampleEn": "I am afraid of dogs.",
+  "key": "sợ"
+ },
+ {
+  "vi": "sinh ra",
+  "en": "to be born",
+  "example": "Bạn sinh năm nào?",
+  "exampleEn": "What year were you born?",
+  "key": "sinh ra"
+ },
+ {
+  "vi": "tháng",
+  "en": "month",
+  "example": "Sinh nhật của tôi là vào tháng Ba.",
+  "exampleEn": "My birthday is in March.",
+  "key": "tháng"
+ },
+ {
+  "vi": "lấy",
+  "en": "to take",
+  "example": "Tôi lấy chìa khóa.",
+  "exampleEn": "I take the keys.",
+  "key": "lấy"
+ },
+ {
+  "vi": "Tất cả",
+  "en": "everything",
+  "example": "Tôi đã nói với anh ấy tất cả mọi chuyện.",
+  "exampleEn": "I told him everything.",
+  "key": "tất cả"
+ },
+ {
+  "vi": "giúp đỡ",
+  "en": "to help",
+  "example": "Cô ấy đã giúp đỡ con chó bị bệnh.",
+  "exampleEn": "She helped a sick dog.",
+  "key": "giúp đỡ"
+ },
+ {
+  "vi": "tình huống",
+  "en": "conditions",
+  "example": "Trong tình huống này, rất khó để khởi hành.",
+  "exampleEn": "Under these conditions, it's hard to heal.",
+  "key": "tình huống"
+ },
+ {
+  "vi": "xác nhận",
+  "en": "confirmation",
+  "example": "Tôi đã xác nhận lại đặt phòng một lần nữa",
+  "exampleEn": "I confirm the reservation for that room.",
+  "key": "xác nhận"
+ },
+ {
+  "vi": "biến mất",
+  "en": "to  be gone",
+  "example": "",
+  "exampleEn": "",
+  "key": "biến mất"
+ },
+ {
+  "vi": "dài",
+  "en": "long",
+  "example": "Tóc cô ấy rất dài.",
+  "exampleEn": "Her hair is really long",
+  "key": "dài"
+ },
+ {
+  "vi": "ngạc nhiên",
+  "en": "to be surprised",
+  "example": "Tôi đã rất ngạc nhiên.",
+  "exampleEn": "I was very surprised.",
+  "key": "ngạc nhiên"
+ },
+ {
+  "vi": "cánh tay",
+  "en": "arm",
+  "example": "Hãy xoay cánh tay của bạn。",
+  "exampleEn": "Twist your arm.",
+  "key": "cánh tay"
+ },
+ {
+  "vi": "trừ",
+  "en": "besides",
+  "example": "Tôi đi xe đạp đến trường, trừ những ngày mưa.",
+  "exampleEn": "I drive to school by bike, except on rainy days.",
+  "key": "trừ"
+ },
+ {
+  "vi": "Khó khăn",
+  "en": "to have hard time",
+  "example": "Tôi đang gặp khó khăn vì mất điện thoại.",
+  "exampleEn": "I am having trouble, because I lost my phone.",
+  "key": "khó khăn"
+ },
+ {
+  "vi": "rời xa",
+  "en": "to be gone, away",
+  "example": "Tôi đã rời xa nhà cha mẹ trong 4 năm.",
+  "exampleEn": "I've been away of my parents home for 4 yrears.",
+  "key": "rời xa"
+ },
+ {
+  "vi": "hỏi",
+  "en": "to ask",
+  "example": "Cô ấy hỏi tôi có muốn đi du lịch không.",
+  "exampleEn": "She asked me if I wanna travel",
+  "key": "hỏi"
+ },
+ {
+  "vi": "viết",
+  "en": "to write",
+  "example": "Tôi đã viết thư cho anh ấy.",
+  "exampleEn": "I wrote a letter to him.",
+  "key": "viết"
+ },
+ {
+  "vi": "Ánh sáng",
+  "en": "light",
+  "example": "Phòng này có nhiều ánh sáng, thật tốt.",
+  "exampleEn": "This room has a lot of light, really good.",
+  "key": "ánh sáng"
+ },
+ {
+  "vi": "chạy",
+  "en": "run",
+  "example": "Anh ấy chạy 3 km mỗi ngày",
+  "exampleEn": "He runs 3km every day.",
+  "key": "chạy"
+ },
+ {
+  "vi": "chiến đấu",
+  "en": "fight",
+  "example": "Anh ấy đã chiến đấu đến cùng.",
+  "exampleEn": "He fought til the very end.",
+  "key": "chiến đấu"
+ },
+ {
+  "vi": "phần còn lại",
+  "en": "the rest",
+  "example": "",
+  "exampleEn": "",
+  "key": "phần còn lại"
+ },
+ {
+  "vi": "hết",
+  "en": "everything",
+  "example": "Tôi đã ăn hết cơm.",
+  "exampleEn": "I ate all the rice.",
+  "key": "hết",
+  "en_alt": "to be used up"
+ },
+ {
+  "vi": "Lúc đó",
+  "en": "in that moment",
+  "example": "Lúc đó, con mèo nhảy ra.",
+  "exampleEn": "In that moment a cat jumped out.",
+  "key": "lúc đó"
+ },
+ {
+  "vi": "ngữ pháp",
+  "en": "grammar",
+  "example": "Tôi không hiểu ngữ pháp này.",
+  "exampleEn": "I dont understand clearly this grammar.",
+  "key": "ngữ pháp"
+ },
+ {
+  "vi": "họp",
+  "en": "meeting",
+  "example": "Hãy quyết định thời gian họp.",
+  "exampleEn": "Pls decide on a suitable time.",
+  "key": "họp"
+ },
+ {
+  "vi": "nữ",
+  "en": "female",
+  "example": "Có bao nhiêu phụ nữ tham gia party này.",
+  "exampleEn": "How many women are participating in this party?",
+  "key": "nữ"
+ },
+ {
+  "vi": "Khách hàng",
+  "en": "customer",
+  "example": "Khách hàng đã tặng tôi bánh",
+  "exampleEn": "A customer gave me a cake.",
+  "key": "khách hàng"
+ },
+ {
+  "vi": "Kẻ thù",
+  "en": "enemy",
+  "example": "Kẻ thù đang ẩn nấp ở đó.",
+  "exampleEn": "The enemy is over there.",
+  "key": "kẻ thù"
+ },
+ {
+  "vi": "xảy ra",
+  "en": "to happen",
+  "example": "Một vụ trộm đã xảy ra trong phố.",
+  "exampleEn": "A theft crime happened in the city.",
+  "key": "xảy ra"
+ },
+ {
+  "vi": "dậy",
+  "en": "to wake up",
+  "example": "Tôi dậy lúc 6 giờ sáng.",
+  "exampleEn": "I woke up at 6am.",
+  "key": "dậy"
+ },
+ {
+  "vi": "rơi",
+  "en": "to drop",
+  "example": "áo đã rơi xuống dưới.",
+  "exampleEn": "jacket dropped down.",
+  "key": "rơi"
+ },
+ {
+  "vi": "đôi chân",
+  "en": "leg",
+  "example": "Anh ấy có đôi chân dài.",
+  "exampleEn": "He has long legs.",
+  "key": "đôi chân"
+ },
+ {
+  "vi": "thêm",
+  "en": "addtionally",
+  "example": "Anh có thể thêm đường không?",
+  "exampleEn": "Can I have addtional sugar?",
+  "key": "thêm"
+ },
+ {
+  "vi": "xe đạp",
+  "en": "bycicle",
+  "example": "",
+  "exampleEn": "",
+  "key": "xe đạp"
+ },
+ {
+  "vi": "Tìm",
+  "en": "to search",
+  "example": "Tôi đang tìm một chiếc áo len màu hồng.",
+  "exampleEn": "I'm searching a hoodie with pink color.",
+  "key": "tìm"
+ },
+ {
+  "vi": "trẻ em",
+  "en": "little kid",
+  "example": "một đứa trẻ đang la hét ầm ĩ.",
+  "exampleEn": "A lil kid made very loud noise.",
+  "key": "trẻ em"
+ },
+ {
+  "vi": "giận",
+  "en": "to be angry",
+  "example": "Anh ấy giận vì cô ấy nói dối.",
+  "exampleEn": "He was angry because she lied.",
+  "key": "giận"
+ },
+ {
+  "vi": "nụ cười",
+  "en": "smile",
+  "example": "Nụ cười của em bé thật đáng yêu.",
+  "exampleEn": "The baby's smile is cute.",
+  "key": "nụ cười"
+ },
+ {
+  "vi": "thông minh",
+  "en": "smart",
+  "example": "Anh ấy thông minh.",
+  "exampleEn": "He is smart.",
+  "key": "thông minh"
+ },
+ {
+  "vi": "tuần",
+  "en": "week",
+  "example": "đã Mưa hai tuần liền.",
+  "exampleEn": "It's been raining since 2 weeks.",
+  "key": "tuần"
+ },
+ {
+  "vi": "hơn",
+  "en": "more",
+  "example": "Em xinh hơn Lisa.",
+  "exampleEn": "You're prettier than Lisa.",
+  "key": "hơn"
+ },
+ {
+  "vi": "lạ",
+  "en": "weird",
+  "example": "Tôi nghe thấy tiếng động lạ.",
+  "exampleEn": "I heard a weird noise.",
+  "key": "lạ"
+ },
+ {
+  "vi": "đọc",
+  "en": "read",
+  "example": "Tôi đọc sách tiếng Nhật.",
+  "exampleEn": "I read a Japanese book",
+  "key": "đọc"
+ },
+ {
+  "vi": "thông tin",
+  "en": "information",
+  "example": "Tôi muốn biết thông tin về khách sạn.",
+  "exampleEn": "I would love to hear about the hotel.",
+  "key": "thông tin"
+ },
+ {
+  "vi": "tìm được",
+  "en": "to find",
+  "example": "Tôi đã tìm được công việc mới.",
+  "exampleEn": "I found anew job",
+  "key": "tìm được"
+ },
+ {
+  "vi": "bố/ba",
+  "en": "father",
+  "example": "Bố của tôi bị ốm.",
+  "exampleEn": "My father got sick.",
+  "key": "bố/ba"
+ },
+ {
+  "vi": "khó",
+  "en": "difficult",
+  "example": "Bài thi rất khó.",
+  "exampleEn": "the exam was difficult.",
+  "key": "khó"
+ },
+ {
+  "vi": "khá",
+  "en": "pretty good at...",
+  "example": "Anh nói tiếng Việt khá giỏi.",
+  "exampleEn": "You are pretty good in Viet.",
+  "key": "khá"
+ },
+ {
+  "vi": "ở dưới",
+  "en": "under",
+  "example": "Con chó ngủ ở dưới ghế",
+  "exampleEn": "The dog sleeps under the chair.",
+  "key": "ở dưới"
+ },
+ {
+  "vi": "kiểm soát",
+  "en": "control",
+  "example": "kiểm soát bản thân.",
+  "exampleEn": "control yourself",
+  "key": "kiểm soát"
+ },
+ {
+  "vi": "cần",
+  "en": "to need sth",
+  "example": "Anh cần một bạn gái.",
+  "exampleEn": "I need a girlfriend.",
+  "key": "cần"
+ },
+ {
+  "vi": "treo",
+  "en": "to hang",
+  "example": "Có một chiếc lịch đẹp treo trên tường nhỉ.",
+  "exampleEn": "You really have a beautiful calendar hanging on the wall.",
+  "key": "treo"
+ },
+ {
+  "vi": "một lần",
+  "en": "one time",
+  "example": "Tôi đã từng ở Nhật Bản một lần",
+  "exampleEn": "I was in Japan one time.",
+  "key": "một lần"
+ },
+ {
+  "vi": "an toàn",
+  "en": "secure, safe",
+  "example": "Tôi không cảm thấy an toàn.",
+  "exampleEn": "I didnt feel save.",
+  "key": "an toàn",
+  "en_alt": "safely, peacefully"
+ },
+ {
+  "vi": "cuối cùng",
+  "en": "in the end",
+  "example": "Cuối cùng, tôi đã tìm được một bạn gái.",
+  "exampleEn": "In the end, I found a girlfriend.",
+  "key": "cuối cùng",
+  "en_alt": "finally"
+ },
+ {
+  "vi": "khóc",
+  "en": "to cry",
+  "example": "Em gái tôi hay khóc.",
+  "exampleEn": "My lil sister cries a lot.",
+  "key": "khóc"
+ },
+ {
+  "vi": "mối quan hệ",
+  "en": "relationship",
+  "example": "",
+  "exampleEn": "",
+  "key": "mối quan hệ"
+ },
+ {
+  "vi": "xem",
+  "en": "to watch",
+  "example": "Muốn xem Netflix không?",
+  "exampleEn": "Wanna watch Netflix?",
+  "key": "xem"
+ },
+ {
+  "vi": "phía sau",
+  "en": "Back side",
+  "example": "Kéo nằm ở phía sau bàn.",
+  "exampleEn": "The scissors are behind the table.",
+  "key": "phía sau"
+ },
+ {
+  "vi": "nhẹ",
+  "en": "light",
+  "example": "Giày này rất nhẹ.",
+  "exampleEn": "These shoes are light.",
+  "key": "nhẹ"
+ },
+ {
+  "vi": "trả lại",
+  "en": "to give back, pay back",
+  "example": "Tôi đã trả sách lại cho thư viện.",
+  "exampleEn": "I returned the book to the library.",
+  "key": "trả lại"
+ },
+ {
+  "vi": "xuất hiện",
+  "en": "to reveal, pop out",
+  "example": "Mặt trời xuất hiện giữa những đám mây.",
+  "exampleEn": "Sun popped out between clouds.",
+  "key": "xuất hiện"
+ },
+ {
+  "vi": "Đau",
+  "en": "hurt",
+  "example": "Răng tôi đau.",
+  "exampleEn": "My teeth hurt.",
+  "key": "đau",
+  "en_alt": "pain, ache"
+ },
+ {
+  "vi": "có lẽ",
+  "en": "probably",
+  "example": "Có lẽ ngày mai sẽ mưa.",
+  "exampleEn": "It's probably raining tomorrow.",
+  "key": "có lẽ"
+ },
+ {
+  "vi": "bật đèn lên",
+  "en": "turn on light",
+  "example": "Em bật đèn lên.",
+  "exampleEn": "Pls turn on the light.",
+  "key": "bật đèn lên"
+ },
+ {
+  "vi": "một lúc",
+  "en": "for one moment",
+  "example": "Tôi ngạc nhiên một lúc.",
+  "exampleEn": "One moment I was surprised.",
+  "key": "một lúc"
+ },
+ {
+  "vi": "giấu",
+  "en": "to hide, tones",
+  "example": "Bạn có giấu tôi điều gì không?",
+  "exampleEn": "Do you hide something from me?",
+  "key": "giấu"
+ },
+ {
+  "vi": "Chuẩn bị",
+  "en": "to prepare",
+  "example": "Tôi đã chuẩn bị cho cuộc họp ngày mai.",
+  "exampleEn": "I prepared for the meeting tomorrow.",
+  "key": "chuẩn bị"
+ },
+ {
+  "vi": "sắp",
+  "en": "soon",
+  "example": "sắp đến giáng sinh rồi",
+  "exampleEn": "Soon it will be Christmas.",
+  "key": "sắp"
+ },
+ {
+  "vi": "bình tĩnh",
+  "en": "to calm down",
+  "example": "Hãy bình tĩnh nghe tôi nói.",
+  "exampleEn": "Calm down and listen.",
+  "key": "bình tĩnh"
+ },
+ {
+  "vi": "Xấu hổ",
+  "en": "cringe",
+  "example": "Tôi cảm thấy rất xấu hổ.",
+  "exampleEn": "I felt very cringe.",
+  "key": "xấu hổ"
+ },
+ {
+  "vi": "trưởng thành",
+  "en": "mature",
+  "example": "Anh ấy trưởng thành mặc dù còn trẻ.",
+  "exampleEn": "He is mature although he is young.",
+  "key": "trưởng thành"
+ },
+ {
+  "vi": "tóc",
+  "en": "hair",
+  "example": "Hôm qua, tôi cắt tóc.",
+  "exampleEn": "Yesterday, I cut my hair.",
+  "key": "tóc"
+ },
+ {
+  "vi": "cũ",
+  "en": "ex",
+  "example": "Cô ấy là bạn gái cũ của tôi.",
+  "exampleEn": "She is my ex.",
+  "key": "cũ"
+ },
+ {
+  "vi": "kiếm tiền",
+  "en": "to earn money",
+  "example": "Anh ấy đã kiếm được rất nhiều tiền.",
+  "exampleEn": "He earned a lot of money.",
+  "key": "kiếm tiền"
+ },
+ {
+  "vi": "ngay lập tức",
+  "en": "immediately",
+  "example": "Dừng lại ngay lập tức!",
+  "exampleEn": "Stop immediately!",
+  "key": "ngay lập tức"
+ },
+ {
+  "vi": "tháng sau",
+  "en": "next month",
+  "example": "Từ tháng sau, tôi sẽ trở thành sinh viên đại học.",
+  "exampleEn": "Ab nächsten Monat werde ich Student sein.",
+  "key": "tháng sau"
+ },
+ {
+  "vi": "Ngày xưa",
+  "en": "in the past, good old days",
+  "example": "Ngày xưa, nơi đây là biển.",
+  "exampleEn": "In the past, there was a beach here.",
+  "key": "ngày xưa"
+ },
+ {
+  "vi": "gần",
+  "en": "close",
+  "example": "Ga tàu gần đây.",
+  "exampleEn": "The subway is nearby",
+  "key": "gần"
+ },
+ {
+  "vi": "vận động",
+  "en": "movement",
+  "example": "Vận động nhiều là tốt cho sức khỏe.",
+  "exampleEn": "Moving a lot is good for your health.",
+  "key": "vận động"
+ },
+ {
+  "vi": "lâu",
+  "en": "long time",
+  "example": "Anh ấy đã nhìn bức tranh đó rất lâu.",
+  "exampleEn": "He looked at the painting for a long time.",
+  "key": "lâu"
+ },
+ {
+  "vi": "Hạnh phúc",
+  "en": "luck",
+  "example": "Tôi rất hạnh phúc vì có những người bạn tốt.",
+  "exampleEn": "I'm really happy because I have many friends.",
+  "key": "hạnh phúc"
+ },
+ {
+  "vi": "rõ",
+  "en": "clear",
+  "example": "Tôi nhớ rất rõ những việc xảy ra vào thời điểm đó",
+  "exampleEn": "I remember clearly the things that happened during that time.",
+  "key": "rõ",
+  "en_alt": "detailed, clear"
+ },
+ {
+  "vi": "phản ứng",
+  "en": "reaction",
+  "example": "Cô ấy đã phản ứng rất tốt.",
+  "exampleEn": "She showed a good reaction.",
+  "key": "phản ứng",
+  "en_alt": "to react"
+ },
+ {
+  "vi": "chúng tôi",
+  "en": "we",
+  "example": "Chúng tôi sẽ kết hôn vào tháng tới.",
+  "exampleEn": "We will marry next month.",
+  "key": "chúng tôi"
+ },
+ {
+  "vi": "dù sao thì",
+  "en": "in any case",
+  "example": "dù sao thì em cũng sẽ nhắn tin cho anh.",
+  "exampleEn": "In any case i will text you.",
+  "key": "dù sao thì"
+ },
+ {
+  "vi": "ích kỷ",
+  "en": "egoistical",
+  "example": "Đừng nói những điều ích kỷ như vậy.",
+  "exampleEn": "Don't say egoistical things like that.",
+  "key": "ích kỷ"
+ },
+ {
+  "vi": "tấn công",
+  "en": "to attack",
+  "example": "Năm 2003, Mỹ đã tấn công Iraq.",
+  "exampleEn": "In 2003, America attacked Iraq.",
+  "key": "tấn công",
+  "en_alt": "to assault, to attack"
+ },
+ {
+  "vi": "cửa sổ",
+  "en": "window",
+  "example": "Hãy mở cửa sổ.",
+  "exampleEn": "Open the window",
+  "key": "cửa sổ"
+ },
+ {
+  "vi": "luôn",
+  "en": "always",
+  "example": "Anh ấy luôn làm việc trong im lặng.",
+  "exampleEn": "He always works in silence",
+  "key": "luôn"
+ },
+ {
+  "vi": "Gần đây",
+  "en": "close, lately",
+  "example": "Gần đây, công việc rất bận rộn.",
+  "exampleEn": "Lately, work has been busy.",
+  "key": "gần đây"
+ },
+ {
+  "vi": "tất cả mọi người",
+  "en": "every person",
+  "example": "",
+  "exampleEn": "",
+  "key": "tất cả mọi người"
+ },
+ {
+  "vi": "sâu",
+  "en": "deep",
+  "example": "Hồ đó rất sâu.",
+  "exampleEn": "This lake is deep.",
+  "key": "sâu"
+ },
+ {
+  "vi": "khác",
+  "en": "some else",
+  "example": "Tôi thích người khác.",
+  "exampleEn": "I like someone else.",
+  "key": "khác"
+ },
+ {
+  "vi": "quyết định",
+  "en": "decision",
+  "example": "Chuyến đi đã được quyết định.",
+  "exampleEn": "The trip was decided.",
+  "key": "quyết định"
+ },
+ {
+  "vi": "một chút",
+  "en": "a bit",
+  "example": "Chờ một chút.",
+  "exampleEn": "Wait a bit.",
+  "key": "một chút"
+ },
+ {
+  "vi": "tổ chức",
+  "en": "to host, take place",
+  "example": "Năm 1998, Thế vận đã được tổ chức tại Nhật Bản.",
+  "exampleEn": "Olympic games took place in Japan in 1998.",
+  "key": "tổ chức"
+ },
+ {
+  "vi": "đứng lên",
+  "en": "to stand up",
+  "example": "",
+  "exampleEn": "",
+  "key": "đứng lên"
+ },
+ {
+  "vi": "hàng xóm",
+  "en": "neighbor",
+  "example": "Nhà hàng xóm có một con chó.",
+  "exampleEn": "Neighbors have a dog.",
+  "key": "hàng xóm"
+ },
+ {
+  "vi": "cửa",
+  "en": "door",
+  "example": "Anh ấy đã mở cửa.",
+  "exampleEn": "He opened the door.",
+  "key": "cửa"
+ },
+ {
+  "vi": "ngón tay",
+  "en": "finger",
+  "example": "Anh ấy có ngón tay to.",
+  "exampleEn": "He has big fingers.",
+  "key": "ngón tay"
+ },
+ {
+  "vi": "kết quả",
+  "en": "result",
+  "example": "Tôi muốn biết kết quả trận đấu sớm.",
+  "exampleEn": "I wanna know the results of the game soon.",
+  "key": "kết quả"
+ },
+ {
+  "vi": "đưa",
+  "en": "to give",
+  "example": "đưa tiền cho tôi.",
+  "exampleEn": "Give me money.",
+  "key": "đưa",
+  "en_alt": "to take along, to bring along"
+ },
+ {
+  "vi": "đường",
+  "en": "street",
+  "example": "Tôi biết con đường này.",
+  "exampleEn": "i know this street",
+  "key": "đường"
+ },
+ {
+  "vi": "lái",
+  "en": "drive",
+  "example": "tôi lái xe ô tô",
+  "exampleEn": "I drive a car.",
+  "key": "lái"
+ },
+ {
+  "vi": "hình",
+  "en": "Form",
+  "example": "Bánh quy này có hình ngôi sao.",
+  "exampleEn": "This cookie has the form of a star.",
+  "key": "hình"
+ },
+ {
+  "vi": "Tôi không biết",
+  "en": "I don't know.",
+  "example": "A: Ai xinh hơn?\nB: Tôi không biết",
+  "exampleEn": "A: Who is prettier.\nB: Don't know.",
+  "key": "tôi không biết"
+ },
+ {
+  "vi": "máu",
+  "en": "blood",
+  "example": "Có máu chảy ra kìa.",
+  "exampleEn": "You bleed.",
+  "key": "máu"
+ },
+ {
+  "vi": "sẵn sàng",
+  "en": "ready",
+  "example": "Bữa ăn đã sẵn sàng.",
+  "exampleEn": "The meal is ready.",
+  "key": "sẵn sàng",
+  "en_alt": "readiness, resolution"
+ },
+ {
+  "vi": "thua",
+  "en": "to lose",
+  "example": "Yamada đã thua Hoàng.",
+  "exampleEn": "Yamada lost to Hoàng.",
+  "key": "thua"
+ },
+ {
+  "vi": "Thực ra",
+  "en": "actually",
+  "example": "Thực ra, tháng tới tôi sẽ về nước.",
+  "exampleEn": "Actually next month I will go back to my home country.",
+  "key": "thực ra"
+ },
+ {
+  "vi": "quần",
+  "en": "pants",
+  "example": "Hôm qua, tôi đã mua quần",
+  "exampleEn": "Yesterday I bought clothes.",
+  "key": "quần"
+ },
+ {
+  "vi": "tuyệt vời",
+  "en": "wonderful, perfect",
+  "example": "Cuốn sách này thật tuyệt vời.",
+  "exampleEn": "This book is wonderful.",
+  "key": "tuyệt vời"
+ },
+ {
+  "vi": "ý thức",
+  "en": "conscious",
+  "example": "Anh ấy đã mất ý thức.",
+  "exampleEn": "He lost conscious.",
+  "key": "ý thức"
+ },
+ {
+  "vi": "vãi",
+  "en": "shit, as hell (slang)",
+  "example": "Hôm nay trời nóng vãi.",
+  "exampleEn": "Today the weather is hot as hell.",
+  "key": "vãi"
+ },
+ {
+  "vi": "bây giờ",
+  "en": "right now",
+  "example": "tôi bây giờ đi gym",
+  "exampleEn": "Ich werde es ihnen vorerst mitteilen.",
+  "key": "bây giờ"
+ },
+ {
+  "vi": "gửi",
+  "en": "to send",
+  "example": "Tôi đã gửi hành lý đến nhà anh ấy.",
+  "exampleEn": "I send a package to his home.",
+  "key": "gửi"
+ },
+ {
+  "vi": "vậy thì",
+  "en": "Then",
+  "example": "vậy thì bạn muốn gì?",
+  "exampleEn": "So what do you want?",
+  "key": "vậy thì"
+ },
+ {
+  "vi": "An tâm",
+  "en": "to be glad",
+  "example": "Nghe vậy, tôi cảm thấy an tâm.",
+  "exampleEn": "Hearing that, I was glad.",
+  "key": "an tâm"
+ },
+ {
+  "vi": "mất",
+  "en": "to loose",
+  "example": "Anh ấy đã mất ba mẹ",
+  "exampleEn": "He lost his parents.",
+  "key": "mất"
+ },
+ {
+  "vi": "hành động",
+  "en": "behaviour",
+  "example": "Tôi không thể hiểu hành động của anh ấy.",
+  "exampleEn": "I dont understand his behaviour",
+  "key": "hành động"
+ },
+ {
+  "vi": "chạm vào",
+  "en": "to touch",
+  "example": "Khi tay em chạm tay anh, tim anh đập thình thịch.",
+  "exampleEn": "When your hands touched mine, my heart beats strong.",
+  "key": "chạm vào"
+ },
+ {
+  "vi": "trước hết",
+  "en": "first of all",
+  "example": "trước hết tôi sẽ đi Hà Nội",
+  "exampleEn": "First of all I will go to Hanoi.",
+  "key": "trước hết"
+ },
+ {
+  "vi": "ít",
+  "en": "a bit",
+  "example": "Năm nay mưa ít.",
+  "exampleEn": "This year it rains little.",
+  "key": "ít"
+ },
+ {
+  "vi": "Trời",
+  "en": "weather, sky",
+  "example": "Trời trong xanh.",
+  "exampleEn": "The sky is clear blue.",
+  "key": "trời"
+ },
+ {
+  "vi": "thành công",
+  "en": "succesful",
+  "example": "Phẫu thuật của bố đã diễn ra thành công.",
+  "exampleEn": "Operation of my dad was succesful.",
+  "key": "thành công"
+ },
+ {
+  "vi": "tin tưởng",
+  "en": "to trust",
+  "example": "Tôi tin tưởng bạn.",
+  "exampleEn": "I trust you.",
+  "key": "tin tưởng"
+ },
+ {
+  "vi": "đỏ",
+  "en": "red",
+  "example": "Tôi đã mua một áo khoác màu đỏ.",
+  "exampleEn": "I bought a red jacket.",
+  "key": "đỏ"
+ },
+ {
+  "vi": "quan trọng",
+  "en": "important",
+  "example": "Cô ấy là người quan trọng đối với tôi.",
+  "exampleEn": "She is a important person for me.",
+  "key": "quan trọng",
+  "en_alt": "important, essential"
+ },
+ {
+  "vi": "để lại",
+  "en": "to leave sth behind",
+  "example": "Cô ấy đã để lại tin nhắn.",
+  "exampleEn": "She left a message.",
+  "key": "để lại"
+ },
+ {
+  "vi": "đỗ",
+  "en": "to park",
+  "example": "Một chiếc xe buýt lớn đang đỗ trên đường.",
+  "exampleEn": "A bus is parking at the street.",
+  "key": "đỗ"
+ },
+ {
+  "vi": "Buổi sáng",
+  "en": "morning",
+  "example": "Tôi dậy lúc 6 giờ sáng.",
+  "exampleEn": "I wake up at 6am.",
+  "key": "buổi sáng"
+ },
+ {
+  "vi": "cuộc sống",
+  "en": "life",
+  "example": "Cuộc sống thật đẹp",
+  "exampleEn": "Life is beautiful.",
+  "key": "cuộc sống",
+  "en_alt": "life, lifestyle"
+ },
+ {
+  "vi": "no",
+  "en": "to be full",
+  "example": "Tôi đã no rồi nên không cần thêm nữa.",
+  "exampleEn": "I'm full so I don't need more food.",
+  "key": "no"
+ },
+ {
+  "vi": "kính",
+  "en": "glasses",
+  "example": "Cô ấy rất hợp với kính.",
+  "exampleEn": "She looks good with glasses",
+  "key": "kính"
+ },
+ {
+  "vi": "mới",
+  "en": "new",
+  "example": "Xe của anh ấy là xe mới.",
+  "exampleEn": "His car is new.",
+  "key": "mới"
+ },
+ {
+  "vi": "Vết thương",
+  "en": "injury",
+  "example": "Vết thương nhẹ như thế này thì không sao đâu.",
+  "exampleEn": "A small injury like this won't affect you.",
+  "key": "vết thương"
+ },
+ {
+  "vi": "tường",
+  "en": "wall",
+  "example": "Có bức tranh treo trên tường.",
+  "exampleEn": "There's a painting on the wall.",
+  "key": "tường"
+ },
+ {
+  "vi": "việc gì",
+  "en": "a problem",
+  "example": "Có việc gì với tôi vậy?",
+  "exampleEn": "You got a problem with me?",
+  "key": "việc gì"
+ },
+ {
+  "vi": "lưng",
+  "en": "back",
+  "example": "Lưng tôi ngứa.",
+  "exampleEn": "My back is itchy",
+  "key": "lưng"
+ },
+ {
+  "vi": "nhận ra",
+  "en": "to recognize",
+  "example": "Tôi đã cắt tóc nhưng chồng tôi không nhận ra.",
+  "exampleEn": "I cut my hair but my husband didn't recognize me.",
+  "key": "nhận ra"
+ },
+ {
+  "vi": "đột nhiên",
+  "en": "suddenly",
+  "example": "có người đột nhiên nói chuyện với em.",
+  "exampleEn": "Suddenly someone talked to me.",
+  "key": "đột nhiên"
+ },
+ {
+  "vi": "Dễ thương",
+  "en": "sweet, cute",
+  "example": "Bạn thật dễ thương.",
+  "exampleEn": "You are really cute.",
+  "key": "dễ thương"
+ },
+ {
+  "vi": "màu",
+  "en": "Farbe",
+  "example": "Áo len màu thật đẹp.",
+  "exampleEn": "Sweater has a beautiful color",
+  "key": "màu"
+ },
+ {
+  "vi": "đồng ý",
+  "en": "to accept",
+  "example": "Bố tôi đã đồng ý cho tôi kết hôn với cô ấy.",
+  "exampleEn": "My dad accepted a marriage with her.",
+  "key": "đồng ý"
+ },
+ {
+  "vi": "đối diện",
+  "en": "opposite site",
+  "example": "Bạn bè của tôi ở bên kia.",
+  "exampleEn": "My friends are on the opposite site.",
+  "key": "đối diện"
+ },
+ {
+  "vi": "tình yêu",
+  "en": "love",
+  "example": "Trẻ em cần tình yêu của cha mẹ.",
+  "exampleEn": "Kids need the love of their parents.",
+  "key": "tình yêu"
+ },
+ {
+  "vi": "Vai",
+  "en": "shoulder",
+  "example": "Vai tôi đau.",
+  "exampleEn": "My shoulder hurts.",
+  "key": "vai"
+ },
+ {
+  "vi": "bạn bè",
+  "en": "friends, comrades",
+  "example": "Anh ấy có nhiều bạn bè.",
+  "exampleEn": "He has many friends.",
+  "key": "bạn bè"
+ },
+ {
+  "vi": "không kìm",
+  "en": "uncontrollable",
+  "example": "Tôi vui đến mức không kìm được nước mắt.",
+  "exampleEn": "I was so happy, that I couldn't control my tears.",
+  "key": "không kìm"
+ },
+ {
+  "vi": "hầu như",
+  "en": "almost",
+  "example": "Tôi hầu như không có tiền.",
+  "exampleEn": "I almost have no money.",
+  "key": "hầu như"
+ },
+ {
+  "vi": "Tự nhiên",
+  "en": "suddenly",
+  "example": "Anh ấy tự nhiên chạy đi.",
+  "exampleEn": "He suddenly began running.",
+  "key": "tự nhiên"
+ },
+ {
+  "vi": "bản thân",
+  "en": "self",
+  "example": "Đừng nghi ngờ bản thân mình.",
+  "exampleEn": "Don't doubt yourself.",
+  "key": "bản thân",
+  "en_alt": "oneself"
+ },
+ {
+  "vi": "một lần nữa",
+  "en": "one more time",
+  "example": "Anh ấy đã trở lại đây một lần nữa.",
+  "exampleEn": "He came back one more time.",
+  "key": "một lần nữa",
+  "en_alt": "once again"
+ },
+ {
+  "vi": "Im lặng",
+  "en": "quiet",
+  "example": "Anh ấy rất im lặng.",
+  "exampleEn": "He is very quiet.",
+  "key": "im lặng"
+ },
+ {
+  "vi": "bay",
+  "en": "fly",
+  "example": "Chim đang bay.",
+  "exampleEn": "A bird flies.",
+  "key": "bay"
+ },
+ {
+  "vi": "trắng",
+  "en": "white",
+  "example": "Anh ấy có hàm răng trắng.",
+  "exampleEn": "His teeth are white.",
+  "key": "trắng"
+ },
+ {
+  "vi": "gật đầu",
+  "en": "to nod",
+  "example": "Cô ấy gật đầu đồng ý.",
+  "exampleEn": "She showed agreement with a nod.",
+  "key": "gật đầu"
+ },
+ {
+  "vi": "ngủ",
+  "en": "to sleep",
+  "example": "Hôm qua tôi đã ngủ 8 tiếng.",
+  "exampleEn": "I slept for eight hours yesterday.",
+  "key": "ngủ"
+ },
+ {
+  "vi": "Món ăn",
+  "en": "cooking, cuisine",
+  "example": "Đây là một món ăn Việt Nam.",
+  "exampleEn": "This is a Viet dish.",
+  "key": "món ăn"
+ },
+ {
+  "vi": "Khi còn nhỏ",
+  "en": "as a kid",
+  "example": "Khi còn nhỏ, tôi thường chơi ở công viên đó.",
+  "exampleEn": "I often played in that park when I was a kid.",
+  "key": "khi còn nhỏ"
+ },
+ {
+  "vi": "trung thực",
+  "en": "honest, upright",
+  "example": "Cô ấy rất trung thực.",
+  "exampleEn": "She's very honest.",
+  "key": "trung thực"
+ },
+ {
+  "vi": "đẹp",
+  "en": "beautiful",
+  "example": "Bức tranh này đẹp.",
+  "exampleEn": "This picture is beautiful.",
+  "key": "đẹp"
+ },
+ {
+  "vi": "ngọt ngào",
+  "en": "sweet",
+  "example": "Bánh này ngọt quá.",
+  "exampleEn": "This cake is too sweet.",
+  "key": "ngọt ngào"
+ },
+ {
+  "vi": "cổ",
+  "en": "neck",
+  "example": "James Bond có một cái cổ rất khỏe",
+  "exampleEn": "James Bond has a strong neck.",
+  "key": "cổ"
+ },
+ {
+  "vi": "Cách",
+  "en": "method, way",
+  "example": "Hãy chỉ cho tôi một cách học tiếng Việt tốt.",
+  "exampleEn": "Please teach me a way to get good at Vietnamese.",
+  "key": "cách"
+ },
+ {
+  "vi": "chậm",
+  "en": "slow, late",
+  "example": "Chiếc xe phía trước chạy rất chậm.",
+  "exampleEn": "The car in front is very slow.",
+  "key": "chậm"
+ },
+ {
+  "vi": "rừng",
+  "en": "thick woods, forest",
+  "example": "Tôi thích đi dạo trong rừng.",
+  "exampleEn": "I like to walk in the forest.",
+  "key": "rừng"
+ },
+ {
+  "vi": "năng lực",
+  "en": "ability, capacity",
+  "example": "Anh ấy là một nhân viên có năng lực.",
+  "exampleEn": "He's a capable employee.",
+  "key": "năng lực"
+ },
+ {
+  "vi": "run",
+  "en": "to tremble, to shake",
+  "example": "Anh ấy run vì lạnh.",
+  "exampleEn": "He was cold and shivering.",
+  "key": "run"
+ },
+ {
+  "vi": "kỳ vọng",
+  "en": "expectation, anticipation",
+  "example": "Mọi người đang đặt kỳ vọng vào chúng tôi.",
+  "exampleEn": "Everyone has expectations of us.",
+  "key": "kỳ vọng"
+ },
+ {
+  "vi": "gây ra",
+  "en": "to bring about, to cause",
+  "example": "Anh đã gây ra một vụ bạo lực.",
+  "exampleEn": "I caused a violent incident.",
+  "key": "gây ra"
+ },
+ {
+  "vi": "đánh thức",
+  "en": "to wake someone up",
+  "example": "Hãy đánh thức tôi vào lúc 6 giờ sáng mai.",
+  "exampleEn": "Please wake me up tomorrow at six o'clock.",
+  "key": "đánh thức"
+ },
+ {
+  "vi": "nghe",
+  "en": "ear, hearing",
+  "example": "Cô ấy nghe không rõ.",
+  "exampleEn": "Her hearing isn't very good.",
+  "key": "nghe"
+ },
+ {
+  "vi": "sinh",
+  "en": "to be born",
+  "example": "Bạn tôi vừa sinh con.",
+  "exampleEn": "My friend had a baby.",
+  "key": "sinh"
+ },
+ {
+  "vi": "di chuyển",
+  "en": "movement, shift",
+  "example": "Chúng tôi di chuyển bằng xe thuê.",
+  "exampleEn": "We traveled around by a rental car.",
+  "key": "di chuyển"
+ },
+ {
+  "vi": "vướng",
+  "en": "obstacle, hindrance",
+  "example": "Cái hành lý lớn này rất vướng",
+  "exampleEn": "This big luggage is a big hindrance.",
+  "key": "vướng"
+ },
+ {
+  "vi": "chơi",
+  "en": "to play",
+  "example": "Các em nhỏ đang chơi ở công viên.",
+  "exampleEn": "The children are playing in the park.",
+  "key": "chơi"
+ },
+ {
+  "vi": "mặc",
+  "en": "to wear, to put on",
+  "example": "Hôm nay tôi mặc bộ đồ vest.",
+  "exampleEn": "I'm wearing a suit today.",
+  "key": "mặc"
+ },
+ {
+  "vi": "nhiều thứ",
+  "en": "various, in various ways",
+  "example": "Anh ấy biết nhiều thứ.",
+  "exampleEn": "He knows about a lot of things.",
+  "key": "nhiều thứ"
+ },
+ {
+  "vi": "đứng dậy",
+  "en": "to stand up",
+  "example": "Anh ấy đột nhiên đứng dậy.",
+  "exampleEn": "He suddenly stood up.",
+  "key": "đứng dậy"
+ },
+ {
+  "vi": "tìm thấy",
+  "en": "to be found, to be caught",
+  "example": "Tôi không tìm thấy kính của tôi.",
+  "exampleEn": "I can't find my glasses.",
+  "key": "tìm thấy"
+ },
+ {
+  "vi": "xuống",
+  "en": "to get off, to go down",
+  "example": "Tôi xuống xe buýt ở đây.",
+  "exampleEn": "I'm getting off the bus here.",
+  "key": "xuống"
+ },
+ {
+  "vi": "Tệ",
+  "en": "to be bad, terrible",
+  "example": "Bài kiểm tra hôm qua điểm rất tệ.",
+  "exampleEn": "I got a terrible score on yesterday's test.",
+  "key": "tệ"
+ },
+ {
+  "vi": "ngược lại",
+  "en": "opposite",
+  "example": "Ga tàu ở hướng ngược lại.",
+  "exampleEn": "The station is in the opposite direction.",
+  "key": "ngược lại"
+ },
+ {
+  "vi": "giải thích",
+  "en": "to explain",
+  "example": "Tôi hiểu rõ lời giải thích của anh ấy.",
+  "exampleEn": "I was able to accept his explanation.",
+  "key": "giải thích"
+ },
+ {
+  "vi": "thưởng thức",
+  "en": "to enjoy",
+  "example": "Hôm nay tôi muốn thưởng thức thời gian một mình.",
+  "exampleEn": "Today I would like to enjoy some alone time.",
+  "key": "thưởng thức"
+ },
+ {
+  "vi": "tụ tập",
+  "en": "to gather, to be collected",
+  "example": "Mọi người đang tụ tập trước ga tàu.",
+  "exampleEn": "Lots of people are gathered in front of the station.",
+  "key": "tụ tập"
+ },
+ {
+  "vi": "con cái",
+  "en": "kids",
+  "example": "Đừng quá quan tâm đến con cái.",
+  "exampleEn": "You shouldn't give kids too much attention.",
+  "key": "con cái"
+ },
+ {
+  "vi": "Vua",
+  "en": "king",
+  "example": "Tôi đã tham quan lăng mộ của nhà vua.",
+  "exampleEn": "I visited the royal grave.",
+  "key": "vua"
+ },
+ {
+  "vi": "giữa chừng",
+  "en": "on the way, half way",
+  "example": "Hãy nghỉ ngơi khoảng 30 phút giữa chừng.",
+  "exampleEn": "Let's take a rest on the way for about 30 minutes.",
+  "key": "giữa chừng"
+ },
+ {
+  "vi": "cuối",
+  "en": "end",
+  "example": "Tôi sẽ về nước vào cuối tháng này.",
+  "exampleEn": "I will return to my country at the end of this month.",
+  "key": "cuối"
+ },
+ {
+  "vi": "biển",
+  "en": "sea, ocean",
+  "example": "Biển rộng và lớn.",
+  "exampleEn": "The sea is vast and wide.",
+  "key": "biển"
+ },
+ {
+  "vi": "từ bỏ",
+  "en": "to give up, to abandon",
+  "example": "Đừng dễ dàng từ bỏ bất cứ điều gì.",
+  "exampleEn": "You mustn't give up on everything so easily.",
+  "key": "từ bỏ"
+ },
+ {
+  "vi": "nhắm",
+  "en": "to aim, to be after",
+  "example": "Năm tới, chúng tôi sẽ nhắm đến chức vô địch.",
+  "exampleEn": "We will aim for a victory next year.",
+  "key": "nhắm"
+ },
+ {
+  "vi": "hiếm",
+  "en": "rare, uncommon",
+  "example": "Một viên kim cương lớn như thế này rất hiếm.",
+  "exampleEn": "A diamond big like this is rare.",
+  "key": "hiếm"
+ },
+ {
+  "vi": "kết hôn",
+  "en": "marriage",
+  "example": "Tháng tới, chị gái tôi sẽ kết hôn.",
+  "exampleEn": "My older sister is getting married next month.",
+  "key": "kết hôn"
+ },
+ {
+  "vi": "mạnh",
+  "en": "intense, violent",
+  "example": "Mưa đang rơi rất mạnh.",
+  "exampleEn": "A very heavy rain is falling.",
+  "key": "mạnh"
+ },
+ {
+  "vi": "mệt mỏi",
+  "en": "to get tired",
+  "example": "Tôi mệt mỏi và choáng.",
+  "exampleEn": "I'm tired and feel dizzy.",
+  "key": "mệt mỏi"
+ },
+ {
+  "vi": "bỏ",
+  "en": "to throw away",
+  "example": "Đừng bỏ loại rau này.",
+  "exampleEn": "Please don't throw these vegetables away.",
+  "key": "bỏ"
+ },
+ {
+  "vi": "thoải mái",
+  "en": "leisure, relaxed, free",
+  "example": "Tôi muốn sống một cuộc sống thoải mái",
+  "exampleEn": "I want to spend my time living leisurely/free.",
+  "key": "thoải mái",
+  "en_alt": "easy, comfortable"
+ },
+ {
+  "vi": "bữa ăn",
+  "en": "meal, dinner",
+  "example": "Tuần tới chúng ta hãy cùng nhau đi ăn nhé.",
+  "exampleEn": "Let's have a meal with everyone next week.",
+  "key": "bữa ăn"
+ },
+ {
+  "vi": "Câu trả lời",
+  "en": "answer, response",
+  "example": "Tôi không biết câu trả lời.",
+  "exampleEn": "I don't know the answer.",
+  "key": "câu trả lời"
+ },
+ {
+  "vi": "gió",
+  "en": "wind",
+  "example": "Hôm nay gió thổi mạnh.",
+  "exampleEn": "The wind is strong today.",
+  "key": "gió"
+ },
+ {
+  "vi": "đen",
+  "en": "black, dark",
+  "example": "Cô ấy mặc váy đen.",
+  "exampleEn": "She's wearing a black dress.",
+  "key": "đen"
+ },
+ {
+  "vi": "đủ",
+  "en": "to be enough, to be sufficient",
+  "example": "Tôi không đủ tiền.",
+  "exampleEn": "There's not quite enough money.",
+  "key": "đủ"
+ },
+ {
+  "vi": "tương lai",
+  "en": "future",
+  "example": "Không ai biết được tương lai.",
+  "exampleEn": "Nobody knows the future.",
+  "key": "tương lai"
+ },
+ {
+  "vi": "hoa",
+  "en": "flower",
+  "example": "Mẹ tôi thích hoa.",
+  "exampleEn": "My mother likes flowers.",
+  "key": "hoa"
+ },
+ {
+  "vi": "nước mắt",
+  "en": "tear",
+  "example": "Nước mắt tôi chảy dài trên má.",
+  "exampleEn": "My tears shed down my cheeks.",
+  "key": "nước mắt"
+ },
+ {
+  "vi": "không khí",
+  "en": "atmosphere, mood",
+  "example": "Đây là một cửa hàng có không khí rất tốt.",
+  "exampleEn": "The shop has a really good atmosphere.",
+  "key": "không khí"
+ },
+ {
+  "vi": "muốn",
+  "en": "to want sth, desire for sth",
+  "example": "Anh ấy muốn kết hôn với tôi.",
+  "exampleEn": "He hopes to marry me.",
+  "key": "muốn"
+ },
+ {
+  "vi": "hồi hộp",
+  "en": "tension, strain, be nervous",
+  "example": "Hôm qua, tôi rất hồi hộp khi phát biểu.",
+  "exampleEn": "I was really nervous during my speech yesterday.",
+  "key": "hồi hộp",
+  "en_alt": "excitement, nervous"
+ },
+ {
+  "vi": "Cứu",
+  "en": "to save",
+  "example": "Cô ấy đã được một người lạ cứu.",
+  "exampleEn": "She was saved by a stranger.",
+  "key": "cứu"
+ },
+ {
+  "vi": "tránh",
+  "en": "to avoid, to evade",
+  "example": "Cô ấy đang tránh tôi từ hôm qua.",
+  "exampleEn": "She avoids me since yesterday.",
+  "key": "tránh"
+ },
+ {
+  "vi": "thịt",
+  "en": "flesh, meat",
+  "example": "Thịt chín rồi.",
+  "exampleEn": "The meat is cooked.",
+  "key": "thịt"
+ },
+ {
+  "vi": "Liên lạc",
+  "en": "connection, communication",
+  "example": "Tôi sẽ liên lạc sau khi kết thúc công việc.",
+  "exampleEn": "I'll contact you when I finish the job.",
+  "key": "liên lạc",
+  "en_alt": "get in touch, contact"
+ },
+ {
+  "vi": "bắn",
+  "en": "to emit, to set free, to shoot (e.g. an arrow or bullet)",
+  "example": "Tôi đã bắn pháo hoa.",
+  "exampleEn": "I shot the firework.",
+  "key": "bắn"
+ },
+ {
+  "vi": "Người đó",
+  "en": "those people",
+  "example": "Người đó thật sự rất thú vị.",
+  "exampleEn": "Those people are really interesting.",
+  "key": "người đó",
+  "en_alt": "the person in question"
+ },
+ {
+  "vi": "lặp lại",
+  "en": "to repeat",
+  "example": "Cô ấy đã lặp lại cùng một sai lầm.",
+  "exampleEn": "She repeated the same mistake.",
+  "key": "lặp lại"
+ },
+ {
+  "vi": "Hội trường",
+  "en": "the hall",
+  "example": "Hội trường này có âm thanh vang rất tốt.",
+  "exampleEn": "Sounds carry well in that hall.",
+  "key": "hội trường"
+ },
+ {
+  "vi": "đáng tiếc",
+  "en": "regretful, disappointing",
+  "example": "Trận đấu đó đã kết thúc với kết quả đáng tiếc.",
+  "exampleEn": "The result of the game was disappointing.",
+  "key": "đáng tiếc"
+ },
+ {
+  "vi": "theo đuổi",
+  "en": "to chase, to pursue",
+  "example": "Cảnh sát đã đuổi theo người đàn ông khả nghi.",
+  "exampleEn": "The police officer went after the suspicious man.",
+  "key": "theo đuổi"
+ },
+ {
+  "vi": "xinh",
+  "en": "beautiful, clean",
+  "example": "Linh là một người xinh.",
+  "exampleEn": "Linh is a beautiful person.",
+  "key": "xinh"
+ },
+ {
+  "vi": "trẻ",
+  "en": "young",
+  "example": "Anh ấy còn trẻ.",
+  "exampleEn": "He's still young.",
+  "key": "trẻ"
+ },
+ {
+  "vi": "ý tưởng",
+  "en": "thought, view",
+  "example": "Đó là một ý tưởng hay.",
+  "exampleEn": "That's a good idea.",
+  "key": "ý tưởng"
+ },
+ {
+  "vi": "quá khứ",
+  "en": "the past",
+  "example": "Đó là chuyện của quá khứ.",
+  "exampleEn": "That's in the past now.",
+  "key": "quá khứ"
+ },
+ {
+  "vi": "người",
+  "en": "human",
+  "example": "Tôi cảm thấy có người ở phía sau.",
+  "exampleEn": "I sensed someone behind.",
+  "key": "người"
+ },
+ {
+  "vi": "thực tế",
+  "en": "reality, actuality",
+  "example": "Thực tế là khó khăn.",
+  "exampleEn": "Reality is hard.",
+  "key": "thực tế"
+ },
+ {
+  "vi": "Chiều dài",
+  "en": "side, width across",
+  "example": "Chiều dài ngang là 1 mét.",
+  "exampleEn": "Its width is one meter.",
+  "key": "chiều dài"
+ },
+ {
+  "vi": "câu hỏi",
+  "en": "question",
+  "example": "Hãy đọc kỹ câu hỏi.",
+  "exampleEn": "Please read the questions carefully.",
+  "key": "câu hỏi",
+  "en_alt": "question, doubt"
+ },
+ {
+  "vi": "quan tâm",
+  "en": "interest",
+  "example": "Tôi quan tâm đến lịch sử.",
+  "exampleEn": "I'm interested in history.",
+  "key": "quan tâm"
+ },
+ {
+  "vi": "đường dài",
+  "en": "distance, interval",
+  "example": "Họ đã đi bộ một đường dài.",
+  "exampleEn": "They kept walking a long distance.",
+  "key": "đường dài"
+ },
+ {
+  "vi": "làm xong",
+  "en": "to end, to finish",
+  "example": "Cuối cùng cũng làm xong bài tập",
+  "exampleEn": "At last I have finished my homework.",
+  "key": "làm xong"
+ },
+ {
+  "vi": "tốn tiền",
+  "en": "to cost money",
+  "example": "Điều này tốn khá nhiều tiền.",
+  "exampleEn": "This cost quite a bit of money.",
+  "key": "tốn tiền"
+ },
+ {
+  "vi": "Tối qua",
+  "en": "last night, last evening",
+  "example": "Tối qua, tôi đã nhìn thấy một ngôi sao băng.",
+  "exampleEn": "I saw a shooting star last night.",
+  "key": "tối qua"
+ },
+ {
+  "vi": "thiên nhiên",
+  "en": "nature",
+  "example": "Hãy cùng nhau bảo vệ thiên nhiên.",
+  "exampleEn": "Let's all work to protect Nature.",
+  "key": "thiên nhiên"
+ },
+ {
+  "vi": "nhìn ra ngoài",
+  "en": "to look out, to gaze",
+  "example": "Con mèo đang nhìn ra ngoài cửa sổ.",
+  "exampleEn": "The cat is at the window staring outside.",
+  "key": "nhìn ra ngoài"
+ },
+ {
+  "vi": "như trước",
+  "en": "as before",
+  "example": "Anh ấy vẫn bận rộn như trước.",
+  "exampleEn": "He is busy as usual.",
+  "key": "như trước"
+ },
+ {
+  "vi": "thường",
+  "en": "usual, ordinary",
+  "example": "Tôi thường mặc áo thun và quần jean.",
+  "exampleEn": "I usually wear a T-shirt and jeans.",
+  "key": "thường"
+ },
+ {
+  "vi": "vác",
+  "en": "to carry",
+  "example": "Hãy vác giúp tôi cái túi này.",
+  "exampleEn": "Please carry this luggage along, too.",
+  "key": "vác"
+ },
+ {
+  "vi": "buông tay",
+  "en": "to separate (literally: to detach hands)",
+  "example": "Đừng buông tay trẻ em.",
+  "exampleEn": "Don't let go of your child's hand.",
+  "key": "buông tay"
+ },
+ {
+  "vi": "má",
+  "en": "cheek",
+  "example": "Cô ấy có má hồng.",
+  "exampleEn": "She has red cheeks.",
+  "key": "má"
+ },
+ {
+  "vi": "đúng",
+  "en": "correct",
+  "example": "Tôi không biết câu trả lời này có đúng hay không.",
+  "exampleEn": "I don't know if this answer is correct or not.",
+  "key": "đúng"
+ },
+ {
+  "vi": "Tự do",
+  "en": "freedom, free",
+  "example": "Cuộc sống ở Nhật Bản rất tự do.",
+  "exampleEn": "Life in Japan is very free.",
+  "key": "tự do"
+ },
+ {
+  "vi": "Vũ khí",
+  "en": "weapon, arms",
+  "example": "Hãy mang theo vũ khí của bạn.",
+  "exampleEn": "Bring your weapons.",
+  "key": "vũ khí"
+ },
+ {
+  "vi": "nói",
+  "en": "to tell, to talk",
+  "example": "Hãy cùng nói chuyện thật nhiều vào tối nay nhé.",
+  "exampleEn": "Let's talk a lot tonight.",
+  "key": "nói"
+ },
+ {
+  "vi": "mang đến",
+  "en": "to bring",
+  "example": "Hãy mang ghế đến đây.",
+  "exampleEn": "Please bring the chair here.",
+  "key": "mang đến"
+ },
+ {
+  "vi": "nhìn lên",
+  "en": "to look up",
+  "example": "Tôi nhìn lên bầu trời.",
+  "exampleEn": "I looked up at the sky.",
+  "key": "nhìn lên"
+ },
+ {
+  "vi": "cây",
+  "en": "tree",
+  "example": "Có cây trong vườn.",
+  "exampleEn": "There is a tree in the yard.",
+  "key": "cây"
+ },
+ {
+  "vi": "phiền phức",
+  "en": "annoying, troublesome",
+  "example": "Công ty có chuyện phiền phức xảy ra.",
+  "exampleEn": "There was some trouble at the office.",
+  "key": "phiền phức"
+ },
+ {
+  "vi": "tự tin",
+  "en": "self-confidence",
+  "example": "Khuôn mặt của người đó tràn đầy sự tự tin.",
+  "exampleEn": "That person's face is reflects confidence.",
+  "key": "tự tin"
+ },
+ {
+  "vi": "thu thập",
+  "en": "to gather, to collect",
+  "example": "Tôi thu thập bưu thiếp cho vui.",
+  "exampleEn": "I collect postcards for fun.",
+  "key": "thu thập"
+ },
+ {
+  "vi": "vẫy",
+  "en": "wave, shake",
+  "example": "Con chó đang vẫy đuôi.",
+  "exampleEn": "The dog is wagging its tail.",
+  "key": "vẫy"
+ },
+ {
+  "vi": "mời",
+  "en": "to invite, to ask out",
+  "example": "Tôi đã mời cô ấy đi hẹn hò.",
+  "exampleEn": "I asked her out on a date.",
+  "key": "mời"
+ },
+ {
+  "vi": "làng",
+  "en": "village",
+  "example": "Tôi đến từ làng bên cạnh.",
+  "exampleEn": "I came from the next village over.",
+  "key": "làng"
+ },
+ {
+  "vi": "cốc",
+  "en": "glass, cup classifier",
+  "example": "Không đủ cốc.",
+  "exampleEn": "There are not enough glasses.",
+  "key": "cốc"
+ },
+ {
+  "vi": "Thật sự",
+  "en": "really, truly",
+  "example": "Tôi thật sự thích bạn.",
+  "exampleEn": "I really like you.",
+  "key": "thật sự"
+ },
+ {
+  "vi": "Từ chối",
+  "en": "to refuse, to turn down",
+  "example": "Tôi đã từ chối lời cầu hôn của anh ấy.",
+  "exampleEn": "I turned down his marriage proposal.",
+  "key": "từ chối"
+ },
+ {
+  "vi": "tốt nhất",
+  "en": "best, supreme",
+  "example": "Đây là kết quả tốt nhất từ trước đến nay.",
+  "exampleEn": "I got my best results so far.",
+  "key": "tốt nhất"
+ },
+ {
+  "vi": "trực tiếp",
+  "en": "directly",
+  "example": "Hãy trực tiếp hỏi anh ấy.",
+  "exampleEn": "Ask him directly.",
+  "key": "trực tiếp"
+ },
+ {
+  "vi": "nổi",
+  "en": "to float",
+  "example": "Có một chiếc thuyền đang nổi trên biển.",
+  "exampleEn": "The boat is floating off the coast.",
+  "key": "nổi"
+ },
+ {
+  "vi": "rời khỏi",
+  "en": "to leave",
+  "example": "Anh ấy đã rời khỏi nhóm.",
+  "exampleEn": "He left the group.",
+  "key": "rời khỏi"
+ },
+ {
+  "vi": "vô dụng",
+  "en": "no good, loser",
+  "example": "Anh ấy là một người đàn ông vô dụng.",
+  "exampleEn": "He's a loser.",
+  "key": "vô dụng"
+ },
+ {
+  "vi": "điểm",
+  "en": "point, mark",
+  "example": "Điểm thi hôm qua không tốt.",
+  "exampleEn": "My score on yesterday's test wasn't good.",
+  "key": "điểm"
+ },
+ {
+  "vi": "vẽ",
+  "en": "to depict, to describe, to draw",
+  "example": "Anh ấy vẽ người rất giỏi.",
+  "exampleEn": "He is good at drawing people.",
+  "key": "vẽ"
+ },
+ {
+  "vi": "bỏ qua",
+  "en": "ignoring, disregarding",
+  "example": "Ý kiến của anh ấy đã bị bỏ qua.",
+  "exampleEn": "His opinion was disregarded.",
+  "key": "bỏ qua"
+ },
+ {
+  "vi": "học sinh",
+  "en": "pupil, student",
+  "example": "Lớp này có 30 học sinh.",
+  "exampleEn": "There are 30 students in this class.",
+  "key": "học sinh"
+ },
+ {
+  "vi": "chịu đựng",
+  "en": "to withstand, to endure",
+  "example": "Tòa nhà này có thể chịu được động đất lớn không?",
+  "exampleEn": "Would this building be able to withstand a large earthquake?",
+  "key": "chịu đựng"
+ },
+ {
+  "vi": "vị trí",
+  "en": "standpoint, position",
+  "example": "Cô ấy không hiểu vị trí của mình.",
+  "exampleEn": "She doesn't understand her position.",
+  "key": "vị trí"
+ },
+ {
+  "vi": "Chào hỏi",
+  "en": "greeting",
+  "example": "Luôn chào hỏi một cách vui vẻ.",
+  "exampleEn": "I always greet people enthusiastically.",
+  "key": "chào hỏi"
+ },
+ {
+  "vi": "ý kiến",
+  "en": "consultation, advice",
+  "example": "Tôi muốn hỏi ý kiến.",
+  "exampleEn": "I'd like to get your advice on something.",
+  "key": "ý kiến"
+ },
+ {
+  "vi": "tập",
+  "en": "practice, training",
+  "example": "Con gái tôi tập violin.",
+  "exampleEn": "My daughter is practices the violin.",
+  "key": "tập"
+ },
+ {
+  "vi": "lãng phí",
+  "en": "wasteful, useless",
+  "example": "Tôi không mua sắm lãng phí",
+  "exampleEn": "I don't do wasteful shopping.",
+  "key": "lãng phí"
+ },
+ {
+  "vi": "mang",
+  "en": "to carry",
+  "example": "Anh ấy đang mang một túi hành lý lớn.",
+  "exampleEn": "He is carrying some large luggage.",
+  "key": "mang"
+ },
+ {
+  "vi": "ôm",
+  "en": "to hug, to hold in one's arms",
+  "example": "Bà nội đang ôm con mèo.",
+  "exampleEn": "Grandma is holding a cat.",
+  "key": "ôm"
+ },
+ {
+  "vi": "hiện tại",
+  "en": "present time, now",
+  "example": "Nhiệt độ hiện tại là 30 độ.",
+  "exampleEn": "The current temperature is 30 degrees.",
+  "key": "hiện tại"
+ },
+ {
+  "vi": "sáng lên",
+  "en": "to glitter, to shine",
+  "example": "Đôi mắt cô ấy đang sáng lên vì niềm vui.",
+  "exampleEn": "Her eyes are shining with delight.",
+  "key": "sáng lên"
+ },
+ {
+  "vi": "sốt",
+  "en": "fever",
+  "example": "Từ hôm qua tôi bị sốt.",
+  "exampleEn": "I have a fever since yesterday.",
+  "key": "sốt"
+ },
+ {
+  "vi": "sống",
+  "en": "to live, to make a living",
+  "example": "Tôi muốn sống ở Việt Nam.",
+  "exampleEn": "I want to live in Vietnam.",
+  "key": "sống"
+ },
+ {
+  "vi": "trải nghiệm",
+  "en": "to experience",
+  "example": "Khi còn trẻ, hãy trải nghiệm nhiều điều khác nhau.",
+  "exampleEn": "I will experience a lot when I am young.",
+  "key": "trải nghiệm"
+ },
+ {
+  "vi": "hài lòng",
+  "en": "satisfaction",
+  "example": "Anh ấy có vẻ hài lòng với kết quả.",
+  "exampleEn": "He seems to be satisfied with the result.",
+  "key": "hài lòng"
+ },
+ {
+  "vi": "Ngon",
+  "en": "tasty",
+  "example": "Bánh này ngon quá.",
+  "exampleEn": "This cake is yummy.",
+  "key": "ngon"
+ },
+ {
+  "vi": "nắm",
+  "en": "to grab",
+  "example": "Cô ấy nắm tay tôi.",
+  "exampleEn": "She grabbed my hand.",
+  "key": "nắm"
+ },
+ {
+  "vi": "đẹp trai",
+  "en": "handsome",
+  "example": "Tôi đã gặp một chàng trai trẻ rất đẹp trai.",
+  "exampleEn": "I met a good-looking young man.",
+  "key": "đẹp trai"
+ },
+ {
+  "vi": "bố mẹ",
+  "en": "parents (literally \"father mother\")",
+  "example": "Tình yêu của bố mẹ thật đáng quý.",
+  "exampleEn": "We're grateful for our parents' love.",
+  "key": "bố mẹ"
+ },
+ {
+  "vi": "Thời đại",
+  "en": "period, age",
+  "example": "Bây giờ là thời đại của robot.",
+  "exampleEn": "Now is the age of working robots.",
+  "key": "thời đại"
+ },
+ {
+  "vi": "khó chịu",
+  "en": "painful, uncomfortable",
+  "example": "Ăn quá nhiều nên bụng khó chịu.",
+  "exampleEn": "I have eaten too much and my stomach hurts.",
+  "key": "khó chịu"
+ },
+ {
+  "vi": "sáng sủa",
+  "en": "bright",
+  "example": "Khi bật đèn, phòng sẽ sáng sủa hơn.",
+  "exampleEn": "If you turn the lights on, it gets bright.",
+  "key": "sáng sủa"
+ },
+ {
+  "vi": "vuốt ve",
+  "en": "to pat, to stroke",
+  "example": "Tôi vuốt ve đầu con mèo.",
+  "exampleEn": "I patted the cat's head.",
+  "key": "vuốt ve"
+ },
+ {
+  "vi": "để",
+  "en": "to put somewhere",
+  "example": "Tôi sẽ để ô ở cửa.",
+  "exampleEn": "I'll put my umbrella by the door.",
+  "key": "để"
+ },
+ {
+  "vi": "Đẩy",
+  "en": "to push, to press down",
+  "example": "Đẩy từ phía sau rất nguy hiểm.",
+  "exampleEn": "Pushing from behind is dangerous.",
+  "key": "đẩy"
+ },
+ {
+  "vi": "che",
+  "en": "to be blocked, hidden",
+  "example": "Mặt trời bị mây che khuất.",
+  "exampleEn": "The sun was blocked by clouds.",
+  "key": "che"
+ },
+ {
+  "vi": "chúng ta",
+  "en": "we",
+  "example": "Hôm nay, chúng ta sẽ nói về robot.",
+  "exampleEn": "Everyone, today we will discuss about robots.",
+  "key": "chúng ta"
+ },
+ {
+  "vi": "Lửa",
+  "en": "fire",
+  "example": "Tắt lửa đi.",
+  "exampleEn": "Put the fire out.",
+  "key": "lửa"
+ },
+ {
+  "vi": "nến",
+  "en": "candle",
+  "example": "thắp nến.",
+  "exampleEn": "Lit the candle.",
+  "key": "nến"
+ },
+ {
+  "vi": "lạc đường",
+  "en": "to get lost",
+  "example": "Tôi bị lạc đường.",
+  "exampleEn": "I lost my way.",
+  "key": "lạc đường"
+ },
+ {
+  "vi": "cơ hội",
+  "en": "chance, opportunity, occasion",
+  "example": "Gần đây, tôi có nhiều cơ hội uống rượu hơn.",
+  "exampleEn": "These days, I have more occasions to drink alcohol.",
+  "key": "cơ hội"
+ },
+ {
+  "vi": "ngắn",
+  "en": "short, brief",
+  "example": "Lala có tóc ngắn.",
+  "exampleEn": "Lala's hair is short.",
+  "key": "ngắn"
+ },
+ {
+  "vi": "trở thành",
+  "en": "to become someone/something",
+  "example": "Tôi đang muốn trở thành một đầu bếp.",
+  "exampleEn": "I intend on becoming a cook.",
+  "key": "trở thành"
+ },
+ {
+  "vi": "chịu",
+  "en": "to control, to hold in",
+  "example": "Tôi không thể chịu đựng được nữa.",
+  "exampleEn": "This is the limit of my self-control.",
+  "key": "chịu"
+ },
+ {
+  "vi": "ngôi sao",
+  "en": "star, planet",
+  "example": "Tối nay có thể nhìn thấy rõ các vì ngôi sao.",
+  "exampleEn": "You can see the stars well tonight.",
+  "key": "ngôi sao"
+ },
+ {
+  "vi": "rõ ràng",
+  "en": "clear, obvious",
+  "example": "Rõ ràng là anh sai.",
+  "exampleEn": "It's clearly your fault.",
+  "key": "rõ ràng"
+ },
+ {
+  "vi": "tập trung",
+  "en": "concentration, convergence",
+  "example": "Hãy tập trung vào việc học.",
+  "exampleEn": "Concentrate on studying.",
+  "key": "tập trung"
+ },
+ {
+  "vi": "nhạt",
+  "en": "weak flavor",
+  "example": "Món ăn này nhạt quá.",
+  "exampleEn": "This food is flavored lightly.",
+  "key": "nhạt"
+ },
+ {
+  "vi": "mong muốn",
+  "en": "to wish, to ask a favor, to pray",
+  "example": "Tôi mong anh ấy sẽ khỏe lại.",
+  "exampleEn": "I'm praying that he gets well.",
+  "key": "mong muốn"
+ },
+ {
+  "vi": "thật",
+  "en": "real thing, genuine article",
+  "example": "Đây là kim thật.",
+  "exampleEn": "This is a real diamond.",
+  "key": "thật"
+ },
+ {
+  "vi": "thực sự",
+  "en": "exactly, surely, truly",
+  "example": "Anh ấy thực sự là một anh hùng.",
+  "exampleEn": "He's truly a hero.",
+  "key": "thực sự"
+ },
+ {
+  "vi": "hướng",
+  "en": "direction, course",
+  "example": "Tất cả những người đó đều nhìn về một hướng.",
+  "exampleEn": "Those people are all looking in the same direction.",
+  "key": "hướng"
+ },
+ {
+  "vi": "đi qua đường",
+  "en": "to cross the street",
+  "example": "Tôi đi qua con đường này mỗi ngày.",
+  "exampleEn": "I take this road every day.",
+  "key": "đi qua đường"
+ },
+ {
+  "vi": "đồ đạc",
+  "en": "space, room",
+  "example": "Có rất nhiều đồ đạc trong phòng.",
+  "exampleEn": "A lot of things have been put in the room.",
+  "key": "đồ đạc"
+ },
+ {
+  "vi": "công ty",
+  "en": "office",
+  "example": "Tôi sẽ đến công ty lúc 10 giờ.",
+  "exampleEn": "I arrive at the office at 10 A.M.",
+  "key": "công ty"
+ },
+ {
+  "vi": "quá",
+  "en": "very, really",
+  "example": "Kết thúc sớm quá nhỉ.",
+  "exampleEn": "You finished really early, didn't you?",
+  "key": "quá"
+ },
+ {
+  "vi": "ghế",
+  "en": "chair",
+  "example": "Tôi ngồi xuống ghế.",
+  "exampleEn": "I will sit on the chair.",
+  "key": "ghế"
+ },
+ {
+  "vi": "mưa",
+  "en": "rain",
+  "example": "Trời đang mưa.",
+  "exampleEn": "It's raining.",
+  "key": "mưa"
+ },
+ {
+  "vi": "lớp",
+  "en": "classroom",
+  "example": "Giáo viên đang ở trong lớp.",
+  "exampleEn": "The teacher is in the classroom.",
+  "key": "lớp"
+ },
+ {
+  "vi": "ngốc",
+  "en": "fool, nonsense",
+  "example": "Tôi thật ngốc",
+  "exampleEn": "I was foolish.",
+  "key": "ngốc"
+ },
+ {
+  "vi": "ngại",
+  "en": "reserve, refraining",
+  "example": "Đừng ngại, hãy nói bất cứ điều gì.",
+  "exampleEn": "Please don't hesitate to tell me anything.",
+  "key": "ngại"
+ },
+ {
+  "vi": "đón",
+  "en": "to welcome, to go out to meet, to invite",
+  "example": "Chị gái tôi sẽ ra sân bay đón tôi.",
+  "exampleEn": "My big sister is coming to pick me up at the airport.",
+  "key": "đón"
+ },
+ {
+  "vi": "tâm hồn",
+  "en": "soul, spirit",
+  "example": "Tâm hồn anh ấy sẽ sống mãi mãi.",
+  "exampleEn": "His spirit will live on for eternity.",
+  "key": "tâm hồn"
+ },
+ {
+  "vi": "xóa",
+  "en": "to turn off",
+  "example": "Khi ra khỏi lớp học, hãy tắt đèn.",
+  "exampleEn": "When you leave the classroom, please turn off the lights.",
+  "key": "xóa"
+ },
+ {
+  "vi": "mèo",
+  "en": "cat",
+  "example": "Tôi rất thích mèo.",
+  "exampleEn": "I love cats.",
+  "key": "mèo"
+ },
+ {
+  "vi": "chó",
+  "en": "dog",
+  "example": "Đừng ăn thịt chó.",
+  "exampleEn": "Don't eat dog meat.",
+  "key": "chó"
+ },
+ {
+  "vi": "thăm",
+  "en": "to visit",
+  "example": "Tôi đến thăm Kyoto vào mùa hè.",
+  "exampleEn": "I visit Kyoto this summer.",
+  "key": "thăm"
+ },
+ {
+  "vi": "khen",
+  "en": "to praise, to commend",
+  "example": "Tôi đã được khen vì tôi cố gắng.",
+  "exampleEn": "I was praised cuz I worked hard.",
+  "key": "khen"
+ },
+ {
+  "vi": "thuốc",
+  "en": "drug, remedy",
+  "example": "Hãy uống thuốc này.",
+  "exampleEn": "Please be sure to take this medicine.",
+  "key": "thuốc"
+ },
+ {
+  "vi": "xa",
+  "en": "far (away)",
+  "example": "Thỉnh thoảng tôi muốn đi xa.",
+  "exampleEn": "At times, I like to travel far away.",
+  "key": "xa"
+ },
+ {
+  "vi": "bụng",
+  "en": "belly",
+  "example": "Cười quá nhiều bị đau bụng.",
+  "exampleEn": "I laughed so much that my belly hurts.",
+  "key": "bụng"
+ },
+ {
+  "vi": "cầu thang",
+  "en": "stairs",
+  "example": "Cầu thang ở đằng kia.",
+  "exampleEn": "The stairs are over there.",
+  "key": "cầu thang"
+ },
+ {
+  "vi": "hợp",
+  "en": "suitable, appropriate",
+  "example": "Tôi không thể tìm thấy câu trả lời hợp cho câu hỏi đó.",
+  "exampleEn": "I could not find an appropriate answer to the question.",
+  "key": "hợp"
+ },
+ {
+  "vi": "lưỡi",
+  "en": "tongue",
+  "example": "Hãy thè lưỡi ra.",
+  "exampleEn": "Stick out your tongue.",
+  "key": "lưỡi"
+ },
+ {
+  "vi": "liên quan",
+  "en": "to involve, to concern",
+  "example": "Anh ấy đã tiếp tục công việc liên quan đến quân sự.",
+  "exampleEn": "He's been working a military-related job.",
+  "key": "liên quan"
+ },
+ {
+  "vi": "nghiêm túc",
+  "en": "serious, sincere",
+  "example": "Anh ấy đã lắng nghe một cách nghiêm túc.",
+  "exampleEn": "He listened attentively to the story.",
+  "key": "nghiêm túc"
+ },
+ {
+  "vi": "đến gần",
+  "en": "to come closer",
+  "example": "Thời hạn đang đến gần.",
+  "exampleEn": "The deadline is approaching.",
+  "key": "đến gần"
+ },
+ {
+  "vi": "hướng dẫn",
+  "en": "instruction, indication",
+  "example": "Hãy làm theo hướng dẫn.",
+  "exampleEn": "Please proceed as instructed.",
+  "key": "hướng dẫn"
+ },
+ {
+  "vi": "rung rinh",
+  "en": "to shake, to sway",
+  "example": "Gió làm cây cối rung rinh.",
+  "exampleEn": "The trees are swaying in the wind.",
+  "key": "rung rinh"
+ },
+ {
+  "vi": "tương đương",
+  "en": "correspondence, suitability",
+  "example": "1 pound tương đương với 454 gram.",
+  "exampleEn": "One pound is equivalent to 454 grams.",
+  "key": "tương đương"
+ },
+ {
+  "vi": "đề phòng",
+  "en": "precaution",
+  "example": "Sau động đất, hãy đề phòng sóng thần.",
+  "exampleEn": "Beware of tsunamis after an earthquake.",
+  "key": "đề phòng"
+ },
+ {
+  "vi": "(Mặt) trăng",
+  "en": "moon",
+  "example": "Tối nay trăng trông sáng lắm.",
+  "exampleEn": "You can see the moon brightly tonight.",
+  "key": "(mặt) trăng"
+ },
+ {
+  "vi": "nghi ngờ",
+  "en": "to doubt, to be suspicious",
+  "example": "Tại sao bạn nghi ngờ tôi?",
+  "exampleEn": "Why do you doubt me?",
+  "key": "nghi ngờ"
+ },
+ {
+  "vi": "nói chuyện",
+  "en": "to talk",
+  "example": "Tôi đã nói chuyện với mẹ qua điện thoại.",
+  "exampleEn": "I spoke with my mother on the phone.",
+  "key": "nói chuyện"
+ },
+ {
+  "vi": "sắc",
+  "en": "to be sharp",
+  "example": "Tôi bị thương ngón tay vì dao sắc.",
+  "exampleEn": "I injured my finger with a sharp knife.",
+  "key": "sắc"
+ },
+ {
+  "vi": "giới thiệu",
+  "en": "introduction, referral",
+  "example": "Tôi sẽ giới thiệu bạn bè với thầy.",
+  "exampleEn": "I will introduce my friend to the teacher.",
+  "key": "giới thiệu"
+ },
+ {
+  "vi": "chìa khóa",
+  "en": "key",
+  "example": "Đây là chìa khóa căn hộ.",
+  "exampleEn": "This is the key to the apartment.",
+  "key": "chìa khóa"
+ },
+ {
+  "vi": "sốc",
+  "en": "impact, shock",
+  "example": "Tin tức đó đã làm tôi sốc.",
+  "exampleEn": "The shocking news filled the airwaves.",
+  "key": "sốc"
+ },
+ {
+  "vi": "quân đội",
+  "en": "army, troops",
+  "example": "Người bị thương đã được đưa đến bệnh viện quân đội",
+  "exampleEn": "The injured were taken to the army hospital.",
+  "key": "quân đội"
+ },
+ {
+  "vi": "hủy diệt",
+  "en": "breaking, destruction",
+  "example": "Tôi sẽ hủy diệt bạn.",
+  "exampleEn": "I will destroy you.",
+  "key": "hủy diệt"
+ },
+ {
+  "vi": "duyên phận",
+  "en": "fate, fortune",
+  "example": "Không thể chống lại duyên phận.",
+  "exampleEn": "You can't go against fate.",
+  "key": "duyên phận"
+ },
+ {
+  "vi": "tham quan",
+  "en": "explore",
+  "example": "Tôi sẽ hướng dẫn bạn tham quan Kyoto.",
+  "exampleEn": "I will show you Kyoto.",
+  "key": "tham quan"
+ },
+ {
+  "vi": "hành lý",
+  "en": "baggage, load",
+  "example": "Tôi đã gửi hành lý đến nhà anh ấy.",
+  "exampleEn": "I sent a package to his house.",
+  "key": "hành lý"
+ },
+ {
+  "vi": "phần",
+  "en": "amount, portion",
+  "example": "Mì spaghetti ở quán này có phần to",
+  "exampleEn": "This restaurant's spaghetti portions are big.",
+  "key": "phần"
+ },
+ {
+  "vi": "xung quanh",
+  "en": "around",
+  "example": "Tôi nhìn xung quanh.",
+  "exampleEn": "We looked around the area.",
+  "key": "xung quanh"
+ }
+]

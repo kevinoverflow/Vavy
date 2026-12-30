@@ -1,0 +1,23 @@
+Train usable 1583/1830, errors 32/39, groups 50
+ToneFit-Isolated.mlmodel OOF calibration threshold 0.44 | false passes 6/32 | false rejects 318/1551 | balanced 80.37% | AUC 0.874
+Alternative prompts accepted 1516/7755
+ToneFit-Context.mlmodel OOF calibration threshold 0.43 | false passes 5/32 | false rejects 281/1551 | balanced 83.13% | AUC 0.877
+Alternative prompts accepted 1237/7755
+
+Test usable 496/554, errors 41/42, groups 24
+VietnameseToneFit.mlmodel 20 features
+  Test threshold 0.50 | false passes 3/41 | false rejects 297/455 | balanced 63.70% | AUC 0.565
+  Excluding largest error group (23 errors) threshold 0.50 | false passes 0/18 | false rejects 277/418 | balanced 66.87% | AUC 0.581
+ToneFit-VietMDD.mlmodel 20 features
+  Test threshold 0.50 | false passes 21/41 | false rejects 128/455 | balanced 60.32% | AUC 0.664
+  Excluding largest error group (23 errors) threshold 0.50 | false passes 7/18 | false rejects 124/418 | balanced 65.72% | AUC 0.757
+ToneFit-Isolated.mlmodel 37 features
+  Fixed threshold 0.50 | false passes 20/41 | false rejects 106/455 | balanced 63.96% | AUC 0.680
+  Test threshold 0.44 | false passes 21/41 | false rejects 84/455 | balanced 65.16% | AUC 0.680
+  Excluding largest error group (23 errors) threshold 0.44 | false passes 6/18 | false rejects 82/418 | balanced 73.52% | AUC 0.772
+  Paired 95% interval vs v2 in percentage points [1.65, 21.55] (9998 replicates)
+ToneFit-Context.mlmodel 40 features
+  Fixed threshold 0.50 | false passes 21/41 | false rejects 100/455 | balanced 63.40% | AUC 0.667
+  Test threshold 0.43 | false passes 23/41 | false rejects 80/455 | balanced 63.16% | AUC 0.667
+  Excluding largest error group (23 errors) threshold 0.43 | false passes 7/18 | false rejects 76/418 | balanced 71.46% | AUC 0.775
+  Paired 95% interval vs v2 in percentage points [-0.44, 14.76] (9998 replicates)

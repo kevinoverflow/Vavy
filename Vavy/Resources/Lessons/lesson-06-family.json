@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "family",
+  "order": 11,
+  "title": { "vi": "Gặp gia đình", "en": "Meeting the family" },
+  "summary": "Greet relatives, introduce yourself, survive the family meal.",
+  "icon": "figure.2.and.child.holdinghands",
+  "accent": "clay",
+  "requires": ["directions"],
+  "glossary": {
+    "gia đình": "family", "ông": "grandfather; you (to an old man)", "bà": "grandmother; you (to an old woman)",
+    "ba": "three; dad (South)", "bố": "dad (North)", "mẹ": "mum", "cô": "aunt (father's sister)",
+    "dì": "aunt (mother's sister)", "chú": "uncle (father's younger brother)", "cậu": "uncle (mother's brother)",
+    "bác": "uncle, aunt (older than your parent)", "cháu": "me (to an elder); grandchild, niece, nephew",
+    "chào": "hello, to greet", "ạ": "polite particle", "tên": "name", "là": "to be", "đến": "to come", "từ": "from",
+    "Đức": "Germany", "đực": "male (animals)", "sống": "to live", "sông": "river", "ở": "at, in",
+    "ơ": "huh? (surprise)", "tuổi": "years old", "năm nay": "this year", "nói": "to speak", "tiếng Việt": "Vietnamese",
+    "chưa": "not yet", "giỏi": "good at", "nhớ": "to miss, to remember", "nhờ": "to ask a favour",
+    "cả": "whole, all", "cá": "fish", "nhà": "house, home; family", "lắm": "very, really",
+    "lăm": "five (in 15, 25…)", "no": "full (after eating)", "rồi": "already", "mời": "to invite",
+    "ăn cơm": "to eat (a meal)", "khỏe": "well, healthy", "khoe": "to show off"
+  },
+  "activities": [
+    {
+      "type": "phrasebook",
+      "id": "family-phrases",
+      "phrases": [
+        { "vi": "Cháu chào ông ạ.", "en": "Hello, grandpa. (polite)", "words": [{ "vi": "cháu", "en": "I (grandchild)" }, { "vi": "chào", "en": "greet" }, { "vi": "ông", "en": "grandfather" }, { "vi": "ạ", "en": "polite particle" }] },
+        { "vi": "Cháu chào bà ạ.", "en": "Hello, grandma. (polite)", "words": [{ "vi": "cháu", "en": "I (grandchild)" }, { "vi": "chào", "en": "greet" }, { "vi": "bà", "en": "grandmother" }, { "vi": "ạ", "en": "polite particle" }] },
+        { "vi": "Ông bà có khỏe không ạ?", "en": "Are you both well? (to grandparents)", "words": [{ "vi": "ông bà", "en": "grandparents" }, { "vi": "có … không", "en": "yes/no question" }, { "vi": "khỏe", "en": "well" }, { "vi": "ạ", "en": "polite particle" }] },
+        { "vi": "Đây là bố mẹ cháu.", "south": "Đây là ba mẹ cháu.", "en": "These are my parents.",
+          "words": [{ "vi": "đây", "en": "this, here" }, { "vi": "là", "en": "is" }, { "vi": "bố mẹ", "en": "parents" }, { "vi": "cháu", "en": "my (to an elder)" }],
+          "southWords": [{ "vi": "đây", "en": "this, here" }, { "vi": "là", "en": "is" }, { "vi": "ba mẹ", "en": "parents" }, { "vi": "cháu", "en": "my (to an elder)" }] },
+        { "vi": "Cháu đến từ Đức.", "en": "I'm from Germany.", "words": [{ "vi": "cháu", "en": "I" }, { "vi": "đến", "en": "come" }, { "vi": "từ", "en": "from" }, { "vi": "Đức", "en": "Germany" }] },
+        { "vi": "Cháu năm nay hai mươi lăm tuổi.", "en": "I'm 25 this year.", "words": [{ "vi": "cháu", "en": "I" }, { "vi": "năm nay", "en": "this year" }, { "vi": "hai mươi lăm", "en": "twenty-five" }, { "vi": "tuổi", "en": "years old" }] },
+        { "vi": "Cháu là sinh viên.", "en": "I'm a university student.", "words": [{ "vi": "cháu", "en": "I" }, { "vi": "là", "en": "am" }, { "vi": "sinh viên", "en": "university student" }] },
+        { "vi": "Cháu nói tiếng Việt chưa giỏi ạ.", "en": "My Vietnamese isn't good yet.", "words": [{ "vi": "cháu", "en": "I" }, { "vi": "nói", "en": "speak" }, { "vi": "tiếng Việt", "en": "Vietnamese" }, { "vi": "chưa", "en": "not yet" }, { "vi": "giỏi", "en": "good at" }, { "vi": "ạ", "en": "polite particle" }] },
+        { "vi": "Cháu nhớ cả nhà lắm.", "en": "I missed everyone so much.", "words": [{ "vi": "cháu", "en": "I" }, { "vi": "nhớ", "en": "miss" }, { "vi": "cả nhà", "en": "the whole family" }, { "vi": "lắm", "en": "so much" }] },
+        { "vi": "Cháu mời ông bà ăn cơm ạ.", "en": "Please start eating, grandparents. (said before a meal)", "words": [{ "vi": "cháu", "en": "I" }, { "vi": "mời", "en": "invite" }, { "vi": "ông bà", "en": "grandparents" }, { "vi": "ăn cơm", "en": "eat (a meal)" }, { "vi": "ạ", "en": "polite particle" }] },
+        { "vi": "Cháu no rồi ạ.", "en": "I'm full, thank you.", "words": [{ "vi": "cháu", "en": "I" }, { "vi": "no", "en": "full" }, { "vi": "rồi", "en": "already" }, { "vi": "ạ", "en": "polite particle" }] }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "family-vocab",
+      "title": { "vi": "Bộ thẻ: Gia đình", "en": "Deck: Family" },
+      "cards": [
+        { "vi": "gia đình", "en": "family", "example": "Gia đình tôi sống ở Hà Nội.", "exampleEn": "My family lives in Hà Nội." },
+        { "vi": "ông", "en": "grandfather", "example": "Ông cháu năm nay tám mươi tuổi.", "exampleEn": "My grandfather is eighty this year." },
+        { "vi": "bà", "en": "grandmother", "example": "Bà nấu ăn ngon lắm.", "exampleEn": "Grandma cooks really well." },
+        { "vi": "bố", "en": "dad (North; South: ba)", "example": "Bố tôi là bác sĩ.", "exampleEn": "My dad is a doctor." },
+        { "vi": "mẹ", "en": "mum", "example": "Mẹ cháu gửi lời chào bà.", "exampleEn": "My mum sends her greetings, grandma." },
+        { "vi": "cô", "en": "aunt (father's sister)", "example": "Cô cháu sống ở Sài Gòn.", "exampleEn": "My aunt lives in Saigon." },
+        { "vi": "dì", "en": "aunt (mother's sister)", "example": "Dì là em gái của mẹ.", "exampleEn": "Dì is mum's younger sister." },
+        { "vi": "cậu", "en": "uncle (mother's brother)", "example": "Cậu cháu làm ở ngân hàng.", "exampleEn": "My uncle works at a bank." },
+        { "vi": "tuổi", "en": "years old, age", "example": "Cháu bao nhiêu tuổi?", "exampleEn": "How old are you?" },
+        { "vi": "nhớ", "en": "to miss, to remember", "example": "Cháu nhớ bà lắm.", "exampleEn": "I miss you so much, grandma." }
+      ]
+    },
+    {
+      "type": "quiz",
+      "id": "family-quiz",
+      "questions": [
+        { "ask": { "vi": "Chọn nghĩa đúng", "en": "Pick the meaning" }, "prompt": "Cháu đến từ Đức.", "audio": "Cháu đến từ Đức.", "options": ["I'm from Germany.", "I live in Hà Nội.", "I'm going to Germany.", "I'm a student."], "answer": 0, "note": "đến từ = to come from. Đức = Germany." },
+        { "ask": { "vi": "Chọn đáp án đúng", "en": "Pick the answer" }, "prompt": "Who do you call “dì”?", "options": ["Your mother's sister", "Your father's sister", "Your grandmother", "Your older cousin"], "answer": 0, "note": "dì = mother's sister, cô = father's sister. Uncles: chú (father's younger brother), cậu (mother's brother), bác (older than your parent)." },
+        { "ask": { "vi": "Điền vào chỗ trống", "en": "Fill the gap" }, "prompt": "Cháu ___ tiếng Việt chưa giỏi ạ.", "audio": "Cháu nói tiếng Việt chưa giỏi ạ.", "options": ["nói", "ăn", "đi", "ở"], "answer": 0, "note": "nói = to speak. chưa = not yet, which sounds more hopeful than không (not)." },
+        { "ask": { "vi": "Chọn nghĩa đúng", "en": "Pick the meaning" }, "prompt": "Cháu no rồi ạ.", "audio": "Cháu no rồi ạ.", "options": ["I'm full, thank you.", "I'm not hungry yet.", "I'm tired already.", "I'm sorry I'm late."], "answer": 0, "note": "no = full (after eating), rồi = already. Expect to say it more than once at a family meal." },
+        { "ask": { "vi": "Dịch sang tiếng Việt", "en": "Translate" }, "prompt": "grandmother", "options": ["bà", "ba", "bố", "mẹ"], "answer": 0, "note": "bà = grandmother. Careful: ba (no mark) = three, and dad in the South." },
+        { "ask": { "vi": "Chọn đáp án đúng", "en": "Pick the answer" }, "prompt": "When talking to your grandparents, what do you call yourself?", "options": ["cháu", "anh", "bạn", "ông"], "answer": 0, "note": "To grandparents, aunts and uncles you are cháu. End sentences with ạ to sound polite." }
+      ]
+    },
+    {
+      "type": "conversation",
+      "id": "family-talk",
+      "title": { "vi": "Về thăm bà", "en": "Visiting grandma" },
+      "partner": { "name": "Bà Thu", "place": "nhà bà", "initial": "T" },
+      "dialect": "north",
+      "turns": [
+        { "partner": { "vi": "Ôi, cháu về rồi à! Lại đây bà xem nào.", "en": "Oh, you're here! Come and let me look at you." }, "user": { "vi": "Cháu chào bà ạ! Bà có khỏe không ạ?", "en": "Hello, grandma! Are you well?" } },
+        { "partner": { "vi": "Bà khỏe. Năm nay cháu bao nhiêu tuổi rồi?", "en": "I'm well. How old are you this year?" }, "user": { "vi": "Cháu năm nay hai mươi lăm tuổi ạ.", "en": "I'm twenty-five this year." } },
+        { "partner": { "vi": "Ở bên Đức cháu có vui không?", "en": "Are you happy over in Germany?" }, "user": { "vi": "Dạ vui ạ, nhưng cháu nhớ cả nhà lắm.", "en": "Yes, but I missed everyone so much." }, "hint": "Dạ is a polite “yes” to elders, in the North as well as the South." },
+        { "partner": { "vi": "Ăn thêm đi cháu!", "en": "Eat some more!" }, "user": { "vi": "Cháu no rồi ạ. Cảm ơn bà.", "en": "I'm full, thank you, grandma." } }
+      ],
+      "roleplay": {
+        "persona": "Bà Thu, the learner's grandmother in Hà Nội, overjoyed that her grandchild is visiting from abroad. She asks lots of questions about age, studies, work and whether they have a partner yet, and keeps offering more food. She calls herself “bà” and the learner “cháu”.",
+        "setting": "Grandma's house, around the family lunch table.",
+        "goals": ["Greet grandma politely", "Say how old you are and where you live", "Say what you study or do", "Politely refuse more food"],
+        "opening": "Ôi, cháu về rồi à! Lại đây bà xem nào."
+      }
+    },
+    {
+      "type": "spotError",
+      "id": "family-spot",
+      "items": [
+        { "words": ["Cháu", "nhờ", "cả", "nhà", "lắm"], "punct": ".", "index": 1, "correct": "nhớ", "wrongMeaning": "to ask a favour", "literal": "“I ask the whole family for favours a lot”", "en": "I missed everyone so much." },
+        { "words": ["Cháu", "sông", "ở", "Đức"], "punct": ".", "index": 1, "correct": "sống", "wrongMeaning": "river", "literal": "“I river in Germany”", "en": "I live in Germany." },
+        { "words": ["Bà", "có", "khoe", "không", "ạ"], "punct": "?", "index": 2, "correct": "khỏe", "wrongMeaning": "to show off", "literal": "“Do you show off, grandma?”", "en": "Are you well, grandma?" }
+      ]
+    },
+    {
+      "type": "buildSentence",
+      "id": "family-build",
+      "items": [
+        { "en": "I live in Germany.", "vi": "Cháu sống ở Đức.", "answer": ["Cháu", "sống", "ở", "Đức"], "distractors": ["sông", "ơ", "đực"] },
+        { "en": "I missed everyone so much.", "vi": "Cháu nhớ cả nhà lắm.", "answer": ["Cháu", "nhớ", "cả", "nhà", "lắm"], "distractors": ["nhờ", "cá", "lăm"] }
+      ]
+    }
+  ]
+}

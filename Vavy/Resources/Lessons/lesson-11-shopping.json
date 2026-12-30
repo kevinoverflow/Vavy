@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "shopping",
+  "order": 22,
+  "title": { "vi": "Mua sắm", "en": "Street shopping" },
+  "summary": "Browse, ask for another colour or size, try it on, buy it.",
+  "icon": "bag",
+  "accent": "clay",
+  "requires": ["places"],
+  "glossary": {
+    "em": "I, me (to someone older); you (to someone younger)", "muốn": "to want", "mua": "to buy", "gì": "what",
+    "xem": "to look", "thôi": "only, just", "cái": "classifier for things", "cài": "to fasten, to install",
+    "này": "this", "có": "to have", "cò": "stork", "cỏ": "grass", "màu": "colour", "khác": "other, different",
+    "không": "question particle", "đen": "black", "đèn": "lamp", "trắng": "white", "đỏ": "red",
+    "xanh": "blue; green", "vàng": "yellow", "hồng": "pink", "mặc thử": "to try on", "hơi": "a bit",
+    "chật": "tight", "chất": "substance, material", "rộng": "loose, wide", "lớn": "big (South)", "to": "big (North)",
+    "hơn": "more, -er", "lấy": "to take", "lây": "to infect, to spread", "vừa": "to fit; just right",
+    "đẹp": "pretty, nice", "rưỡi": "and a half"
+  },
+  "activities": [
+    {
+      "type": "phrasebook",
+      "id": "shopping-phrases",
+      "phrases": [
+        { "vi": "Em muốn mua gì?", "en": "What would you like to buy? (seller to you)", "words": [{ "vi": "em", "en": "you (younger person)" }, { "vi": "muốn", "en": "want" }, { "vi": "mua", "en": "buy" }, { "vi": "gì", "en": "what" }] },
+        { "vi": "Em xem thôi ạ.", "en": "I'm just looking.", "words": [{ "vi": "em", "en": "I" }, { "vi": "xem", "en": "look" }, { "vi": "thôi", "en": "just" }, { "vi": "ạ", "en": "polite particle" }] },
+        { "vi": "Cái này có màu khác không?", "en": "Does this come in another colour?", "words": [{ "vi": "cái này", "en": "this one" }, { "vi": "có … không", "en": "is there…?" }, { "vi": "màu", "en": "colour" }, { "vi": "khác", "en": "other" }] },
+        { "vi": "Có màu đen không ạ?", "en": "Do you have it in black?", "words": [{ "vi": "có … không", "en": "do you have…?" }, { "vi": "màu", "en": "colour" }, { "vi": "đen", "en": "black" }, { "vi": "ạ", "en": "polite particle" }] },
+        { "vi": "Em mặc thử được không?", "en": "Can I try it on?", "words": [{ "vi": "em", "en": "I" }, { "vi": "mặc thử", "en": "try on (lit. wear-test)" }, { "vi": "được không", "en": "can I?" }] },
+        { "vi": "Hơi chật.", "en": "It's a bit tight.", "words": [{ "vi": "hơi", "en": "a bit" }, { "vi": "chật", "en": "tight" }] },
+        { "vi": "Hơi rộng.", "en": "It's a bit loose.", "words": [{ "vi": "hơi", "en": "a bit" }, { "vi": "rộng", "en": "loose, wide" }] },
+        { "vi": "Có size to hơn không ạ?", "south": "Có size lớn hơn không ạ?", "en": "Do you have a bigger size?",
+          "words": [{ "vi": "có … không", "en": "do you have…?" }, { "vi": "size", "en": "size" }, { "vi": "to hơn", "en": "bigger" }, { "vi": "ạ", "en": "polite particle" }],
+          "southWords": [{ "vi": "có … không", "en": "do you have…?" }, { "vi": "size", "en": "size" }, { "vi": "lớn hơn", "en": "bigger" }, { "vi": "ạ", "en": "polite particle" }] },
+        { "vi": "Cái này vừa.", "en": "This one fits.", "words": [{ "vi": "cái này", "en": "this one" }, { "vi": "vừa", "en": "fits" }] },
+        { "vi": "Em lấy cái này.", "en": "I'll take this one.", "words": [{ "vi": "em", "en": "I" }, { "vi": "lấy", "en": "take" }, { "vi": "cái này", "en": "this one" }] }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "shopping-vocab",
+      "title": { "vi": "Bộ thẻ: Màu sắc", "en": "Deck: Colours and fit" },
+      "cards": [
+        { "vi": "màu", "en": "colour", "example": "Bạn thích màu gì?", "exampleEn": "What colour do you like?" },
+        { "vi": "đen", "en": "black", "example": "Em muốn mua áo màu đen.", "exampleEn": "I want to buy a black top." },
+        { "vi": "trắng", "en": "white", "example": "Có màu trắng không chị?", "exampleEn": "Do you have it in white?" },
+        { "vi": "đỏ", "en": "red", "example": "Cái váy đỏ này đẹp quá.", "exampleEn": "This red dress is so pretty." },
+        { "vi": "xanh", "en": "blue; green", "example": "Em thích màu xanh dương.", "exampleEn": "I like blue." },
+        { "vi": "vàng", "en": "yellow", "example": "Túi màu vàng hết rồi.", "exampleEn": "The yellow bag is sold out." },
+        { "vi": "hồng", "en": "pink", "example": "Có màu hồng nhạt không?", "exampleEn": "Do you have light pink?" },
+        { "vi": "chật", "en": "tight", "example": "Đôi giày này hơi chật.", "exampleEn": "These shoes are a bit tight." },
+        { "vi": "rộng", "en": "loose, wide", "example": "Áo này rộng quá.", "exampleEn": "This top is too loose." },
+        { "vi": "lấy", "en": "to take", "example": "Em lấy hai cái.", "exampleEn": "I'll take two." }
+      ]
+    },
+    {
+      "type": "quiz",
+      "id": "shopping-quiz",
+      "questions": [
+        { "ask": { "vi": "Chọn nghĩa đúng", "en": "Pick the meaning" }, "prompt": "Em xem thôi ạ.", "audio": "Em xem thôi ạ.", "options": ["I'm just looking.", "I'll take it.", "Show me another one.", "It's too expensive."], "answer": 0, "note": "xem = to look, thôi = just. Polite and useful when sellers call out to you." },
+        { "ask": { "vi": "Chọn nghĩa đúng", "en": "Pick the meaning" }, "prompt": "Cái này có màu khác không?", "audio": "Cái này có màu khác không?", "options": ["Does this come in another colour?", "Is this a different size?", "Is this one cheaper?", "Is this the last one?"], "answer": 0, "note": "màu = colour, khác = other. Ask for a specific one: Có màu trắng không?" },
+        { "ask": { "vi": "Dịch sang tiếng Việt", "en": "Translate" }, "prompt": "black", "options": ["đen", "đèn", "đỏ", "trắng"], "answer": 0, "note": "đen = black. đèn = lamp, đỏ = red, trắng = white." },
+        { "ask": { "vi": "Chọn đáp án đúng", "en": "Pick the answer" }, "prompt": "What does “xanh” mean?", "options": ["Blue or green, depending on context", "Only blue", "Only green", "Grey"], "answer": 0, "note": "xanh covers both. Be precise with xanh dương (blue, lit. ocean) and xanh lá (green, lit. leaf)." },
+        { "ask": { "vi": "Điền vào chỗ trống", "en": "Fill the gap" }, "prompt": "Em ___ cái này.", "audio": "Em lấy cái này.", "options": ["lấy", "lây", "lấp", "lầy"], "answer": 0, "note": "lấy = to take. Em lấy cái này = I'll take this one. lây = to infect, lấp = to fill in, lầy = muddy." }
+      ]
+    },
+    {
+      "type": "conversation",
+      "id": "shopping-talk",
+      "title": { "vi": "Mua áo ở chợ", "en": "Buying a T-shirt at the market" },
+      "partner": { "name": "Chị Mai", "place": "chợ Bến Thành", "initial": "M" },
+      "dialect": "south",
+      "turns": [
+        { "partner": { "vi": "Em ơi, em muốn mua gì?", "en": "Hey, what would you like to buy?" }, "user": { "vi": "Dạ, em xem áo thun thôi chị.", "en": "I'm just looking at T-shirts." } },
+        { "partner": { "vi": "Áo này đẹp lắm, mới về đó em.", "en": "This one's really nice, it just came in." }, "user": { "vi": "Cái này có màu đen không chị?", "en": "Do you have this in black?" } },
+        { "partner": { "vi": "Có nè, em mặc thử đi.", "en": "Yes, here, try it on." }, "user": { "vi": "Hơi chật. Có cái lớn hơn không chị?", "en": "It's a bit tight. Do you have a bigger one?" } },
+        { "partner": { "vi": "Cái này vừa nè. Trăm rưỡi thôi em.", "en": "This one fits. Only 150 (thousand)." }, "user": { "vi": "Dạ, em lấy cái này.", "en": "OK, I'll take this one." }, "hint": "Trăm rưỡi = a hundred and a half, so 150,000 đồng. Sellers drop the nghìn / ngàn." }
+      ],
+      "roleplay": {
+        "persona": "Chị Mai, a fast-talking clothes seller at a market stall in Saigon who calls customers “em”, praises everything you pick up and starts with a high price.",
+        "setting": "A crowded clothes stall in Bến Thành market.",
+        "goals": ["Say you're just looking", "Ask for another colour", "Try something on and say how it fits", "Ask for a bigger or smaller size", "Buy it (and maybe bargain)"],
+        "opening": "Em ơi, em muốn mua gì?"
+      }
+    },
+    {
+      "type": "spotError",
+      "id": "shopping-spot",
+      "items": [
+        { "words": ["Có", "màu", "đèn", "không", "ạ"], "punct": "?", "index": 2, "correct": "đen", "wrongMeaning": "lamp", "literal": "“Do you have it in lamp?”", "en": "Do you have it in black?" },
+        { "words": ["Hơi", "chất"], "punct": ".", "index": 1, "correct": "chật", "wrongMeaning": "substance, material", "literal": "“A bit material”", "en": "It's a bit tight." },
+        { "words": ["Em", "lây", "cái", "này"], "punct": ".", "index": 1, "correct": "lấy", "wrongMeaning": "to infect", "literal": "“I'll infect this one”", "en": "I'll take this one." }
+      ]
+    },
+    {
+      "type": "buildSentence",
+      "id": "shopping-build",
+      "items": [
+        { "en": "Do you have it in black?", "vi": "Có màu đen không?", "answer": ["Có", "màu", "đen", "không"], "distractors": ["đèn", "cỏ"] },
+        { "en": "I'll take this one.", "vi": "Em lấy cái này.", "answer": ["Em", "lấy", "cái", "này"], "distractors": ["lây", "cài"] }
+      ]
+    }
+  ]
+}

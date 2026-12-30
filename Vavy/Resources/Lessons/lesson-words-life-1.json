@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "words-life-1",
+  "order": 27,
+  "title": {"vi": "Từ vựng: Cuộc sống & công việc 1", "en": "Words: Life & work 1"},
+  "summary": "Work, study, plans and big life events.",
+  "icon": "briefcase",
+  "accent": "green",
+  "requires": ["airport"],
+  "glossary": {
+    "kiểm tra": "to check; test", "tình hình": "situation, condition", "tai nạn": "accident", "bận rộn": "busy",
+    "công việc": "work, job", "hẹn": "appointment, plans; to arrange to meet", "lời hứa": "promise", "cố gắng": "to try hard",
+    "ước mơ": "dream", "bài kiểm tra": "test, exam", "thời gian rảnh": "free time", "sản xuất": "to produce, to manufacture",
+    "du lịch": "travel", "sở thích": "hobby", "vấn đề": "problem", "sinh ra": "to be born",
+    "tình huống": "situation, circumstances", "xác nhận": "to confirm", "khó khăn": "difficulty; hard", "họp": "to have a meeting",
+    "xảy ra": "to happen", "thông tin": "information", "kiểm soát": "to control", "mối quan hệ": "relationship",
+    "chuẩn bị": "to prepare", "kiếm tiền": "to earn money", "tổ chức": "to organise, to hold (an event)", "kết quả": "result",
+    "mất": "to lose; to pass away", "thành công": "success; successful"
+  },
+  "activities": [
+    {
+      "type": "vocab",
+      "id": "words-life-1-deck-1",
+      "title": {"vi": "Bộ thẻ 1", "en": "Deck 1 of 3"},
+      "cards": [
+        {"vi": "kiểm tra", "en": "to check; test", "example": "Hãy bắt đầu bài kiểm tra.", "exampleEn": "Please start the test."},
+        {"vi": "tình hình", "en": "situation, condition", "example": "Tình hình rất tồi tệ.", "exampleEn": "The situation is bad."},
+        {"vi": "tai nạn", "en": "accident", "example": "Hôm qua có một tai nạn xe máy.", "exampleEn": "There was a motorbike accident yesterday."},
+        {"vi": "bận rộn", "en": "busy", "example": "Dạo này tôi rất bận rộn.", "exampleEn": "I've been very busy lately."},
+        {"vi": "công việc", "en": "work, job", "example": "Công việc của bạn là gì?", "exampleEn": "What's your job?"},
+        {"vi": "hẹn", "en": "appointment, plans; to arrange to meet", "example": "Tôi có hẹn với bạn bè.", "exampleEn": "I have plans with friends."},
+        {"vi": "lời hứa", "en": "promise", "example": "Anh ấy là người giữ lời hứa.", "exampleEn": "He is someone who keeps promises."},
+        {"vi": "cố gắng", "en": "to try hard", "example": "Tôi đang cố gắng tập thể thao.", "exampleEn": "I'm trying hard to exercise."},
+        {"vi": "ước mơ", "en": "dream", "example": "Ước mơ của tôi là trở thành giáo viên.", "exampleEn": "My dream is to become a teacher."},
+        {"vi": "bài kiểm tra", "en": "test, exam", "example": "Bài kiểm tra lần này khó quá.", "exampleEn": "The exam was hard this time."}
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "words-life-1-deck-2",
+      "title": {"vi": "Bộ thẻ 2", "en": "Deck 2 of 3"},
+      "cards": [
+        {"vi": "thời gian rảnh", "en": "free time", "example": "Bạn làm gì vào thời gian rảnh?", "exampleEn": "What do you do in your free time?"},
+        {"vi": "sản xuất", "en": "to produce, to manufacture", "example": "Họ đã sản xuất một sản phẩm.", "exampleEn": "They created a product."},
+        {"vi": "du lịch", "en": "travel", "example": "Mỗi năm có rất nhiều người đi du lịch nước ngoài.", "exampleEn": "Each year many people travel to other countries."},
+        {"vi": "sở thích", "en": "hobby", "example": "Sở thích của bạn là gì?", "exampleEn": "What's your hobby?"},
+        {"vi": "vấn đề", "en": "problem", "example": "Có một vấn đề.", "exampleEn": "There's a problem."},
+        {"vi": "sinh ra", "en": "to be born", "example": "Tôi sinh ra ở Đức.", "exampleEn": "I was born in Germany."},
+        {"vi": "tình huống", "en": "situation, circumstances", "example": "Trong tình huống này, rất khó để khởi hành.", "exampleEn": "In this situation, it's hard to set off."},
+        {"vi": "xác nhận", "en": "to confirm", "example": "Tôi đã xác nhận lại đặt phòng một lần nữa.", "exampleEn": "I confirmed the room booking once more."},
+        {"vi": "khó khăn", "en": "difficulty; hard", "example": "Tôi đang gặp khó khăn vì mất điện thoại.", "exampleEn": "I am having trouble, because I lost my phone."},
+        {"vi": "họp", "en": "to have a meeting", "example": "Hãy quyết định thời gian họp.", "exampleEn": "Let's decide when to meet."}
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "words-life-1-deck-3",
+      "title": {"vi": "Bộ thẻ 3", "en": "Deck 3 of 3"},
+      "cards": [
+        {"vi": "xảy ra", "en": "to happen", "example": "Một vụ trộm đã xảy ra trong phố.", "exampleEn": "There was a theft in the neighbourhood."},
+        {"vi": "thông tin", "en": "information", "example": "Tôi muốn biết thông tin về khách sạn.", "exampleEn": "I'd like some information about the hotel."},
+        {"vi": "kiểm soát", "en": "to control", "example": "Hãy kiểm soát bản thân.", "exampleEn": "Control yourself."},
+        {"vi": "mối quan hệ", "en": "relationship", "example": "Họ có mối quan hệ rất tốt.", "exampleEn": "They have a very good relationship."},
+        {"vi": "chuẩn bị", "en": "to prepare", "example": "Tôi đã chuẩn bị cho cuộc họp ngày mai.", "exampleEn": "I prepared for the meeting tomorrow."},
+        {"vi": "kiếm tiền", "en": "to earn money", "example": "Anh ấy đã kiếm được rất nhiều tiền.", "exampleEn": "He earned a lot of money."},
+        {"vi": "tổ chức", "en": "to organise, to hold (an event)", "example": "Chúng tôi tổ chức tiệc sinh nhật.", "exampleEn": "We're throwing a birthday party."},
+        {"vi": "kết quả", "en": "result", "example": "Tôi muốn biết kết quả trận đấu sớm.", "exampleEn": "I want to know the result of the match soon."},
+        {"vi": "mất", "en": "to lose; to pass away", "example": "Anh ấy đã mất ba mẹ.", "exampleEn": "He lost his parents."},
+        {"vi": "thành công", "en": "success; successful", "example": "Phẫu thuật của bố đã diễn ra thành công.", "exampleEn": "My dad's operation was successful."}
+      ]
+    },
+    {
+      "type": "quiz",
+      "id": "words-life-1-quiz",
+      "title": {"vi": "Kiểm tra nhanh", "en": "Quick check"},
+      "questions": [
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "công việc", "audio": "công việc", "options": ["work, job", "busy", "appointment, plans; to arrange to meet", "test, exam"], "answer": 0, "note": "công việc = work, job. Công việc của bạn là gì? = What's your job?"},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "du lịch", "audio": "du lịch", "options": ["test, exam", "to produce, to manufacture", "to prepare", "travel"], "answer": 3, "note": "du lịch = travel. Mỗi năm có rất nhiều người đi du lịch nước ngoài. = Each year many people travel to other countries."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "khó khăn", "audio": "khó khăn", "options": ["to produce, to manufacture", "promise", "difficulty; hard", "relationship"], "answer": 2, "note": "khó khăn = difficulty; hard. Tôi đang gặp khó khăn vì mất điện thoại. = I am having trouble, because I lost my phone."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "thành công", "audio": "thành công", "options": ["to earn money", "difficulty; hard", "success; successful", "travel"], "answer": 2, "note": "thành công = success; successful. Phẫu thuật của bố đã diễn ra thành công. = My dad's operation was successful."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "kiếm tiền", "audio": "kiếm tiền", "options": ["to earn money", "problem", "test, exam", "to have a meeting"], "answer": 0, "note": "kiếm tiền = to earn money. Anh ấy đã kiếm được rất nhiều tiền. = He earned a lot of money."},
+        {"ask": {"vi": "Dịch sang tiếng Việt", "en": "Translate"}, "prompt": "to check; test", "options": ["vấn đề", "kiểm tra", "ước mơ", "kết quả"], "answer": 1, "note": "kiểm tra = to check; test. Hãy bắt đầu bài kiểm tra. = Please start the test."},
+        {"ask": {"vi": "Dịch sang tiếng Việt", "en": "Translate"}, "prompt": "busy", "options": ["bận rộn", "thông tin", "mối quan hệ", "tổ chức"], "answer": 0, "note": "bận rộn = busy. Dạo này tôi rất bận rộn. = I've been very busy lately."},
+        {"ask": {"vi": "Dịch sang tiếng Việt", "en": "Translate"}, "prompt": "to be born", "options": ["xảy ra", "sinh ra", "thông tin", "tổ chức"], "answer": 1, "note": "sinh ra = to be born. Tôi sinh ra ở Đức. = I was born in Germany."}
+      ]
+    }
+  ]
+}

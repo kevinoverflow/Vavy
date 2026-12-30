@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": "cafe",
+  "order": 16,
+  "title": { "vi": "Trà sữa & cà phê", "en": "Bubble tea & coffee" },
+  "summary": "Order your drink your way, ask for things, pay by transfer.",
+  "icon": "takeoutbag.and.cup.and.straw",
+  "accent": "green",
+  "requires": ["outings"],
+  "glossary": {
+    "cho": "give", "mình": "I, me (casual)", "một": "one", "cốc": "cup, glass (North)", "cộc": "short, curt",
+    "ly": "cup, glass (South)", "lý": "reason", "trà": "tea", "trả": "to pay; to give back", "sữa": "milk",
+    "sửa": "to fix", "trân châu": "tapioca pearls", "ít": "a little, less", "đá": "ice", "đà": "momentum",
+    "đã": "already", "đường": "sugar; road", "không": "no, without", "thêm": "extra, more", "nâu": "brown",
+    "nâu đá": "iced milk coffee (Hà Nội)", "cà phê sữa đá": "iced coffee with condensed milk",
+    "mang về": "to go (takeaway)", "mang đi": "to go (South)", "uống": "to drink", "ở đây": "here",
+    "chuyển khoản": "bank transfer", "mật khẩu": "password", "ống hút": "straw", "to": "big (North)",
+    "lớn": "big (South)", "vừa": "medium; just right", "ngọt": "sweet", "quét mã": "to scan the code"
+  },
+  "activities": [
+    {
+      "type": "phrasebook",
+      "id": "cafe-phrases",
+      "phrases": [
+        { "vi": "Em ơi, cho mình gọi đồ.", "en": "Excuse me, I'd like to order.", "words": [{ "vi": "em ơi", "en": "hey (to young staff)" }, { "vi": "cho mình", "en": "let me" }, { "vi": "gọi đồ", "en": "order" }] },
+        { "vi": "Cho mình một cốc trà sữa trân châu.", "south": "Cho mình một ly trà sữa trân châu.", "en": "One bubble tea with pearls, please.",
+          "words": [{ "vi": "cho mình", "en": "give me" }, { "vi": "một", "en": "one" }, { "vi": "cốc", "en": "cup" }, { "vi": "trà sữa", "en": "milk tea" }, { "vi": "trân châu", "en": "tapioca pearls" }],
+          "southWords": [{ "vi": "cho mình", "en": "give me" }, { "vi": "một", "en": "one" }, { "vi": "ly", "en": "cup" }, { "vi": "trà sữa", "en": "milk tea" }, { "vi": "trân châu", "en": "tapioca pearls" }] },
+        { "vi": "Cốc to nhé.", "south": "Ly lớn nha.", "en": "A large one, please.",
+          "words": [{ "vi": "cốc", "en": "cup" }, { "vi": "to", "en": "big" }, { "vi": "nhé", "en": "OK? (softener)" }],
+          "southWords": [{ "vi": "ly", "en": "cup" }, { "vi": "lớn", "en": "big" }, { "vi": "nha", "en": "OK? (softener)" }] },
+        { "vi": "Ít đá, ít đường.", "en": "Less ice, less sugar.", "words": [{ "vi": "ít", "en": "a little, less" }, { "vi": "đá", "en": "ice" }, { "vi": "ít", "en": "less" }, { "vi": "đường", "en": "sugar" }] },
+        { "vi": "Không đường.", "en": "No sugar.", "words": [{ "vi": "không", "en": "no, without" }, { "vi": "đường", "en": "sugar" }] },
+        { "vi": "Thêm trân châu nhé.", "south": "Thêm trân châu nha.", "en": "Extra pearls, please.",
+          "words": [{ "vi": "thêm", "en": "extra" }, { "vi": "trân châu", "en": "pearls" }, { "vi": "nhé", "en": "OK? (softener)" }],
+          "southWords": [{ "vi": "thêm", "en": "extra" }, { "vi": "trân châu", "en": "pearls" }, { "vi": "nha", "en": "OK? (softener)" }] },
+        { "vi": "Cho mình một nâu đá.", "south": "Cho mình một ly cà phê sữa đá.", "en": "One iced milk coffee, please.",
+          "words": [{ "vi": "cho mình", "en": "give me" }, { "vi": "một", "en": "one" }, { "vi": "nâu đá", "en": "iced milk coffee (lit. brown ice)" }],
+          "southWords": [{ "vi": "cho mình", "en": "give me" }, { "vi": "một", "en": "one" }, { "vi": "ly", "en": "cup" }, { "vi": "cà phê sữa đá", "en": "iced coffee with condensed milk" }] },
+        { "vi": "Uống ở đây.", "en": "For here.", "words": [{ "vi": "uống", "en": "drink" }, { "vi": "ở đây", "en": "here" }] },
+        { "vi": "Mang về.", "south": "Mang đi.", "en": "To go.",
+          "words": [{ "vi": "mang", "en": "carry" }, { "vi": "về", "en": "home, back" }],
+          "southWords": [{ "vi": "mang", "en": "carry" }, { "vi": "đi", "en": "away" }] },
+        { "vi": "Cho mình xin ống hút.", "en": "Could I have a straw?", "words": [{ "vi": "cho mình", "en": "let me" }, { "vi": "xin", "en": "ask for" }, { "vi": "ống hút", "en": "straw" }] },
+        { "vi": "Cho mình xin mật khẩu wifi.", "en": "Could I have the wifi password?", "words": [{ "vi": "cho mình", "en": "let me" }, { "vi": "xin", "en": "ask for" }, { "vi": "mật khẩu", "en": "password" }, { "vi": "wifi", "en": "wifi" }] },
+        { "vi": "Mình chuyển khoản được không?", "en": "Can I pay by bank transfer?", "words": [{ "vi": "mình", "en": "I" }, { "vi": "chuyển khoản", "en": "bank transfer" }, { "vi": "được không", "en": "is that OK?" }] }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "cafe-vocab",
+      "title": { "vi": "Bộ thẻ: Đồ uống", "en": "Deck: Drinks" },
+      "cards": [
+        { "vi": "trà sữa", "en": "milk tea, bubble tea", "example": "Em thích uống trà sữa.", "exampleEn": "I like drinking bubble tea." },
+        { "vi": "trân châu", "en": "tapioca pearls", "example": "Thêm trân châu đen nhé.", "exampleEn": "Extra black pearls, please." },
+        { "vi": "đá", "en": "ice", "example": "Không đá nhé.", "exampleEn": "No ice, please." },
+        { "vi": "đường", "en": "sugar", "example": "Ít đường thôi.", "exampleEn": "Just a little sugar." },
+        { "vi": "ngọt", "en": "sweet", "example": "Trà sữa này ngọt quá.", "exampleEn": "This milk tea is too sweet." },
+        { "vi": "cốc", "en": "cup, glass (North; South: ly)", "example": "Cho mình một cốc nước.", "exampleEn": "A glass of water, please." },
+        { "vi": "uống", "en": "to drink", "example": "Bạn uống gì?", "exampleEn": "What would you like to drink?" },
+        { "vi": "chuyển khoản", "en": "bank transfer", "example": "Mình chuyển khoản nhé.", "exampleEn": "I'll pay by bank transfer." }
+      ]
+    },
+    {
+      "type": "quiz",
+      "id": "cafe-quiz",
+      "questions": [
+        { "ask": { "vi": "Chọn nghĩa đúng", "en": "Pick the meaning" }, "prompt": "Ít đá, ít đường.", "audio": "Ít đá, ít đường.", "options": ["Less ice, less sugar.", "No ice, no sugar.", "Extra ice, extra sugar.", "Ice on the side."], "answer": 0, "note": "ít = a little, less. For none at all use không: không đá, không đường." },
+        { "ask": { "vi": "Điền vào chỗ trống", "en": "Fill the gap" }, "prompt": "Cho mình một ___ trà sữa.", "audio": "Cho mình một cốc trà sữa.", "options": ["cốc", "bát", "cân", "đôi"], "answer": 0, "note": "cốc = cup (North). In the South: ly. bát = bowl, cân = kilo, đôi = pair." },
+        { "ask": { "vi": "Chọn nghĩa đúng", "en": "Pick the meaning" }, "prompt": "Mang về.", "audio": "Mang về.", "options": ["To go.", "For here.", "The bill, please.", "Bring it back."], "answer": 0, "note": "mang về (lit. carry home) = takeaway. Southerners often say mang đi. For here: uống ở đây / ăn ở đây." },
+        { "ask": { "vi": "Chọn đáp án đúng", "en": "Pick the answer" }, "prompt": "In a Hà Nội café, what is a “nâu đá”?", "options": ["Iced milk coffee", "Black iced coffee", "Brown sugar bubble tea", "Iced chocolate"], "answer": 0, "note": "Hà Nội says nâu đá (brown + ice), Saigon says cà phê sữa đá. Black iced coffee is đen đá / cà phê đá." },
+        { "ask": { "vi": "Chọn nghĩa đúng", "en": "Pick the meaning" }, "prompt": "Mình chuyển khoản được không?", "audio": "Mình chuyển khoản được không?", "options": ["Can I pay by bank transfer?", "Can I pay by card?", "Can I pay later?", "Do you give change?"], "answer": 0, "note": "chuyển khoản = bank transfer, usually by scanning a QR code (quét mã). Very common in Vietnam, even at street stalls." }
+      ]
+    },
+    {
+      "type": "conversation",
+      "id": "cafe-talk",
+      "title": { "vi": "Gọi trà sữa", "en": "Ordering bubble tea" },
+      "partner": { "name": "Bạn Hà", "place": "quán trà sữa", "initial": "H" },
+      "dialect": "south",
+      "turns": [
+        { "partner": { "vi": "Dạ, chào bạn! Bạn uống gì ạ?", "en": "Hi! What would you like to drink?" }, "user": { "vi": "Cho mình một ly trà sữa trân châu.", "en": "One bubble tea with pearls, please." } },
+        { "partner": { "vi": "Dạ, ly vừa hay ly lớn ạ?", "en": "Medium or large?" }, "user": { "vi": "Ly lớn nha.", "en": "Large, please." }, "hint": "In the South, nha softens a request. Northerners say nhé." },
+        { "partner": { "vi": "Đường đá bình thường hả bạn?", "en": "Normal sugar and ice?" }, "user": { "vi": "Ít đá, ít đường nha.", "en": "Less ice, less sugar, please." } },
+        { "partner": { "vi": "Uống ở đây hay mang đi ạ?", "en": "For here or to go?" }, "user": { "vi": "Mang đi. Mình chuyển khoản được không?", "en": "To go. Can I pay by bank transfer?" } },
+        { "partner": { "vi": "Dạ được, bạn quét mã ở đây nha.", "en": "Sure, scan the code here." }, "user": { "vi": "Cảm ơn bạn nha!", "en": "Thanks!" } }
+      ],
+      "roleplay": {
+        "persona": "Hà, a cheerful barista at a busy bubble tea shop in Saigon who speaks fast Southern Vietnamese and starts replies with “dạ”.",
+        "setting": "The counter of a bubble tea shop on a hot afternoon.",
+        "goals": ["Order a drink", "Choose the size", "Say how much ice and sugar you want", "Say for here or to go", "Ask for a straw or the wifi password", "Pay by transfer"],
+        "opening": "Dạ, chào bạn! Bạn uống gì ạ?"
+      }
+    },
+    {
+      "type": "spotError",
+      "id": "cafe-spot",
+      "items": [
+        { "words": ["Cho", "mình", "một", "cốc", "trà", "sửa"], "punct": ".", "index": 5, "correct": "sữa", "wrongMeaning": "to fix", "literal": "“A cup of repair tea, please”", "en": "A milk tea, please." },
+        { "words": ["Ít", "đà", "ít", "đường"], "punct": ".", "index": 1, "correct": "đá", "wrongMeaning": "momentum", "literal": "“Less momentum, less sugar”", "en": "Less ice, less sugar." },
+        { "words": ["Cho", "mình", "một", "lý", "cà", "phê"], "punct": ".", "index": 3, "correct": "ly", "wrongMeaning": "reason", "literal": "“One reason of coffee, please”", "en": "A cup of coffee, please." }
+      ]
+    },
+    {
+      "type": "buildSentence",
+      "id": "cafe-build",
+      "items": [
+        { "en": "Less ice, less sugar.", "vi": "Ít đá, ít đường.", "answer": ["Ít", "đá", "ít", "đường"], "distractors": ["đà", "đã"] },
+        { "en": "A milk tea, please.", "vi": "Cho mình một cốc trà sữa.", "answer": ["Cho", "mình", "một", "cốc", "trà", "sữa"], "distractors": ["sửa", "cộc", "trả"] }
+      ]
+    }
+  ]
+}

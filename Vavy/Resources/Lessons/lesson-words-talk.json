@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "words-talk",
+  "order": 23,
+  "title": {"vi": "Từ vựng: Nói & học", "en": "Words: Talking & learning"},
+  "summary": "Ask, answer, explain, understand.",
+  "icon": "bubble.left.and.bubble.right",
+  "accent": "clay",
+  "requires": ["shopping"],
+  "glossary": {
+    "ngôn ngữ": "language", "ý nghĩa": "meaning, significance", "tin": "to believe", "tìm hiểu": "to find out about, to learn about",
+    "điều": "thing (abstract)", "quên": "to forget", "hiểu": "to understand", "thông báo": "to announce, to let people know",
+    "lý do": "reason", "mục đích": "purpose, aim", "từ": "word", "học thuộc lòng": "to learn by heart",
+    "nhớ lại": "to remember, to recall", "trả lời": "to answer, to reply", "hỏi": "to ask", "viết": "to write",
+    "ngữ pháp": "grammar", "đọc": "to read", "quyết định": "to decide; decision", "hành động": "action, behaviour; to act",
+    "nhận ra": "to recognize", "đồng ý": "to agree", "cách": "way, method", "nghe": "to listen, to hear",
+    "giải thích": "to explain", "câu trả lời": "answer, response", "liên lạc": "to contact, to get in touch", "lặp lại": "to repeat",
+    "ý tưởng": "idea", "câu hỏi": "question", "nói": "to tell, to talk", "từ chối": "to refuse, to turn down",
+    "chào hỏi": "to greet", "ý kiến": "opinion", "khen": "to praise, to commend", "liên quan": "to be related to",
+    "hướng dẫn": "to guide; instructions", "nghi ngờ": "to doubt, to be suspicious", "nói chuyện": "to talk", "giới thiệu": "to introduce"
+  },
+  "activities": [
+    {
+      "type": "vocab",
+      "id": "words-talk-deck-1",
+      "title": {"vi": "Bộ thẻ 1", "en": "Deck 1 of 4"},
+      "cards": [
+        {"vi": "ngôn ngữ", "en": "language", "example": "Tôi thích học ngôn ngữ.", "exampleEn": "I love studying languages."},
+        {"vi": "ý nghĩa", "en": "meaning, significance", "example": "Tôi không hiểu ý nghĩa của nó.", "exampleEn": "I don't understand what it means."},
+        {"vi": "tin", "en": "to believe", "example": "Tôi tin bạn.", "exampleEn": "I believe you."},
+        {"vi": "tìm hiểu", "en": "to find out about, to learn about", "example": "Tôi muốn tìm hiểu văn hóa Việt Nam.", "exampleEn": "I want to learn about Vietnamese culture."},
+        {"vi": "điều", "en": "thing (abstract)", "example": "Tôi đã làm điều không phải với anh ấy.", "exampleEn": "I did something wrong to him."},
+        {"vi": "quên", "en": "to forget", "example": "Đừng quên lời hứa nhé.", "exampleEn": "Don't forget your promise."},
+        {"vi": "hiểu", "en": "to understand", "example": "Cảm ơn vì đã hiểu cho tôi.", "exampleEn": "Thanks for understanding."},
+        {"vi": "thông báo", "en": "to announce, to let people know", "example": "Thông báo cho mọi người về vấn đề này.", "exampleEn": "Inform everyone about this."},
+        {"vi": "lý do", "en": "reason", "example": "Lý do là gì?", "exampleEn": "What's the reason?"},
+        {"vi": "mục đích", "en": "purpose, aim", "example": "Mục đích của việc đi du lịch là gì?", "exampleEn": "What's the purpose of your trip?"}
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "words-talk-deck-2",
+      "title": {"vi": "Bộ thẻ 2", "en": "Deck 2 of 4"},
+      "cards": [
+        {"vi": "từ", "en": "word", "example": "Tôi quên từ tiếng Việt cho \"to speak\".", "exampleEn": "I forgot the Vietnamese word for “to speak”."},
+        {"vi": "học thuộc lòng", "en": "to learn by heart", "example": "Mỗi ngày tôi học thuộc lòng từ mới.", "exampleEn": "Every day I learn new words by heart."},
+        {"vi": "nhớ lại", "en": "to remember, to recall", "example": "Tôi nhớ lại ngày đầu tiên ở Hà Nội.", "exampleEn": "I remember my first day in Hà Nội."},
+        {"vi": "trả lời", "en": "to answer, to reply", "example": "Tôi sẽ trả lời câu hỏi của thầy.", "exampleEn": "I'll answer the teacher's question."},
+        {"vi": "hỏi", "en": "to ask", "example": "Cô ấy hỏi tôi có muốn đi du lịch không.", "exampleEn": "She asked me if I wanted to travel."},
+        {"vi": "viết", "en": "to write", "example": "Tôi đã viết thư cho anh ấy.", "exampleEn": "I wrote a letter to him."},
+        {"vi": "ngữ pháp", "en": "grammar", "example": "Tôi không hiểu ngữ pháp này.", "exampleEn": "I don't understand this grammar."},
+        {"vi": "đọc", "en": "to read", "example": "Tôi đọc sách tiếng Việt.", "exampleEn": "I read Vietnamese books."},
+        {"vi": "quyết định", "en": "to decide; decision", "example": "Chuyến đi đã được quyết định.", "exampleEn": "The trip was decided."},
+        {"vi": "hành động", "en": "action, behaviour; to act", "example": "Tôi không thể hiểu hành động của anh ấy.", "exampleEn": "I dont understand his behaviour."}
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "words-talk-deck-3",
+      "title": {"vi": "Bộ thẻ 3", "en": "Deck 3 of 4"},
+      "cards": [
+        {"vi": "nhận ra", "en": "to recognize", "example": "Tôi đã cắt tóc nhưng chồng tôi không nhận ra.", "exampleEn": "I cut my hair but my husband didn't recognize me."},
+        {"vi": "đồng ý", "en": "to agree", "example": "Bố tôi đã đồng ý cho tôi kết hôn với cô ấy.", "exampleEn": "My dad agreed to let me marry her."},
+        {"vi": "cách", "en": "way, method", "example": "Hãy chỉ cho tôi một cách học tiếng Việt tốt.", "exampleEn": "Please teach me a way to get good at Vietnamese."},
+        {"vi": "nghe", "en": "to listen, to hear", "example": "Cô ấy nghe không rõ.", "exampleEn": "She can't hear clearly."},
+        {"vi": "giải thích", "en": "to explain", "example": "Tôi hiểu rõ lời giải thích của anh ấy.", "exampleEn": "I understood his explanation clearly."},
+        {"vi": "câu trả lời", "en": "answer, response", "example": "Tôi không biết câu trả lời.", "exampleEn": "I don't know the answer."},
+        {"vi": "liên lạc", "en": "to contact, to get in touch", "example": "Tôi sẽ liên lạc sau khi kết thúc công việc.", "exampleEn": "I'll contact you when I finish the job."},
+        {"vi": "lặp lại", "en": "to repeat", "example": "Cô ấy đã lặp lại cùng một sai lầm.", "exampleEn": "She repeated the same mistake."},
+        {"vi": "ý tưởng", "en": "idea", "example": "Đó là một ý tưởng hay.", "exampleEn": "That's a good idea."},
+        {"vi": "câu hỏi", "en": "question", "example": "Hãy đọc kỹ câu hỏi.", "exampleEn": "Please read the questions carefully."}
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "words-talk-deck-4",
+      "title": {"vi": "Bộ thẻ 4", "en": "Deck 4 of 4"},
+      "cards": [
+        {"vi": "nói", "en": "to tell, to talk", "example": "Hãy cùng nói chuyện thật nhiều vào tối nay nhé.", "exampleEn": "Let's talk a lot tonight."},
+        {"vi": "từ chối", "en": "to refuse, to turn down", "example": "Tôi đã từ chối lời cầu hôn của anh ấy.", "exampleEn": "I turned down his marriage proposal."},
+        {"vi": "chào hỏi", "en": "to greet", "example": "Luôn chào hỏi một cách vui vẻ.", "exampleEn": "I always greet people enthusiastically."},
+        {"vi": "ý kiến", "en": "opinion", "example": "Tôi muốn hỏi ý kiến.", "exampleEn": "I'd like to get your advice on something."},
+        {"vi": "khen", "en": "to praise, to commend", "example": "Tôi đã được khen vì tôi cố gắng.", "exampleEn": "I was praised because I tried hard."},
+        {"vi": "liên quan", "en": "to be related to", "example": "Câu hỏi này liên quan đến bài học hôm qua.", "exampleEn": "This question is related to yesterday's lesson."},
+        {"vi": "hướng dẫn", "en": "to guide; instructions", "example": "Hãy làm theo hướng dẫn.", "exampleEn": "Please proceed as instructed."},
+        {"vi": "nghi ngờ", "en": "to doubt, to be suspicious", "example": "Tại sao bạn nghi ngờ tôi?", "exampleEn": "Why do you doubt me?"},
+        {"vi": "nói chuyện", "en": "to talk", "example": "Tôi đã nói chuyện với mẹ qua điện thoại.", "exampleEn": "I spoke with my mother on the phone."},
+        {"vi": "giới thiệu", "en": "to introduce", "example": "Tôi sẽ giới thiệu bạn bè với thầy.", "exampleEn": "I will introduce my friend to the teacher."}
+      ]
+    },
+    {
+      "type": "quiz",
+      "id": "words-talk-quiz",
+      "title": {"vi": "Kiểm tra nhanh", "en": "Quick check"},
+      "questions": [
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "đồng ý", "audio": "đồng ý", "options": ["to agree", "to believe", "to praise, to commend", "to answer, to reply"], "answer": 0, "note": "đồng ý = to agree. Bố tôi đã đồng ý cho tôi kết hôn với cô ấy. = My dad agreed to let me marry her."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "ý nghĩa", "audio": "ý nghĩa", "options": ["to remember, to recall", "meaning, significance", "to be related to", "to explain"], "answer": 1, "note": "ý nghĩa = meaning, significance. Tôi không hiểu ý nghĩa của nó. = I don't understand what it means."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "chào hỏi", "audio": "chào hỏi", "options": ["to believe", "to greet", "to answer, to reply", "to listen, to hear"], "answer": 1, "note": "chào hỏi = to greet. Luôn chào hỏi một cách vui vẻ. = I always greet people enthusiastically."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "liên quan", "audio": "liên quan", "options": ["to announce, to let people know", "to write", "to be related to", "to agree"], "answer": 2, "note": "liên quan = to be related to. Câu hỏi này liên quan đến bài học hôm qua. = This question is related to yesterday's lesson."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "khen", "audio": "khen", "options": ["to doubt, to be suspicious", "question", "to praise, to commend", "meaning, significance"], "answer": 2, "note": "khen = to praise, to commend. Tôi đã được khen vì tôi cố gắng. = I was praised because I tried hard."},
+        {"ask": {"vi": "Dịch sang tiếng Việt", "en": "Translate"}, "prompt": "reason", "options": ["mục đích", "hướng dẫn", "lý do", "hành động"], "answer": 2, "note": "lý do = reason. Lý do là gì? = What's the reason?"},
+        {"ask": {"vi": "Dịch sang tiếng Việt", "en": "Translate"}, "prompt": "to guide; instructions", "options": ["quyết định", "hướng dẫn", "giải thích", "câu hỏi"], "answer": 1, "note": "hướng dẫn = to guide; instructions. Hãy làm theo hướng dẫn. = Please proceed as instructed."},
+        {"ask": {"vi": "Dịch sang tiếng Việt", "en": "Translate"}, "prompt": "language", "options": ["nói", "ngôn ngữ", "nhớ lại", "điều"], "answer": 1, "note": "ngôn ngữ = language. Tôi thích học ngôn ngữ. = I love studying languages."}
+      ]
+    }
+  ]
+}

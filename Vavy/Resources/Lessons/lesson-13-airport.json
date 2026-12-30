@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "airport",
+  "order": 26,
+  "title": { "vi": "Ở sân bay", "en": "At the airport" },
+  "summary": "Help someone find their gate, explain a delay, tell the time.",
+  "icon": "airplane",
+  "accent": "green",
+  "requires": ["clothes"],
+  "glossary": {
+    "chuyến bay": "flight", "chuyến": "trip; classifier for trips", "bay": "to fly", "bày": "to display",
+    "bị": "to suffer (something bad)", "hoãn": "delayed, postponed", "hoàn": "to refund; to complete",
+    "hủy": "cancelled", "bây giờ": "now", "bây": "(in bây giờ) now", "giờ": "hour, o'clock", "giở": "to open (a book)",
+    "là": "to be", "lá": "leaf", "mấy": "how many, what (number)", "mây": "cloud", "để": "let (me)",
+    "đề": "topic, subject", "cháu": "me (to an elder)", "giúp": "to help", "cô": "you (to a woman of your parents' age)",
+    "có": "to have", "cửa": "door; gate", "số": "number", "sân bay": "airport", "máy bay": "aeroplane",
+    "hành lý": "luggage", "hộ chiếu": "passport", "vé": "ticket", "đợi": "to wait", "rưỡi": "half past",
+    "quầy làm thủ tục": "check-in counter", "đằng kia": "over there", "tiếng": "hour (colloquial)", "phút": "minute"
+  },
+  "activities": [
+    {
+      "type": "phrasebook",
+      "id": "airport-phrases",
+      "phrases": [
+        { "vi": "Cô cần giúp gì không ạ?", "en": "Do you need any help? (to an older woman)", "words": [{ "vi": "cô", "en": "you (older woman)" }, { "vi": "cần", "en": "need" }, { "vi": "giúp", "en": "help" }, { "vi": "gì", "en": "anything" }, { "vi": "không", "en": "question particle" }, { "vi": "ạ", "en": "polite particle" }] },
+        { "vi": "Cô bay chuyến nào ạ?", "en": "Which flight are you on?", "words": [{ "vi": "cô", "en": "you" }, { "vi": "bay", "en": "fly" }, { "vi": "chuyến", "en": "flight, trip" }, { "vi": "nào", "en": "which" }, { "vi": "ạ", "en": "polite particle" }] },
+        { "vi": "Chuyến bay bị hoãn.", "en": "The flight is delayed.", "words": [{ "vi": "chuyến bay", "en": "flight" }, { "vi": "bị", "en": "(something bad happened)" }, { "vi": "hoãn", "en": "delayed" }] },
+        { "vi": "Chuyến bay bị hoãn đến mấy giờ?", "en": "Until what time is the flight delayed?", "words": [{ "vi": "chuyến bay", "en": "flight" }, { "vi": "bị hoãn", "en": "is delayed" }, { "vi": "đến", "en": "until" }, { "vi": "mấy giờ", "en": "what time" }] },
+        { "vi": "Chuyến bay bị hủy.", "en": "The flight is cancelled.", "words": [{ "vi": "chuyến bay", "en": "flight" }, { "vi": "bị", "en": "(something bad happened)" }, { "vi": "hủy", "en": "cancelled" }] },
+        { "vi": "Bây giờ là mấy giờ?", "en": "What time is it now?", "words": [{ "vi": "bây giờ", "en": "now" }, { "vi": "là", "en": "is" }, { "vi": "mấy giờ", "en": "what time" }] },
+        { "vi": "Còn ba mươi phút nữa.", "en": "Thirty more minutes.", "words": [{ "vi": "còn", "en": "remaining" }, { "vi": "ba mươi", "en": "thirty" }, { "vi": "phút", "en": "minutes" }, { "vi": "nữa", "en": "more" }] },
+        { "vi": "Quầy làm thủ tục ở đằng kia.", "en": "The check-in counter is over there.", "words": [{ "vi": "quầy làm thủ tục", "en": "check-in counter" }, { "vi": "ở", "en": "is at" }, { "vi": "đằng kia", "en": "over there" }] },
+        { "vi": "Cô đợi ở cửa số năm ạ.", "en": "Please wait at gate five.", "words": [{ "vi": "cô", "en": "you" }, { "vi": "đợi", "en": "wait" }, { "vi": "ở", "en": "at" }, { "vi": "cửa", "en": "gate" }, { "vi": "số năm", "en": "number five" }, { "vi": "ạ", "en": "polite particle" }] },
+        { "vi": "Để cháu giúp cô.", "en": "Let me help you.", "words": [{ "vi": "để", "en": "let" }, { "vi": "cháu", "en": "me" }, { "vi": "giúp", "en": "help" }, { "vi": "cô", "en": "you" }] },
+        { "vi": "Không có gì ạ.", "en": "You're welcome.", "words": [{ "vi": "không có gì", "en": "it's nothing" }, { "vi": "ạ", "en": "polite particle" }] }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "airport-vocab",
+      "title": { "vi": "Bộ thẻ: Sân bay", "en": "Deck: Airport" },
+      "cards": [
+        { "vi": "sân bay", "en": "airport", "example": "Sân bay Nội Bài ở Hà Nội.", "exampleEn": "Nội Bài airport is in Hà Nội." },
+        { "vi": "chuyến bay", "en": "flight", "example": "Chuyến bay của tôi lúc tám giờ.", "exampleEn": "My flight is at eight o'clock." },
+        { "vi": "hoãn", "en": "delayed, postponed", "example": "Chuyến bay bị hoãn hai tiếng.", "exampleEn": "The flight is delayed by two hours." },
+        { "vi": "hủy", "en": "cancelled", "example": "Chuyến bay bị hủy rồi.", "exampleEn": "The flight has been cancelled." },
+        { "vi": "hành lý", "en": "luggage", "example": "Hành lý của cô đâu ạ?", "exampleEn": "Where is your luggage?" },
+        { "vi": "hộ chiếu", "en": "passport", "example": "Cho tôi xem hộ chiếu.", "exampleEn": "Let me see your passport." },
+        { "vi": "giờ", "en": "hour, o'clock", "example": "Bây giờ là mười giờ.", "exampleEn": "It's ten o'clock now." },
+        { "vi": "giúp", "en": "to help", "example": "Cháu giúp cô mang hành lý nhé.", "exampleEn": "Let me help you carry your luggage." },
+        { "vi": "đợi", "en": "to wait", "example": "Chúng ta phải đợi một tiếng.", "exampleEn": "We have to wait an hour." }
+      ]
+    },
+    {
+      "type": "quiz",
+      "id": "airport-quiz",
+      "questions": [
+        { "ask": { "vi": "Chọn nghĩa đúng", "en": "Pick the meaning" }, "prompt": "Chuyến bay bị hoãn.", "audio": "Chuyến bay bị hoãn.", "options": ["The flight is delayed.", "The flight is cancelled.", "The flight is boarding.", "The flight has landed."], "answer": 0, "note": "hoãn = delayed. Cancelled is hủy. bị flags that something bad happened." },
+        { "ask": { "vi": "Điền vào chỗ trống", "en": "Fill the gap" }, "prompt": "Chuyến bay bị ___ hai tiếng.", "audio": "Chuyến bay bị hoãn hai tiếng.", "options": ["hoãn", "hoàn", "hoan", "hoạn"], "answer": 0, "note": "hoãn hai tiếng = delayed by two hours. In speech tiếng often means hour (formally giờ)." },
+        { "ask": { "vi": "Chọn nghĩa đúng", "en": "Pick the meaning" }, "prompt": "Cô cần giúp gì không ạ?", "audio": "Cô cần giúp gì không ạ?", "options": ["Do you need any help?", "Where are you going?", "Are you lost?", "Is this your bag?"], "answer": 0, "note": "cần = need, giúp = help. Address a woman of your parents' age as cô and yourself as cháu." },
+        { "ask": { "vi": "Dịch sang tiếng Việt", "en": "Translate" }, "prompt": "passport", "options": ["hộ chiếu", "hành lý", "vé máy bay", "sân bay"], "answer": 0, "note": "hộ chiếu = passport, hành lý = luggage, vé máy bay = plane ticket, sân bay = airport." },
+        { "ask": { "vi": "Chọn nghĩa đúng", "en": "Pick the meaning" }, "prompt": "mười một giờ rưỡi", "audio": "mười một giờ rưỡi", "options": ["11:30", "11:15", "10:30", "1:30"], "answer": 0, "note": "rưỡi = half: mười một giờ rưỡi = half past eleven." }
+      ]
+    },
+    {
+      "type": "conversation",
+      "id": "airport-talk",
+      "title": { "vi": "Giúp cô ở sân bay", "en": "Helping a traveller" },
+      "partner": { "name": "Cô Dung", "place": "sân bay Nội Bài", "initial": "D" },
+      "dialect": "north",
+      "turns": [
+        { "partner": { "vi": "Cháu ơi, cô không đọc được bảng này.", "en": "Excuse me, I can't read this board." }, "user": { "vi": "Cô cần giúp gì không ạ? Cô bay chuyến nào ạ?", "en": "Do you need help? Which flight are you on?" } },
+        { "partner": { "vi": "Chuyến đi Đà Nẵng, mười giờ.", "en": "The ten o'clock to Đà Nẵng." }, "user": { "vi": "Chuyến bay bị hoãn đến mười một giờ rưỡi ạ.", "en": "The flight is delayed until half past eleven." } },
+        { "partner": { "vi": "Trời ơi! Thế cô đợi ở đâu?", "en": "Oh no! So where do I wait?" }, "user": { "vi": "Cô đợi ở cửa số năm ạ. Để cháu đưa cô đi.", "en": "At gate five. Let me take you there." } },
+        { "partner": { "vi": "Cảm ơn cháu nhiều nhé!", "en": "Thank you so much!" }, "user": { "vi": "Không có gì ạ. Chúc cô đi đường bình an!", "en": "You're welcome. Have a safe trip!" } }
+      ],
+      "roleplay": {
+        "persona": "Cô Dung, a woman in her fifties travelling alone for the first time, a bit anxious, who cannot read the English on the departure boards. She calls herself “cô” and the learner “cháu”.",
+        "setting": "The departure hall at Nội Bài airport, Hà Nội, in front of the flight information board.",
+        "goals": ["Offer help politely", "Ask which flight she is on", "Explain the delay and the new time", "Tell her which gate to wait at", "Wish her a safe trip"],
+        "opening": "Cháu ơi, cô không đọc được bảng này."
+      }
+    },
+    {
+      "type": "spotError",
+      "id": "airport-spot",
+      "items": [
+        { "words": ["Chuyến", "bay", "bị", "hoàn"], "punct": ".", "index": 3, "correct": "hoãn", "wrongMeaning": "refunded", "literal": "“The flight got refunded”", "en": "The flight is delayed." },
+        { "words": ["Bây", "giờ", "là", "mây", "giờ"], "punct": "?", "index": 3, "correct": "mấy", "wrongMeaning": "cloud", "literal": "“Now is cloud o'clock?”", "en": "What time is it now?" },
+        { "words": ["Cô", "đợi", "ở", "cưa", "số", "năm", "ạ"], "punct": ".", "index": 3, "correct": "cửa", "wrongMeaning": "saw (the tool)", "literal": "“Please wait at saw number five”", "en": "Please wait at gate five." }
+      ]
+    },
+    {
+      "type": "buildSentence",
+      "id": "airport-build",
+      "items": [
+        { "en": "The flight is delayed.", "vi": "Chuyến bay bị hoãn.", "answer": ["Chuyến", "bay", "bị", "hoãn"], "distractors": ["hoàn", "bày"] },
+        { "en": "What time is it now?", "vi": "Bây giờ là mấy giờ?", "answer": ["Bây", "giờ", "là", "mấy", "giờ"], "distractors": ["mây", "lá", "giở"] },
+        { "en": "Let me help you.", "vi": "Để cháu giúp cô.", "answer": ["Để", "cháu", "giúp", "cô"], "distractors": ["đề", "có"] }
+      ]
+    }
+  ]
+}

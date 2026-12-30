@@ -1,11 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Scheme
-   LastUpgradeVersion = "2660"
+   LastUpgradeVersion = "2710"
    version = "1.7">
    <BuildAction
       parallelizeBuildables = "YES"
-      buildImplicitDependencies = "YES"
-      buildArchitectures = "Automatic">
+      buildImplicitDependencies = "YES">
       <BuildActionEntries>
          <BuildActionEntry
             buildForTesting = "YES"
@@ -15,7 +14,7 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "0AF347113001237F003245DF"
+               BlueprintIdentifier = "A10000000000000000000010"
                BuildableName = "Vavy.app"
                BlueprintName = "Vavy"
                ReferencedContainer = "container:Vavy.xcodeproj">
@@ -27,15 +26,14 @@
       buildConfiguration = "Debug"
       selectedDebuggerIdentifier = "Xcode.DebuggerFoundation.Debugger.LLDB"
       selectedLauncherIdentifier = "Xcode.DebuggerFoundation.Launcher.LLDB"
-      shouldUseLaunchSchemeArgsEnv = "YES"
-      shouldAutocreateTestPlan = "YES">
+      shouldUseLaunchSchemeArgsEnv = "YES">
       <Testables>
          <TestableReference
             skipped = "NO"
             parallelizable = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "1B0D00010000000000000006"
+               BlueprintIdentifier = "A10000000000000000000030"
                BuildableName = "VavyTests.xctest"
                BlueprintName = "VavyTests"
                ReferencedContainer = "container:Vavy.xcodeproj">
@@ -57,7 +55,7 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "0AF347113001237F003245DF"
+            BlueprintIdentifier = "A10000000000000000000010"
             BuildableName = "Vavy.app"
             BlueprintName = "Vavy"
             ReferencedContainer = "container:Vavy.xcodeproj">
@@ -74,7 +72,7 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "0AF347113001237F003245DF"
+            BlueprintIdentifier = "A10000000000000000000010"
             BuildableName = "Vavy.app"
             BlueprintName = "Vavy"
             ReferencedContainer = "container:Vavy.xcodeproj">

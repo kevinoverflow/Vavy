@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "id": "words-body",
+  "order": 25,
+  "title": {"vi": "Từ vựng: Cơ thể & sức khỏe", "en": "Words: Body & health"},
+  "summary": "Body parts and how you feel physically.",
+  "icon": "figure.arms.open",
+  "accent": "gold",
+  "requires": ["clothes"],
+  "glossary": {
+    "khuôn mặt": "face", "dáng": "figure, build", "đầu": "head", "cơ thể": "body",
+    "miệng": "mouth", "trái tim": "heart", "ngực": "chest", "cánh tay": "arm",
+    "đôi chân": "legs (a pair)", "đau": "to hurt; pain", "tóc": "hair", "vận động": "to exercise; physical activity",
+    "ngón tay": "finger", "máu": "blood", "ý thức": "consciousness", "no": "full (after eating)",
+    "vết thương": "wound, injury", "lưng": "back", "vai": "shoulder", "cổ": "neck",
+    "run": "to tremble, to shiver", "mệt mỏi": "tired, worn out", "má": "cheek (also: mum, in the South)", "sốt": "fever",
+    "thuốc": "medicine", "bụng": "belly", "lưỡi": "tongue"
+  },
+  "activities": [
+    {
+      "type": "vocab",
+      "id": "words-body-deck-1",
+      "title": {"vi": "Bộ thẻ 1", "en": "Deck 1 of 3"},
+      "cards": [
+        {"vi": "khuôn mặt", "en": "face", "example": "Anh ấy có khuôn mặt to.", "exampleEn": "He has a big face."},
+        {"vi": "dáng", "en": "figure, build", "example": "Cô ấy có dáng nhỏ.", "exampleEn": "She has a small figure."},
+        {"vi": "đầu", "en": "head", "example": "Từ sáng nay tôi bị đau đầu.", "exampleEn": "I've had a headache since this morning."},
+        {"vi": "cơ thể", "en": "body", "example": "Chị gái tôi có cơ thể yếu.", "exampleEn": "My sister has a weak body."},
+        {"vi": "miệng", "en": "mouth", "example": "Há miệng rộng ra.", "exampleEn": "Open your mouth wide."},
+        {"vi": "trái tim", "en": "heart", "example": "Anh ấy có một trái tim chân thành.", "exampleEn": "He has an honest heart."},
+        {"vi": "ngực", "en": "chest", "example": "Tôi cảm thấy hơi đau ngực.", "exampleEn": "My chest hurts a bit."},
+        {"vi": "cánh tay", "en": "arm", "example": "Hãy xoay cánh tay của bạn.", "exampleEn": "Rotate your arms."},
+        {"vi": "đôi chân", "en": "legs (a pair)", "example": "Anh ấy có đôi chân dài.", "exampleEn": "He has long legs."}
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "words-body-deck-2",
+      "title": {"vi": "Bộ thẻ 2", "en": "Deck 2 of 3"},
+      "cards": [
+        {"vi": "đau", "en": "to hurt; pain", "example": "Răng tôi đau.", "exampleEn": "My teeth hurt."},
+        {"vi": "tóc", "en": "hair", "example": "Hôm qua, tôi cắt tóc.", "exampleEn": "Yesterday, I cut my hair."},
+        {"vi": "vận động", "en": "to exercise; physical activity", "example": "Vận động nhiều là tốt cho sức khỏe.", "exampleEn": "Moving a lot is good for your health."},
+        {"vi": "ngón tay", "en": "finger", "example": "Anh ấy có ngón tay to.", "exampleEn": "He has big fingers."},
+        {"vi": "máu", "en": "blood", "example": "Có máu chảy ra kìa.", "exampleEn": "You're bleeding!"},
+        {"vi": "ý thức", "en": "consciousness", "example": "Anh ấy đã mất ý thức.", "exampleEn": "He lost consciousness."},
+        {"vi": "no", "en": "full (after eating)", "example": "Tôi đã no rồi nên không cần thêm nữa.", "exampleEn": "I'm full so I don't need more food."},
+        {"vi": "vết thương", "en": "wound, injury", "example": "Vết thương nhẹ như thế này thì không sao đâu.", "exampleEn": "A small injury like this won't affect you."},
+        {"vi": "lưng", "en": "back", "example": "Lưng tôi ngứa.", "exampleEn": "My back is itchy."}
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "words-body-deck-3",
+      "title": {"vi": "Bộ thẻ 3", "en": "Deck 3 of 3"},
+      "cards": [
+        {"vi": "vai", "en": "shoulder", "example": "Vai tôi đau.", "exampleEn": "My shoulder hurts."},
+        {"vi": "cổ", "en": "neck", "example": "Anh ấy có cái cổ rất khỏe.", "exampleEn": "He has a very strong neck."},
+        {"vi": "run", "en": "to tremble, to shiver", "example": "Anh ấy run vì lạnh.", "exampleEn": "He was cold and shivering."},
+        {"vi": "mệt mỏi", "en": "tired, worn out", "example": "Tôi mệt mỏi và choáng.", "exampleEn": "I'm tired and feel dizzy."},
+        {"vi": "má", "en": "cheek (also: mum, in the South)", "example": "Cô ấy có má hồng.", "exampleEn": "She has red cheeks."},
+        {"vi": "sốt", "en": "fever", "example": "Từ hôm qua tôi bị sốt.", "exampleEn": "I've had a fever since yesterday."},
+        {"vi": "thuốc", "en": "medicine", "example": "Hãy uống thuốc này.", "exampleEn": "Please be sure to take this medicine."},
+        {"vi": "bụng", "en": "belly", "example": "Cười quá nhiều bị đau bụng.", "exampleEn": "I laughed so much that my belly hurts."},
+        {"vi": "lưỡi", "en": "tongue", "example": "Hãy thè lưỡi ra.", "exampleEn": "Stick out your tongue."}
+      ]
+    },
+    {
+      "type": "quiz",
+      "id": "words-body-quiz",
+      "title": {"vi": "Kiểm tra nhanh", "en": "Quick check"},
+      "questions": [
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "lưng", "audio": "lưng", "options": ["tired, worn out", "wound, injury", "back", "body"], "answer": 2, "note": "lưng = back. Lưng tôi ngứa. = My back is itchy."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "thuốc", "audio": "thuốc", "options": ["medicine", "tongue", "neck", "chest"], "answer": 0, "note": "thuốc = medicine. Hãy uống thuốc này. = Please be sure to take this medicine."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "vết thương", "audio": "vết thương", "options": ["cheek (also: mum, in the South)", "to hurt; pain", "arm", "wound, injury"], "answer": 3, "note": "vết thương = wound, injury. Vết thương nhẹ như thế này thì không sao đâu. = A small injury like this won't affect you."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "cổ", "audio": "cổ", "options": ["neck", "head", "figure, build", "blood"], "answer": 0, "note": "cổ = neck. Anh ấy có cái cổ rất khỏe. = He has a very strong neck."},
+        {"ask": {"vi": "Chọn nghĩa đúng", "en": "Pick the meaning"}, "prompt": "má", "audio": "má", "options": ["cheek (also: mum, in the South)", "hair", "shoulder", "fever"], "answer": 0, "note": "má = cheek (also: mum, in the South). Cô ấy có má hồng. = She has red cheeks."},
+        {"ask": {"vi": "Dịch sang tiếng Việt", "en": "Translate"}, "prompt": "legs (a pair)", "options": ["vai", "đôi chân", "đầu", "bụng"], "answer": 1, "note": "đôi chân = legs (a pair). Anh ấy có đôi chân dài. = He has long legs."},
+        {"ask": {"vi": "Dịch sang tiếng Việt", "en": "Translate"}, "prompt": "full (after eating)", "options": ["no", "cánh tay", "đầu", "cổ"], "answer": 0, "note": "no = full (after eating). Tôi đã no rồi nên không cần thêm nữa. = I'm full so I don't need more food."},
+        {"ask": {"vi": "Dịch sang tiếng Việt", "en": "Translate"}, "prompt": "tired, worn out", "options": ["lưỡi", "miệng", "cổ", "mệt mỏi"], "answer": 3, "note": "mệt mỏi = tired, worn out. Tôi mệt mỏi và choáng. = I'm tired and feel dizzy."}
+      ]
+    }
+  ]
+}
